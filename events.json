@@ -208,32 +208,6 @@
     "homepage": ""
   },
   {
-    "name": "뗏꾼",
-    "startDate": "20260404",
-    "endDate": "20261128",
-    "time": "14:00~15:15",
-    "place": "정선아리랑센터",
-    "address": "강원특별자치도 정선군 정선읍 애산로 52",
-    "charge": "유료",
-    "desc": "뮤지컬 공연",
-    "tel": "033-560-3016",
-    "host": "(재)정선아리랑문화재단",
-    "homepage": "http://www.jacf.or.kr/"
-  },
-  {
-    "name": "토요국악동화",
-    "startDate": "20260404",
-    "endDate": "20261128",
-    "time": "14:00~15:00",
-    "place": "풍류사랑방",
-    "address": "서울특별시 서초구 남부순환로 2364",
-    "charge": "유료",
-    "desc": "상설공연",
-    "tel": "02-580-3300",
-    "host": "국립국악원",
-    "homepage": ""
-  },
-  {
     "name": "2026년 목요국악",
     "startDate": "20260409",
     "endDate": "20261217",
@@ -390,19 +364,6 @@
     "homepage": "https://culture.gangseo.seoul.kr"
   },
   {
-    "name": "2026 기획전시_블랙큐브개관기념시리즈Ⅵ 「이다 작가초청」",
-    "startDate": "20261013",
-    "endDate": "20261128",
-    "time": "10:00~18:00",
-    "place": "블랙큐브",
-    "address": "대구광역시 남구 앞산순환로 478",
-    "charge": "무료",
-    "desc": "블랙큐브 전시실 개관기념의 미디어 작품 전시",
-    "tel": "053-664-3118",
-    "host": "대구광역시남구대덕문화전당",
-    "homepage": "https://nam.daegu.kr/culturalcenter/main/"
-  },
-  {
     "name": "Snap, Share, Save 우리에게 남을 것은 사랑이야",
     "startDate": "20261024",
     "endDate": "20261130",
@@ -481,19 +442,6 @@
     "homepage": ""
   },
   {
-    "name": "2026 둥둥제",
-    "startDate": "20261113",
-    "endDate": "20261128",
-    "time": "10:30~19:00",
-    "place": "YDP창의예술교육센터",
-    "address": "서울특별시 영등포구 양평로20길 8-1",
-    "charge": "무료",
-    "desc": "전시+행사",
-    "tel": "02-3667-9060",
-    "host": "영등포문화재단",
-    "homepage": ""
-  },
-  {
     "name": "The Colors(구,물빛회) 열다섯번째 정기전시회",
     "startDate": "20261127",
     "endDate": "20261203",
@@ -520,32 +468,6 @@
     "homepage": ""
   },
   {
-    "name": "오페라 스타파티 <돈죠반니의 초대>",
-    "startDate": "20261127",
-    "endDate": "20261128",
-    "time": "19:30~21:30",
-    "place": "남부문화예술회관 대극장",
-    "address": "경기도 평택시 중앙로 277",
-    "charge": "유료",
-    "desc": "창작 오페라",
-    "tel": "031-8053-3531",
-    "host": "평택시문화재단",
-    "homepage": "https://www.pccf.or.kr/main.do"
-  },
-  {
-    "name": "노인의꿈",
-    "startDate": "20261127",
-    "endDate": "20261128",
-    "time": "19:30~21:10",
-    "place": "대공연장",
-    "address": "경상북도 문경시 신흥로 85",
-    "charge": "유료",
-    "desc": "연극",
-    "tel": "054-550-8395",
-    "host": "경상북도 문경시",
-    "homepage": ""
-  },
-  {
     "name": "2026 제39회 충북음악제",
     "startDate": "20261127",
     "endDate": "20261129",
@@ -559,19 +481,6 @@
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
   },
   {
-    "name": "알리오페라단 어린이창작오페라 꿈을 향해 브레멘 음악대",
-    "startDate": "20261127",
-    "endDate": "20261128",
-    "time": "09:00~22:00",
-    "place": "대공연장",
-    "address": "충청북도 청주시 서원구 흥덕로 69",
-    "charge": "유료",
-    "desc": "순수공연",
-    "tel": "",
-    "host": "알리오페라단",
-    "homepage": "https://www.cheongju.go.kr/ac/index.do"
-  },
-  {
     "name": "영호남 상생교류전",
     "startDate": "20261128",
     "endDate": "20261202",
@@ -582,123 +491,6 @@
     "desc": "전시",
     "tel": "",
     "host": "한국문자조형서예협회",
-    "homepage": ""
-  },
-  {
-    "name": "외부 연주회 <구로문화재단 초청공연>",
-    "startDate": "20261128",
-    "endDate": "20261128",
-    "time": "18:00~19:10",
-    "place": "구로창의아트홀",
-    "address": "서울특별시 구로구 경인로 416",
-    "charge": "유료",
-    "desc": "국악",
-    "tel": "031-669-0852",
-    "host": "구로문화재단",
-    "homepage": ""
-  },
-  {
-    "name": "꿈의 무용단 인천 서해구 제1회 정기공연",
-    "startDate": "20261128",
-    "endDate": "20261128",
-    "time": "00:00~00:00",
-    "place": "청라블루노바홀 공연장",
-    "address": "인천광역시 서해구 서달로 190",
-    "charge": "무료",
-    "desc": "정기공연",
-    "tel": "032-510-6071",
-    "host": "인천광역시 서해구문화재단",
-    "homepage": ""
-  },
-  {
-    "name": "김순주의 춤 <토요음악회>",
-    "startDate": "20261128",
-    "endDate": "20261128",
-    "time": "17:00~18:30",
-    "place": "수성아트피아 소극장",
-    "address": "대구광역시 수성구 무학로 180",
-    "charge": "유료",
-    "desc": "음악회",
-    "tel": "053-668-1800",
-    "host": "수성아트피아",
-    "homepage": "http://www.ssartpia.kr"
-  },
-  {
-    "name": "아티스트 IN 과천 - 함께, 하나의 소리로",
-    "startDate": "20261128",
-    "endDate": "20261128",
-    "time": "17:00~18:20",
-    "place": "과천시민회관 대극장",
-    "address": "경기도 과천시 통영로 5",
-    "charge": "무료",
-    "desc": "합창",
-    "tel": "02-2009-9736",
-    "host": "어울림남성합창단",
-    "homepage": "https://www.gcart.or.kr"
-  },
-  {
-    "name": "윤별발레컴퍼니 <The Earth : us>",
-    "startDate": "20261128",
-    "endDate": "20261128",
-    "time": "18:00~19:30",
-    "place": "영등포아트홀",
-    "address": "서울특별시 영등포구 국회대로 596",
-    "charge": "유료",
-    "desc": "창작발레",
-    "tel": "02-2629-2250",
-    "host": "문화체육관광부",
-    "homepage": ""
-  },
-  {
-    "name": "한국수력원자력 프리미어&대표공연 콘텐츠 지역유통지원사업<뮤지컬 광화문연가>",
-    "startDate": "20261128",
-    "endDate": "20261128",
-    "time": "14:00~22:00",
-    "place": "경주예술의전당 화랑홀",
-    "address": "경상북도 경주시 알천북로 1",
-    "charge": "유료",
-    "desc": "뮤지컬 공연",
-    "tel": "1588-4925",
-    "host": "(재)경주문화재단",
-    "homepage": "https://garts.kr/"
-  },
-  {
-    "name": "2026 토요키즈클래식 11월",
-    "startDate": "20261128",
-    "endDate": "20261128",
-    "time": "15:00~16:00",
-    "place": "용인포은아트홀",
-    "address": "경기도 용인시 수지구 포은대로 499",
-    "charge": "유료",
-    "desc": "정환호 해설, 엘란앙상블 연주의 어린이의 눈높이에 맞춘 클래식 공연",
-    "tel": "031-260-3355",
-    "host": "㈜아트스토리",
-    "homepage": "https://www.yicf.or.kr"
-  },
-  {
-    "name": "지원사업Ⅵ 경상오페라 영화 같은 오페라 ‘라 보엠’",
-    "startDate": "20261128",
-    "endDate": "20261128",
-    "time": "19:30~20:55",
-    "place": "북아현아트홀",
-    "address": "서울특별시 서대문구 북아현로 51",
-    "charge": "유료",
-    "desc": "청춘의 사랑과 이별을 그린 오페라",
-    "tel": "",
-    "host": "서대문구도시관리공단",
-    "homepage": "https://cs.sscmc.or.kr/bahcs/81"
-  },
-  {
-    "name": "Musical on Stage",
-    "startDate": "20261128",
-    "endDate": "20261128",
-    "time": "19:00~21:00",
-    "place": "서빛마루문화예술회관",
-    "address": "전남광주통합특별시 서구 풍암공원로 30",
-    "charge": "유료",
-    "desc": "뮤지컬",
-    "tel": "062-350-4564",
-    "host": "전남광주통합특별시 서구",
     "homepage": ""
   },
   {
