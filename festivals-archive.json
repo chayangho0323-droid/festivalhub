@@ -107695,5 +107695,395 @@
         }
       ]
     }
+  },
+  {
+    "contentid": "3113265",
+    "name": "APAP 작품투어 (안양공공예술프로젝트)",
+    "startDate": "20260310",
+    "endDate": "20261130",
+    "address": "경기도 안양시 만안구 예술공원로 180 (안양동)",
+    "lat": "37.41945269174406",
+    "lng": "126.92561681569023",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/69/4054469_image2_1.jpg",
+    "overview": "안양시는 2005년부터 안양공공예술프로젝트(Anyang Public Art Project, 이하 APAP)를 통해 도시의 아름다운 숲과 하천, 일상생활 공간, 도로변 등에 공공예술작품을 설치하여 도시 전체를 지붕 없는 미술관으로 만들고 있다. 는 안양예술공원과 평촌 지역의 아름다운 숲과 하천, 도심 속 공원과 일상 공원을 작품해설사와 함께 걸으며 2005년부터 시작한 APAP의 1~7회까지의 공공예술작품을 감상하는 투어 프로그램이다. 안양의 역사와 도시문화를 품은 미술, 조각, 건축, 디자인, 퍼포먼스 등 다양한 공공예술작품 이야기를 전달한다.",
+    "tel": "031-687-0548",
+    "homepage": "https://www.apap.or.kr",
+    "eventplace": "안양파빌리온(안양예술공원), 평촌지역(중앙공원) 등",
+    "playtime": "화요일~일요일 10:30 / 14:00매주 월요일 휴무",
+    "usefee": "- 일반 3,000원- 청소년(만 19세 이하) 1,000원※ 스페셜 투어 금액 별도",
+    "sponsor": "안양시",
+    "images": [],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "안양시는 2005년부터 안양공공예술프로젝트(Anyang Public Art Project, 이하 APAP)를 통해 도시의 아름다운 숲과 하천, 일상생활 공간, 도로변 등에 공공예술작품을 설치하여 도시 전체를 지붕 없는 미술관으로 만들고 있다. 는 안양예술공원과 평촌 지역의 아름다운 숲과 하천, 도심 속 공원과 일상 공원을 작품해설사와 함께 걸으며 2005년부터 시작한 APAP의 1~7회까지의 공공예술작품을 감상하는 투어 프로그램이다. 안양의 역사와 도시문화를 품은 미술, 조각, 건축, 디자인, 퍼포먼스 등 다양한 공공예술작품 이야기를 전달한다."
+      },
+      {
+        "name": "행사내용",
+        "text": "[정규투어]\n안양예술공원  : 안양예술공원의 아름다운 숲과 하천을 따라 걸으며 APAP 공공예술작품 15~20여 점을 감상하는 프로그램\n평촌  : 평촌 지역의 도심 속 공원과 일상공간을 걸으며 APAP 공공예술작품 10여 점을 감상하는 프로그램\n[스페셜투어]\n : 선선한 저녁, 은은한 조명이 켜진 안양예술공원의 색다른 풍경을 즐기며 작품을 감상하는 프로그램"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "삼성산산림욕장",
+        "dist": 265,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/03/3069903_image2_1.JPG",
+        "addr": "경기도 안양시 만안구 예술공원로131번길 49"
+      },
+      {
+        "name": "안양사(안양)",
+        "dist": 353,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/18/3068018_image2_1.JPG",
+        "addr": "경기도 안양시 만안구 예술공원로131번길 103 (석수동)"
+      },
+      {
+        "name": "염불암(경기)",
+        "dist": 944,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/02/3539702_image2_1.jpg",
+        "addr": "경기도 안양시 만안구 예술공원로245번길 150 (석수동)"
+      },
+      {
+        "name": "삼막애견공원",
+        "dist": 1426,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/63/2768263_image2_1.jpg",
+        "addr": "경기도 안양시 만안구 석수동 18"
+      },
+      {
+        "name": "삼막사계곡",
+        "dist": 1725,
+        "image": "",
+        "addr": "경기도 안양시 만안구 석수동"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "커스(KUTH)",
+        "dist": 107,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/41/2765841_image2_1.jpg",
+        "addr": "경기도 안양시 만안구 예술공원로 168 (안양동)"
+      },
+      {
+        "name": "사이숲",
+        "dist": 344,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/13/2832413_image2_1.jpg",
+        "addr": "경기도 안양시 만안구 예술공원로131번길 31 (석수동)"
+      },
+      {
+        "name": "[백년가게]봉암식당",
+        "dist": 615,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/16/2629116_image2_1.jpg",
+        "addr": "경기도 안양시 만안구 예술공원로245번길 15 (석수동)"
+      },
+      {
+        "name": "보리수한정식",
+        "dist": 863,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/67/2768367_image2_1.jpg",
+        "addr": "경기도 안양시 만안구 예술공원로103번길 91 (석수동)"
+      },
+      {
+        "name": "한양갈비",
+        "dist": 1181,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/54/2892754_image2_1.jpg",
+        "addr": "경기도 안양시 만안구 삼막로24번길 115 (석수동)"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "관악역",
+        "lines": [
+          "경부선"
+        ],
+        "dist": 1514,
+        "walkMin": 23
+      },
+      "stops": [
+        {
+          "name": "안양예술공원종점.갈메산기도원입구",
+          "dist": 461,
+          "walkMin": 7
+        },
+        {
+          "name": "안양박물관.김중업건축박물관.아르테자이정문",
+          "dist": 695,
+          "walkMin": 10
+        }
+      ],
+      "parking": [
+        {
+          "name": "예술공원노외 주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 168,
+          "fee": "기본 30분 400원",
+          "hours": "09:00~21:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-8045-5255",
+          "dist": 518,
+          "walkMin": 8
+        },
+        {
+          "name": "수목원입구노외 주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 44,
+          "fee": "기본 30분 400원",
+          "hours": "09:00~21:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-8045-5255",
+          "dist": 649,
+          "walkMin": 10
+        },
+        {
+          "name": "김중업건축박물관 뒤 주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 56,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-8045-5255",
+          "dist": 655,
+          "walkMin": 10
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "s2tjwj6",
+    "name": "거제몽돌해변불꽃축제",
+    "startDate": "20261101",
+    "endDate": "20261130",
+    "address": "경상남도 거제시 동부면 학동6길 18-1",
+    "lat": "34.77330415",
+    "lng": "128.6402426",
+    "venuePhoto": null,
+    "image": "",
+    "overview": "행사 취소",
+    "tourOverview": "",
+    "tel": "055-639-6492",
+    "homepage": "",
+    "eventplace": "학동흑진주몽돌해변 일원",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "동부면사무소",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "노자산",
+        "dist": 2534,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/82/3576082_image2_1.jpg",
+        "addr": "경상남도 거제시 동부면 구천리"
+      },
+      {
+        "name": "함목몽돌해변",
+        "dist": 3843,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/26/3372326_image2_1.JPG",
+        "addr": "경상남도 거제시 남부면 갈곶리"
+      },
+      {
+        "name": "도장포유람선",
+        "dist": 3989,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/50/3039950_image2_1.JPG",
+        "addr": "경상남도 거제시 남부면 도장포1길 55"
+      },
+      {
+        "name": "해금강유람선",
+        "dist": 4001,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/18/3519118_image2_1.jpg",
+        "addr": "경상남도 거제시 남부면 도장포1길 55"
+      },
+      {
+        "name": "도장포어촌체험마을",
+        "dist": 4084,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/24/3521024_image2_1.jpg",
+        "addr": "경상남도 거제시 남부면 도장포2길 24-1"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "티파니횟집",
+        "dist": 184,
+        "image": "",
+        "addr": "경상남도 거제시 동부면 거제중앙로 3"
+      },
+      {
+        "name": "대박난맛집",
+        "dist": 235,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/67/2787167_image2_1.jpg",
+        "addr": "경상남도 거제시 동부면 거제대로 910"
+      },
+      {
+        "name": "글래씨스",
+        "dist": 3292,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/16/2867516_image2_1.jpg",
+        "addr": "경상남도 거제시 거제대로 1514-17"
+      },
+      {
+        "name": "들뫼바다횟집",
+        "dist": 4002,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/82/2787182_image2_1.jpg",
+        "addr": "경상남도 거제시 남부면 도장포1길 50"
+      },
+      {
+        "name": "N436",
+        "dist": 4729,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/64/2858764_image2_1.jpg",
+        "addr": "경상남도 거제시 일운면 거제대로 1764"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "stops": [
+        {
+          "name": "학동",
+          "dist": 91,
+          "walkMin": 1
+        },
+        {
+          "name": "학동삼거리",
+          "dist": 226,
+          "walkMin": 3
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "sqbfz8d",
+    "name": "2026 원도심 도보투어 (성안올레+별별투어)",
+    "startDate": "20260401",
+    "endDate": "20261130",
+    "address": "제주특별자치도 제주시 관덕로17길 27-1",
+    "lat": "33.51491629",
+    "lng": "126.5283195",
+    "venuePhoto": null,
+    "image": "",
+    "overview": "해설사와 함께하는 원도심 도보투어 (성안올레+별별투어) 매주 토요일 운영 (7~8월 혹서기 미운영)",
+    "tourOverview": "",
+    "tel": "064-758-5152",
+    "homepage": "",
+    "eventplace": "고씨주택(출발지)",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "제주특별자치도 제주시",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "제주성지",
+        "dist": 568,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/91/3556191_image2_1.jpg",
+        "addr": "제주특별자치도 제주시 오현길 61"
+      },
+      {
+        "name": "두맹이골목",
+        "dist": 668,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/20/3384820_image2_1.jpg",
+        "addr": "제주특별자치도 제주시 동문로16길 17-4 (일도이동)"
+      },
+      {
+        "name": "제주항",
+        "dist": 777,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/13/3554913_image2_1.jpg",
+        "addr": "제주특별자치도 제주시 임항로 111"
+      },
+      {
+        "name": "귤림서원",
+        "dist": 985,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/52/3477852_image2_1.jpg",
+        "addr": "제주특별자치도 제주시 이도일동"
+      },
+      {
+        "name": "복신미륵",
+        "dist": 1147,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/42/3555142_image2_1.jpg",
+        "addr": "제주특별자치도 제주시 동한두기길 7-6 (용담일동)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "온차",
+        "dist": 64,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/62/2857362_image2_1.jpg",
+        "addr": "제주특별자치도 제주시 서부두남길 12"
+      },
+      {
+        "name": "돔베돈",
+        "dist": 164,
+        "image": "",
+        "addr": "제주특별자치도 제주시 관덕로15길 25"
+      },
+      {
+        "name": "산지해장국",
+        "dist": 165,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/74/2851074_image2_1.jpg",
+        "addr": "제주특별자치도 제주시 임항로 34"
+      },
+      {
+        "name": "마음에온",
+        "dist": 211,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/12/2904812_image2_1.jpg",
+        "addr": "제주특별자치도 제주시 칠성로길 29-1"
+      },
+      {
+        "name": "신해바라기",
+        "dist": 223,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/96/2854096_image2_1.jpg",
+        "addr": "제주특별자치도 제주시 관덕로13길 13 (일도일동)"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "stops": [
+        {
+          "name": "탐라광장/제주여성가족연구원[북]",
+          "dist": 63,
+          "walkMin": 1
+        },
+        {
+          "name": "탐라광장/제주여성가족연구원",
+          "dist": 122,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "일도일동 1313",
+          "se": "공영",
+          "type": "노외",
+          "cap": 8,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 137,
+          "walkMin": 2
+        },
+        {
+          "name": "건입동 1205-1",
+          "se": "공영",
+          "type": "노외",
+          "cap": 5,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 147,
+          "walkMin": 2
+        },
+        {
+          "name": "건입동 1204-1, 1204-2",
+          "se": "공영",
+          "type": "노외",
+          "cap": 18,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 160,
+          "walkMin": 2
+        }
+      ]
+    }
   }
 ]

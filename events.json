@@ -156,19 +156,6 @@
     "homepage": "https://www.jnfac.or.kr/"
   },
   {
-    "name": "찾아가는 문화공연",
-    "startDate": "20260301",
-    "endDate": "20261130",
-    "time": "09:00~18:00",
-    "place": "대저생태공원+강서구 관내",
-    "address": "부산광역시 강서구 낙동북로 477",
-    "charge": "무료",
-    "desc": "문화공연",
-    "tel": "051-970-4062",
-    "host": "부산광역시 강서구청",
-    "homepage": ""
-  },
-  {
     "name": "진도토요민속여행 상설공연",
     "startDate": "20260301",
     "endDate": "20261231",
@@ -232,19 +219,6 @@
     "tel": "031-8036-7613",
     "host": "경기도 오산시청 문화예술과",
     "homepage": "https://www.osan.go.kr/main.do"
-  },
-  {
-    "name": "2026 박경리 문학축전",
-    "startDate": "20260505",
-    "endDate": "20261130",
-    "time": "10:00~18:00",
-    "place": "박경리기념관+역사홍보관",
-    "address": "경상남도 통영시 산양읍 궁항길 30",
-    "charge": "무료",
-    "desc": "제18주기추모제+백일장+낭독경연대회+사진전 등",
-    "tel": "055-650-4514",
-    "host": "통영문인협회",
-    "homepage": ""
   },
   {
     "name": "집",
@@ -325,19 +299,6 @@
     "homepage": "https://garts.kr/"
   },
   {
-    "name": "베니스에서 할렘까지, 시대와 지역을 가로지르는 열 두 번의 시선",
-    "startDate": "20260907",
-    "endDate": "20261130",
-    "time": "13:30~16:00",
-    "place": "경주예술의전당 대회의실",
-    "address": "경상북도 경주시 천원2길 9",
-    "charge": "유료",
-    "desc": "예술 이론 강의",
-    "tel": "054-777-2945",
-    "host": "(재)경주문화재단",
-    "homepage": "https://garts.kr/"
-  },
-  {
     "name": "2026 국립민속국악원 국악스테이지",
     "startDate": "20260912",
     "endDate": "20261226",
@@ -362,19 +323,6 @@
     "tel": "02-3661-8686",
     "host": "허준박물관",
     "homepage": "https://culture.gangseo.seoul.kr"
-  },
-  {
-    "name": "Snap, Share, Save 우리에게 남을 것은 사랑이야",
-    "startDate": "20261024",
-    "endDate": "20261130",
-    "time": "10:00~18:00",
-    "place": "거제문화예술회관 전시실1,2",
-    "address": "경상남도 거제시 장승로 145",
-    "charge": "무료",
-    "desc": "멸종위기 동물을 주제로한 전시",
-    "tel": "055-680-1014",
-    "host": "사비나미술관",
-    "homepage": "https://www.geojeart.or.kr/"
   },
   {
     "name": "2026 평택시문화재단 기획전시 《평택아트브릿지》",
@@ -429,16 +377,16 @@
     "homepage": "https://www.osan.go.kr/main.do"
   },
   {
-    "name": "2026 통영미술제",
-    "startDate": "20261101",
-    "endDate": "20261130",
-    "time": "10:00~23:00",
-    "place": "강구안문화마당+시민문화회관+남망갤러리",
-    "address": "경상남도 통영시 남망공원길 29(동호동)",
+    "name": "지역·청년 예술인과 함께하는 쉼;콘서트 시즌3",
+    "startDate": "20261114",
+    "endDate": "20261212",
+    "time": "15:00~16:00",
+    "place": "내리마루 문화쉼터",
+    "address": "인천광역시 제물포구 신포로46번길 5 (내동)",
     "charge": "무료",
-    "desc": "충무공역사발자취전+야외조형전+바다의땅수국전+출향작가초대전",
-    "tel": "055-650-4514",
-    "host": "통영미술협회",
+    "desc": "지역, 청년 예술인과 함께하는 클래식, 마술, 퓨전국악, 연극의 하우스 콘서트",
+    "tel": "070-4123-8107",
+    "host": "(재)제물포문화재단",
     "homepage": ""
   },
   {
@@ -465,19 +413,6 @@
     "desc": "전시",
     "tel": "",
     "host": "한국문자조형서예협회",
-    "homepage": ""
-  },
-  {
-    "name": "시립합창단 정기연주회",
-    "startDate": "20261130",
-    "endDate": "20261130",
-    "time": "19:30~21:00",
-    "place": "광양문화예술회관",
-    "address": "전남광주통합특별시 광양시 광양읍 향교길 9-30",
-    "charge": "무료",
-    "desc": "음악",
-    "tel": "",
-    "host": "광양시립합창단",
     "homepage": ""
   },
   {
@@ -572,6 +507,19 @@
     "homepage": "http://www.geumsan.go.kr/daragwon/"
   },
   {
+    "name": "크리스마스칸타타 2026",
+    "startDate": "20261202",
+    "endDate": "20261202",
+    "time": "19:30~21:30",
+    "place": "모악당",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "대중",
+    "tel": "063-270-8024",
+    "host": "우리군민신문사",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
     "name": "경산시립합창단 제32회 정기연주회",
     "startDate": "20261202",
     "endDate": "20261202",
@@ -598,17 +546,30 @@
     "homepage": "http://art.geumjeong.go.kr/"
   },
   {
-    "name": "로비콘서트Ⅷ : My Childhood Diary",
+    "name": "제4회 전북특별자치도교육청 교육가족합창단 정기연주회",
     "startDate": "20261203",
     "endDate": "20261203",
-    "time": "14:00~15:00",
-    "place": "수성아트피아 로비",
-    "address": "대구광역시 수성구 무학로 180",
+    "time": "19:00~21:00",
+    "place": "모악당",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
     "charge": "무료",
-    "desc": "음악회",
-    "tel": "053-668-1800",
-    "host": "수성아트피아",
-    "homepage": "http://www.ssartpia.kr"
+    "desc": "클래식",
+    "tel": "063-270-8025",
+    "host": "전북특별자치도교육청",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "제10회 정기연주회",
+    "startDate": "20261203",
+    "endDate": "20261203",
+    "time": "19:30~21:00",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8026",
+    "host": "오케스트라 판",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "어린이를 위한 음악회Ⅱ",
@@ -650,6 +611,19 @@
     "homepage": "https://www.gdfac.or.kr/product/performance/258417"
   },
   {
+    "name": "로비콘서트Ⅷ : My Childhood Diary",
+    "startDate": "20261203",
+    "endDate": "20261203",
+    "time": "14:00~15:00",
+    "place": "수성아트피아 로비",
+    "address": "대구광역시 수성구 무학로 180",
+    "charge": "무료",
+    "desc": "음악회",
+    "tel": "053-668-1800",
+    "host": "수성아트피아",
+    "homepage": "http://www.ssartpia.kr"
+  },
+  {
     "name": "2시 음악 살롱(시리즈 공연)",
     "startDate": "20261203",
     "endDate": "20261203",
@@ -661,6 +635,32 @@
     "tel": "055-680-1051",
     "host": "거제시문화예술재단",
     "homepage": "https://www.geojeart.or.kr/"
+  },
+  {
+    "name": "Generation",
+    "startDate": "20261204",
+    "endDate": "20261204",
+    "time": "19:00~20:20",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8027",
+    "host": "전주대학교",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "가야금으로 잇는 신(新) 실크로드",
+    "startDate": "20261204",
+    "endDate": "20261204",
+    "time": "19:00~21:00",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "국악",
+    "tel": "063-270-8028",
+    "host": "가야금 앙상블 금하",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "기획전시(미술협회)",
@@ -728,19 +728,6 @@
     "homepage": ""
   },
   {
-    "name": "소년소녀합창단 정기연주회",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "19:30~21:00",
-    "place": "김천시문화예술회관",
-    "address": "경상북도 김천시 운동장길3",
-    "charge": "무료",
-    "desc": "음악회",
-    "tel": "054-420-7827",
-    "host": "경상북도 김천시",
-    "homepage": ""
-  },
-  {
     "name": "과천시립여성합창단 콰이어시리즈3",
     "startDate": "20261204",
     "endDate": "20261204",
@@ -767,6 +754,32 @@
     "homepage": "https://www.bucheonphil.or.kr/"
   },
   {
+    "name": "소년소녀합창단 정기연주회",
+    "startDate": "20261204",
+    "endDate": "20261204",
+    "time": "19:30~21:00",
+    "place": "김천시문화예술회관",
+    "address": "경상북도 김천시 운동장길3",
+    "charge": "무료",
+    "desc": "음악회",
+    "tel": "054-420-7827",
+    "host": "경상북도 김천시",
+    "homepage": ""
+  },
+  {
+    "name": "창작뮤지컬 <쉐도우>",
+    "startDate": "20261204",
+    "endDate": "20261204",
+    "time": "19:30~21:10",
+    "place": "제물포구문화체육센터 공연장",
+    "address": "인천광역시 제물포구 송림로110번길 5-8",
+    "charge": "유료",
+    "desc": "우수공연 초청",
+    "tel": "032-745-3233",
+    "host": "인천광역시 제물포구청",
+    "homepage": "https://cscenter.jemulpo.go.kr/cscenter/fmcs/1"
+  },
+  {
     "name": "윤종신 콘서트",
     "startDate": "20261204",
     "endDate": "20261206",
@@ -780,6 +793,58 @@
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
   },
   {
+    "name": "제3회 씨어터링크 지원 공연<환희의 송가 -교향곡 제9번 합창>",
+    "startDate": "20261204",
+    "endDate": "20261204",
+    "time": "19:30~21:00",
+    "place": "을숙도문화회관 대공연장",
+    "address": "부산광역시 사하구 낙동남로1233번길 25",
+    "charge": "유료",
+    "desc": "웅장한 오케스트라와 합창의 조화를 통해 인간 정신의 숭고함을 드러내고 음악이 지닌 치유와 고양의 힘을 관객에게 전달하고자 하는 공연",
+    "tel": "051-220-5811",
+    "host": "을숙도문화회관+부산내셔널심포니오케스트라",
+    "homepage": "https://www.saha.go.kr/eulsukdo/spclArtInfo/list.do?mId=0201000000"
+  },
+  {
+    "name": "송년음악회",
+    "startDate": "20261205",
+    "endDate": "20261205",
+    "time": "16:00~17:30",
+    "place": "모악당",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8029",
+    "host": "전북특별자치도어린이예술단",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "다문화가족 합창단",
+    "startDate": "20261205",
+    "endDate": "20261205",
+    "time": "19:00~21:00",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8030",
+    "host": "전북특별자치도",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "전북에서 만나는 스페인 음악과 거장 파야",
+    "startDate": "20261205",
+    "endDate": "20261205",
+    "time": "19:00~20:30",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8031",
+    "host": "21세기 현대음악앙상블",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
     "name": "기획전시(미술협회)",
     "startDate": "20261205",
     "endDate": "20261210",
@@ -791,19 +856,6 @@
     "tel": "",
     "host": "전남광주통합특별시 광양시",
     "homepage": ""
-  },
-  {
-    "name": "베베핀 뮤지컬 두근두근 새친구",
-    "startDate": "20261205",
-    "endDate": "20261206",
-    "time": "11:00~15:10",
-    "place": "양산문화예술회관 대공연장",
-    "address": "경상남도 양산시 중앙로 39-1(남부동)",
-    "charge": "유료",
-    "desc": "어린이를 위한 인기캐릭터 베베핀 뮤지컬",
-    "tel": "055-380-0930",
-    "host": "(재)양산문화재단",
-    "homepage": "https://culture.ycf.or.kr/"
   },
   {
     "name": "국립무용단 <향연>",
@@ -858,6 +910,32 @@
     "homepage": "http://www.ssartpia.kr"
   },
   {
+    "name": "2026 TBC·수성아트피아 소년소녀합창단 제14회 정기연주회 <On heart, One Voice>",
+    "startDate": "20261205",
+    "endDate": "20261205",
+    "time": "17:00~18:30",
+    "place": "수성아트피아 대극장",
+    "address": "대구광역시 수성구 무학로 180",
+    "charge": "유료",
+    "desc": "음악회",
+    "tel": "053-668-1800",
+    "host": "수성아트피아",
+    "homepage": "http://www.ssartpia.kr"
+  },
+  {
+    "name": "창작뮤지컬 <쉐도우>",
+    "startDate": "20261205",
+    "endDate": "20261205",
+    "time": "14:00~15:40",
+    "place": "제물포구문화체육센터 공연장",
+    "address": "인천광역시 제물포구 송림로110번길 5-8",
+    "charge": "유료",
+    "desc": "우수공연 초청",
+    "tel": "032-745-3233",
+    "host": "인천광역시 제물포구청",
+    "homepage": "https://cscenter.jemulpo.go.kr/cscenter/fmcs/1"
+  },
+  {
     "name": "호두까기 인형",
     "startDate": "20261205",
     "endDate": "20261205",
@@ -884,6 +962,19 @@
     "homepage": "https://www.geojeart.or.kr/"
   },
   {
+    "name": "베베핀 뮤지컬 두근두근 새친구",
+    "startDate": "20261205",
+    "endDate": "20261206",
+    "time": "11:00~15:10",
+    "place": "양산문화예술회관 대공연장",
+    "address": "경상남도 양산시 중앙로 39-1(남부동)",
+    "charge": "유료",
+    "desc": "어린이를 위한 인기캐릭터 베베핀 뮤지컬",
+    "tel": "055-380-0930",
+    "host": "(재)양산문화재단",
+    "homepage": "https://culture.ycf.or.kr/"
+  },
+  {
     "name": "별의 서재",
     "startDate": "20261205",
     "endDate": "20261205",
@@ -895,6 +986,32 @@
     "tel": "032-760-3400",
     "host": "인천광역시교육청학생교육문화회관",
     "homepage": ""
+  },
+  {
+    "name": "나랏말싸미",
+    "startDate": "20261206",
+    "endDate": "20261206",
+    "time": "19:00~20:20",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "무용",
+    "tel": "063-270-8032",
+    "host": "한유선미리암스발레단",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "더 울림 플루트 앙상블 정기연주회",
+    "startDate": "20261206",
+    "endDate": "20261206",
+    "time": "15:30~17:00",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8033",
+    "host": "더 울림 플루트 앙상블",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "2026년 12월 공연 <김현철의 유쾌한 오케스트라>",
@@ -949,6 +1066,19 @@
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
   },
   {
+    "name": "양신영 첼로 연주회",
+    "startDate": "20261209",
+    "endDate": "20261209",
+    "time": "18:00~19:30",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8034",
+    "host": "양신영",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
     "name": "제951회 금정수요음악회 <신주옥 반주 리사이틀>",
     "startDate": "20261209",
     "endDate": "20261209",
@@ -988,17 +1118,43 @@
     "homepage": "https://ycac.yc.go.kr:448/"
   },
   {
-    "name": "원주시향 제208회·원주시립합창단 제121회 정기연주회",
+    "name": "교수음악회",
     "startDate": "20261210",
     "endDate": "20261210",
     "time": "19:30~21:00",
-    "place": "백운아트홀",
-    "address": "강원특별자치도 원주시 시청로1 (무실동)",
-    "charge": "유료",
-    "desc": "클래식 연주회",
-    "tel": "033-766-0067",
-    "host": "강원특별자치도 원주시립교향악단",
-    "homepage": ""
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "국악",
+    "tel": "063-270-8035",
+    "host": "전북특별자치도립국악원",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "2026 정기연주회",
+    "startDate": "20261210",
+    "endDate": "20261210",
+    "time": "19:00~21:00",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8036",
+    "host": "전주대학교 JJ 스트링 오케스트라",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "제28회 화도진음악회",
+    "startDate": "20261210",
+    "endDate": "20261210",
+    "time": "19:00~20:00",
+    "place": "제물포구문화체육센터 공연장",
+    "address": "인천광역시 제물포구 송림로110번길 5-8",
+    "charge": "무료",
+    "desc": "예술인 초청 공연",
+    "tel": "032-745-3202",
+    "host": "제물포문화원",
+    "homepage": "https://www.jemulpocc.or.kr"
   },
   {
     "name": "문화살롱 4회차",
@@ -1014,6 +1170,19 @@
     "homepage": "https://pajucf.or.kr/main/main.php"
   },
   {
+    "name": "원주시향 제208회·원주시립합창단 제121회 정기연주회",
+    "startDate": "20261210",
+    "endDate": "20261210",
+    "time": "19:30~21:00",
+    "place": "백운아트홀",
+    "address": "강원특별자치도 원주시 시청로1 (무실동)",
+    "charge": "유료",
+    "desc": "클래식 연주회",
+    "tel": "033-766-0067",
+    "host": "강원특별자치도 원주시립교향악단",
+    "homepage": ""
+  },
+  {
     "name": "인천시민과 함께하는 우리 가락 우리춤",
     "startDate": "20261210",
     "endDate": "20261210",
@@ -1025,6 +1194,32 @@
     "tel": "032-760-3400",
     "host": "인천광역시교육청학생교육문화회관",
     "homepage": ""
+  },
+  {
+    "name": "2026 송년음악회",
+    "startDate": "20261211",
+    "endDate": "20261211",
+    "time": "19:30~21:00",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8037",
+    "host": "전주시립교향악단",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "2026 강정금 피아노 독주회",
+    "startDate": "20261211",
+    "endDate": "20261211",
+    "time": "19:00~20:30",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8038",
+    "host": "강정금",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "구립소년소녀합창단 정기공연",
@@ -1066,19 +1261,6 @@
     "homepage": ""
   },
   {
-    "name": "송년 콘서트",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "time": "19:30~21:00",
-    "place": "김천시문화예술회관",
-    "address": "경상북도 김천시 운동장길3",
-    "charge": "유료",
-    "desc": "음악회",
-    "tel": "054-420-7824",
-    "host": "경상북도 김천시",
-    "homepage": ""
-  },
-  {
     "name": "파주 브랜드 공연(가제)",
     "startDate": "20261211",
     "endDate": "20261211",
@@ -1090,6 +1272,19 @@
     "tel": "031-950-8432",
     "host": "파주문화재단",
     "homepage": "https://pajucf.or.kr/main/main.php"
+  },
+  {
+    "name": "송년 콘서트",
+    "startDate": "20261211",
+    "endDate": "20261211",
+    "time": "19:30~21:00",
+    "place": "김천시문화예술회관",
+    "address": "경상북도 김천시 운동장길3",
+    "charge": "유료",
+    "desc": "음악회",
+    "tel": "054-420-7824",
+    "host": "경상북도 김천시",
+    "homepage": ""
   },
   {
     "name": "뮤지컬 <오지게 재밌는 가시나들>",
@@ -1142,6 +1337,58 @@
     "tel": "",
     "host": "(주)충청타임즈",
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
+  },
+  {
+    "name": "제51회 굿모닝콘서트<GOOD MORNING CIK>",
+    "startDate": "20261211",
+    "endDate": "20261211",
+    "time": "11:00~12:00",
+    "place": "을숙도문화회관 소공연장",
+    "address": "부산광역시 사하구 낙동남로1233번길 25",
+    "charge": "유료",
+    "desc": "다양한 장르의 음악을 CIK만의 감성과 에너지로 풀어내어 관객들에게 즐거움과 감동을 전하고자하는 공연",
+    "tel": "051-220-5811",
+    "host": "을숙도문화회관",
+    "homepage": "https://www.saha.go.kr/eulsukdo/spclArtInfo/list.do?mId=0201000000"
+  },
+  {
+    "name": "2026 임창정 콘서트",
+    "startDate": "20261212",
+    "endDate": "20261212",
+    "time": "17:00~19:00",
+    "place": "모악당",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "대중",
+    "tel": "063-270-8039",
+    "host": "전북특별자치도+한국소리문화의전당 학교법인 우석학원",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "뮤지컬 그림자극 브레멘 음악대",
+    "startDate": "20261212",
+    "endDate": "20261212",
+    "time": "19:00~20:30",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "복합",
+    "tel": "063-270-8040",
+    "host": "사랑나무앙상블",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "결",
+    "startDate": "20261212",
+    "endDate": "20261212",
+    "time": "19:00~20:30",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8041",
+    "host": "소리애",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "탐미회 한국화 전시전",
@@ -1248,6 +1495,19 @@
     "homepage": "https://www.jangseong.go.kr/home/www/openinfo/openinfo_15/openinfo_15_01"
   },
   {
+    "name": "2026년 양주시립예술단 송년음악회",
+    "startDate": "20261212",
+    "endDate": "20261212",
+    "time": "17:00~18:30",
+    "place": "경기섬유지원센터 컨벤션홀",
+    "address": "경기도 양주시 평화로 1215",
+    "charge": "무료",
+    "desc": "송년음악회",
+    "tel": "031-8082-5654",
+    "host": "경기도 양주시립예술단",
+    "homepage": ""
+  },
+  {
     "name": "이은결 30주년 <ONE OF ONE>",
     "startDate": "20261212",
     "endDate": "20261212",
@@ -1285,6 +1545,45 @@
     "tel": "",
     "host": "인천경제자유구역청  인천문화재단  트라이보울",
     "homepage": ""
+  },
+  {
+    "name": "팥죽할멈과 호랑이",
+    "startDate": "20261212",
+    "endDate": "20261213",
+    "time": "15:00~16:30",
+    "place": "강진아트홀 대공연장",
+    "address": "전남광주통합특별시 강진군 강진읍 영랑로1길 9",
+    "charge": "유료",
+    "desc": "전통공연",
+    "tel": "061-430-3345",
+    "host": "전남광주통합특별시 강진군청",
+    "homepage": "https://www.gangjin.go.kr/arthall/"
+  },
+  {
+    "name": "SORI:Sound in Motion",
+    "startDate": "20261213",
+    "endDate": "20261213",
+    "time": "18:00~19:30",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8043",
+    "host": "진소리",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "제7회 전북원음방송 원음합창단 정기연주회",
+    "startDate": "20261213",
+    "endDate": "20261213",
+    "time": "14:30~16:00",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8042",
+    "host": "(재)원음방송",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "이은결 30주년 <ONE OF ONE>",
@@ -1336,7 +1635,46 @@
     "desc": "파주시민을 위한 헤이리챔버오케스트라 송년음악회",
     "tel": "031-946-8551",
     "host": "사단법인 헤이리",
-    "homepage": ""
+    "homepage": "https://pajucf.or.kr/main/main.php"
+  },
+  {
+    "name": "구군 문예회괸 공연 활성화 지원<명작의 선율-시네마 콘서트>",
+    "startDate": "20261215",
+    "endDate": "20261215",
+    "time": "19:30~21:00",
+    "place": "을숙도문화회관 대공연장",
+    "address": "부산광역시 사하구 낙동남로1233번길 25",
+    "charge": "무료",
+    "desc": "연말 시즌 분위기에 가족 모두 함께 즐길 수 있는 시네마 영화음악 콘서트",
+    "tel": "051-220-5811",
+    "host": "홀톤심포니오케스트라+을숙도문화회관+영도문화예술회관",
+    "homepage": "https://www.saha.go.kr/eulsukdo/spclArtInfo/list.do?mId=0201000000"
+  },
+  {
+    "name": "신아름 피아노 독주회",
+    "startDate": "20261216",
+    "endDate": "20261216",
+    "time": "19:00~21:00",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8044",
+    "host": "신아름",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "박찬근 피아노 독주회",
+    "startDate": "20261216",
+    "endDate": "20261216",
+    "time": "19:00~20:30",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8045",
+    "host": "박찬근",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "제177회 정기연주회<헨델: 메시아>",
@@ -1389,6 +1727,32 @@
     "tel": "051-519-5664",
     "host": "금정문화회관",
     "homepage": "http://art.geumjeong.go.kr/"
+  },
+  {
+    "name": "송년국악큰잔치",
+    "startDate": "20261217",
+    "endDate": "20261217",
+    "time": "19:30~21:00",
+    "place": "모악당",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "국악",
+    "tel": "063-270-8046",
+    "host": "전북특별자치도립국악원",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "이수아 바이올린 독주회",
+    "startDate": "20261217",
+    "endDate": "20261217",
+    "time": "19:00~20:30",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8047",
+    "host": "이수아",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "과천시립교향악단 콘서트시리즈7",
@@ -1456,6 +1820,19 @@
     "homepage": "http://www.geumsan.go.kr/daragwon/"
   },
   {
+    "name": "라다운 바이올린 독주회",
+    "startDate": "20261218",
+    "endDate": "20261218",
+    "time": "19:30~21:00",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8048",
+    "host": "라다운",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
     "name": "해비치아트 전시",
     "startDate": "20261218",
     "endDate": "20261225",
@@ -1495,6 +1872,19 @@
     "homepage": "https://www.gcart.or.kr"
   },
   {
+    "name": "2026년 제물포구 송년음악회",
+    "startDate": "20261218",
+    "endDate": "20261218",
+    "time": "19:00~20:40",
+    "place": "제물포구문화회관",
+    "address": "인천광역시 제물포구 축항대로296번길 81 (신흥동3가)",
+    "charge": "무료",
+    "desc": "지역 예술단체와 초청가수 공연으로 이루어진 제물포구 구민을 위한 송년음악회",
+    "tel": "070-4123-8943",
+    "host": "(재)제물포문화재단",
+    "homepage": ""
+  },
+  {
     "name": "기획공연 <뮤지컬-사의찬미>",
     "startDate": "20261218",
     "endDate": "20261219",
@@ -1519,6 +1909,45 @@
     "tel": "02-2692-4266",
     "host": "강서아트리움",
     "homepage": "https://culture.gangseo.seoul.kr"
+  },
+  {
+    "name": "다원 소통왕 말자할매 더재즈쇼",
+    "startDate": "20261218",
+    "endDate": "20261218",
+    "time": "19:20~20:50",
+    "place": "무안군승달문화예술회관",
+    "address": "전남광주통합특별시 무안군 무안읍 창포로 8",
+    "charge": "유료",
+    "desc": "다원",
+    "tel": "061-450-4090",
+    "host": "전남광주통합특별시 무안군청",
+    "homepage": "http://www.muan.go.kr/culture"
+  },
+  {
+    "name": "이희문 쏭품스토리즈2 <강남무지개>",
+    "startDate": "20261219",
+    "endDate": "20261219",
+    "time": "17:00~18:10",
+    "place": "모악당",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "대중",
+    "tel": "063-270-8049",
+    "host": "전북특별자치도+한국소리문화의전당 학교법인 우석학원",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "윤요한 피아노 독주회",
+    "startDate": "20261219",
+    "endDate": "20261219",
+    "time": "15:00~17:00",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8050",
+    "host": "아름",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "제 95회 정기연주회 베토벤 합창",
@@ -1612,6 +2041,45 @@
     "homepage": "https://hac.hcf.or.kr/index.do"
   },
   {
+    "name": "세향국악오케스트라 송년음악회 with 김덕수",
+    "startDate": "20261219",
+    "endDate": "20261219",
+    "time": "17:00~18:30",
+    "place": "거제문화예술회관 대극장",
+    "address": "경상남도 거제시 장승로 145",
+    "charge": "유료",
+    "desc": "김덕수의 송년음악회 공연",
+    "tel": "055-680-1051",
+    "host": "거제시문화예술재단, 세향국악오케스트라",
+    "homepage": "https://www.geojeart.or.kr/"
+  },
+  {
+    "name": "2026 찾아가는 낭만보이스 성우씨어터",
+    "startDate": "20261219",
+    "endDate": "20261220",
+    "time": "16:00~18:00",
+    "place": "강진아트홀 대공연장",
+    "address": "전남광주통합특별시 강진군 강진읍 영랑로1길 9",
+    "charge": "무료",
+    "desc": "더빙극",
+    "tel": "061-430-3345",
+    "host": "전남광주통합특별시 강진군청",
+    "homepage": "https://www.gangjin.go.kr/arthall/"
+  },
+  {
+    "name": "김해시립청소년교향악단 제29회 정기연주회 베토벤 교향곡 9번",
+    "startDate": "20261219",
+    "endDate": "20261219",
+    "time": "17:00~18:30",
+    "place": "김해문화의전당 마루홀",
+    "address": "경상남도 김해시 김해대로 2060",
+    "charge": "무료",
+    "desc": "시립청소년교향악단 정기연주회",
+    "tel": "",
+    "host": "김해시립청소년교향악단",
+    "homepage": "https://www.gimhae.go.kr/07025/07445/07831.web"
+  },
+  {
     "name": "가족 무용극<루돌프>",
     "startDate": "20261219",
     "endDate": "20261219",
@@ -1636,19 +2104,6 @@
     "tel": "053-320-5120",
     "host": "(재)행복북구문화재단",
     "homepage": "http://www.hbcf.or.kr/front/"
-  },
-  {
-    "name": "세향국악오케스트라 송년음악회 with 김덕수",
-    "startDate": "20261219",
-    "endDate": "20261219",
-    "time": "17:00~18:30",
-    "place": "거제문화예술회관 대극장",
-    "address": "경상남도 거제시 장승로 145",
-    "charge": "유료",
-    "desc": "김덕수의 송년음악회 공연",
-    "tel": "055-680-1051",
-    "host": "거제시문화예술재단, 세향국악오케스트라",
-    "homepage": "https://www.geojeart.or.kr/"
   },
   {
     "name": "2026년 서구 청소년오케스트라 정기연주회(예정)",
@@ -1677,6 +2132,32 @@
     "homepage": ""
   },
   {
+    "name": "제5회 정기연주회",
+    "startDate": "20261220",
+    "endDate": "20261220",
+    "time": "19:30~21:00",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8051",
+    "host": "사)전주시민오케스트라",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "바리톤 조지훈 독창회",
+    "startDate": "20261220",
+    "endDate": "20261220",
+    "time": "15:00~16:30",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8052",
+    "host": "조지훈",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
     "name": "뮤지컬 백설공주와 샤넬왕자",
     "startDate": "20261220",
     "endDate": "20261220",
@@ -1701,6 +2182,19 @@
     "tel": "054-639-6565",
     "host": "대한무용협회영주지부",
     "homepage": ""
+  },
+  {
+    "name": "2026 수성대합창제 - 우리",
+    "startDate": "20261220",
+    "endDate": "20261220",
+    "time": "17:00~18:30",
+    "place": "수성아트피아 대극장",
+    "address": "대구광역시 수성구 무학로 180",
+    "charge": "유료",
+    "desc": "음악회",
+    "tel": "053-668-1800",
+    "host": "수성아트피아",
+    "homepage": "http://www.ssartpia.kr"
   },
   {
     "name": "법정실무교육",
@@ -1742,6 +2236,45 @@
     "homepage": ""
   },
   {
+    "name": "제250회 송년음악회",
+    "startDate": "20261223",
+    "endDate": "20261223",
+    "time": "19:30~21:00",
+    "place": "모악당",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8053",
+    "host": "전주시립국악단",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "159회 정기연주회",
+    "startDate": "20261223",
+    "endDate": "20261223",
+    "time": "19:30~21:00",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8054",
+    "host": "전주시립합창단",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "누오보 챔버 플레이어스 정기연주회",
+    "startDate": "20261223",
+    "endDate": "20261223",
+    "time": "19:00~20:30",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8055",
+    "host": "누오보 챔버 플레이어스",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
     "name": "피노키오 유아스쿨 전시회",
     "startDate": "20261223",
     "endDate": "20261224",
@@ -1781,6 +2314,32 @@
     "homepage": "https://www.gcart.or.kr"
   },
   {
+    "name": "뮤지컬 <난타>",
+    "startDate": "20261223",
+    "endDate": "20261227",
+    "time": "19:30~21:00",
+    "place": "수성아트피아 대극장",
+    "address": "대구광역시 수성구 무학로 180",
+    "charge": "유료",
+    "desc": "뮤지컬",
+    "tel": "053-668-1800",
+    "host": "수성아트피아",
+    "homepage": "http://www.ssartpia.kr"
+  },
+  {
+    "name": "해피메리수성 <어린왕자, 다시 장미를 만나다>",
+    "startDate": "20261223",
+    "endDate": "20261223",
+    "time": "19:30~21:00",
+    "place": "수성아트피아 소극장",
+    "address": "대구광역시 수성구 무학로 180",
+    "charge": "유료",
+    "desc": "음악회",
+    "tel": "053-668-1800",
+    "host": "수성아트피아",
+    "homepage": "http://www.ssartpia.kr"
+  },
+  {
     "name": "제342회 정기연주회<베토벤: 교향곡 9번>",
     "startDate": "20261223",
     "endDate": "20261223",
@@ -1805,6 +2364,19 @@
     "tel": "051-519-5664",
     "host": "금정문화회관",
     "homepage": "http://art.geumjeong.go.kr/"
+  },
+  {
+    "name": "로멘스 크리스마스 콘서트",
+    "startDate": "20261224",
+    "endDate": "20261224",
+    "time": "19:30~21:00",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8056",
+    "host": "스테이지 바른",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "이은결 <TRACK>-청주 특별 공연",
@@ -1833,6 +2405,19 @@
     "homepage": "https://hac.hcf.or.kr/index.do"
   },
   {
+    "name": "기획공연 EVE Night CONCERT",
+    "startDate": "20261224",
+    "endDate": "20261224",
+    "time": "19:00~20:40",
+    "place": "김천시문화예술회관",
+    "address": "경상북도 김천시 운동장길3",
+    "charge": "유료",
+    "desc": "음악회",
+    "tel": "054-420-7824",
+    "host": "경상북도 김천시",
+    "homepage": ""
+  },
+  {
     "name": "2026 카즈미 타테이시 트리오 내한공연 - 크리스마스, 재즈를 만나다-",
     "startDate": "20261224",
     "endDate": "20261224",
@@ -1846,6 +2431,19 @@
     "homepage": "https://www.gdfac.or.kr/product/performance/258456"
   },
   {
+    "name": "해피메리수성 <정은주의 선물>",
+    "startDate": "20261224",
+    "endDate": "20261224",
+    "time": "19:30~21:00",
+    "place": "수성아트피아 소극장",
+    "address": "대구광역시 수성구 무학로 180",
+    "charge": "유료",
+    "desc": "음악회",
+    "tel": "053-668-1800",
+    "host": "수성아트피아",
+    "homepage": "http://www.ssartpia.kr"
+  },
+  {
     "name": "나윤선 크리스마스 콘서트",
     "startDate": "20261224",
     "endDate": "20261224",
@@ -1857,6 +2455,32 @@
     "tel": "031-669-0813",
     "host": "평택시문화재단",
     "homepage": ""
+  },
+  {
+    "name": "에버그린앙상블 사랑나눔 콘서트",
+    "startDate": "20261225",
+    "endDate": "20261225",
+    "time": "18:00~19:00",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8057",
+    "host": "JB아트컴퍼니",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "해피메리수성 <아르스노바의 크리스마스 선물>",
+    "startDate": "20261225",
+    "endDate": "20261225",
+    "time": "14:00~15:30",
+    "place": "수성아트피아 소극장",
+    "address": "대구광역시 수성구 무학로 180",
+    "charge": "유료",
+    "desc": "음악회",
+    "tel": "053-668-1800",
+    "host": "수성아트피아",
+    "homepage": "http://www.ssartpia.kr"
   },
   {
     "name": "스테이지엠 크리스마스 영화음악  캐롤 콘서트 2026 - 인천",
@@ -1885,6 +2509,45 @@
     "homepage": "https://www.geojeart.or.kr/"
   },
   {
+    "name": "라이브 시트콤 뮤지컬 <인싸가족>-전주",
+    "startDate": "20261226",
+    "endDate": "20261227",
+    "time": "11:00~17:50",
+    "place": "모악당",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "아동극",
+    "tel": "063-270-8058",
+    "host": "주식회사 씬앤뮤지스",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "송년음악회",
+    "startDate": "20261226",
+    "endDate": "20261226",
+    "time": "15:00~17:00",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "유료",
+    "desc": "클래식",
+    "tel": "063-270-8059",
+    "host": "호남오페라단",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "제3회 정기연주회",
+    "startDate": "20261226",
+    "endDate": "20261226",
+    "time": "15:00~17:00",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8060",
+    "host": "인사운드비올리스트 앙상블",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
     "name": "2026 송년음악회",
     "startDate": "20261226",
     "endDate": "20261226",
@@ -1896,6 +2559,32 @@
     "tel": "062-350-4564",
     "host": "전남광주통합특별시 서구",
     "homepage": ""
+  },
+  {
+    "name": "제12회 정기연주회",
+    "startDate": "20261227",
+    "endDate": "20261227",
+    "time": "18:30~20:00",
+    "place": "연지홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "클래식",
+    "tel": "063-270-8061",
+    "host": "사)전북예술문화원 하나임오케스트라",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
+  },
+  {
+    "name": "전북무용협회 기획공연",
+    "startDate": "20261227",
+    "endDate": "20261227",
+    "time": "19:00~20:30",
+    "place": "명인홀",
+    "address": "전북특별자치도 전주시 덕진구 소리로 31",
+    "charge": "무료",
+    "desc": "무용",
+    "tel": "063-270-8062",
+    "host": "사)대한무용협회 전북특별자치도지회",
+    "homepage": "https://www.sori21.co.kr/site/1/main"
   },
   {
     "name": "우리의 노래, 꿈으로 새긴 희망의 발자국 <일요음악회>",
@@ -1911,11 +2600,24 @@
     "homepage": "http://www.ssartpia.kr"
   },
   {
-    "name": "EMTION <젊은 예술가 리사이틀>",
+    "name": "베이시스트 이기욱 리사이틀 <젊은 예술가 리사이틀>",
     "startDate": "20261230",
     "endDate": "20261230",
     "time": "19:30~21:00",
     "place": "수성아트피아 소극장",
+    "address": "대구광역시 수성구 무학로 180",
+    "charge": "유료",
+    "desc": "음악회",
+    "tel": "053-668-1800",
+    "host": "수성아트피아",
+    "homepage": "http://www.ssartpia.kr"
+  },
+  {
+    "name": "2026 수성아트피아 송년음악회",
+    "startDate": "20261231",
+    "endDate": "20261231",
+    "time": "19:30~21:00",
+    "place": "수성아트피아 대극장",
     "address": "대구광역시 수성구 무학로 180",
     "charge": "유료",
     "desc": "음악회",
