@@ -566,7 +566,7 @@
  "https://festival.phcf.or.kr/fireWorks/intro.do": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-11-29T00:57:20.304Z"
+  "checkedAt": "2026-12-02T15:53:52.300Z"
  },
  "https://hongju.or.kr/home/content.do?menu_cd=000064": {
   "state": "ok",
@@ -1067,7 +1067,7 @@
  "https://www.cng.go.kr/01659/02144/03803.web": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-11-29T00:57:20.304Z",
+  "checkedAt": "2026-12-02T15:53:52.300Z",
   "error": "20"
  },
  "https://www.cng.go.kr/01659/02139/03797.web": {
@@ -1254,9 +1254,7 @@
  "https://www.creatorfesta.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-25T03:17:12.567Z",
-  "suspect": true,
-  "lastError": "20"
+  "checkedAt": "2026-12-02T15:53:52.300Z"
  },
  "https://www.hsg.go.kr/tour/contents.do?key=1375&": {
   "state": "ok",
@@ -3437,7 +3435,7 @@
  "https://gwurc.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-25T03:17:12.567Z"
+  "checkedAt": "2026-12-02T15:53:52.300Z"
  },
  "http://www.seoulcl.kr/main/index.html": {
   "state": "ok",
@@ -3470,7 +3468,7 @@
  "https://www.jcia.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-25T03:17:12.567Z",
+  "checkedAt": "2026-12-02T15:53:52.300Z",
   "final": "https://www.jcia.or.kr/cf/index.do"
  },
  "https://soomyland.com/main/main.php": {
@@ -3512,12 +3510,12 @@
  "https://sslaf.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-25T03:17:12.567Z"
+  "checkedAt": "2026-12-02T15:53:52.300Z"
  },
  "https://겨울엔양평.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-11-25T03:17:12.567Z",
+  "checkedAt": "2026-12-02T15:53:52.300Z",
   "final": "https://xn--h89ak68bzfap6a619b.kr/"
  },
  "https://dongjangkun.com/index.php": {
@@ -3551,5 +3549,10 @@
   "status": 200,
   "checkedAt": "2026-12-01T09:17:03.288Z",
   "final": "https://comicw.net/"
+ },
+ "https://litt.ly/gwangbok_treefestival": {
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-02T15:53:52.300Z"
  }
 }

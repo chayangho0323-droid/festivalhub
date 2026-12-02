@@ -108085,5 +108085,155 @@
         }
       ]
     }
+  },
+  {
+    "contentid": "s50ui2o",
+    "name": "광복로겨울빛트리축제",
+    "startDate": "20261204",
+    "endDate": "20270131",
+    "address": "부산광역시 중구 광복중앙로 2",
+    "lat": "35.0995432",
+    "lng": "129.0314651",
+    "venuePhoto": {
+      "image": "http://tong.visitkorea.or.kr/cms/resource/11/3049611_image2_1.JPG",
+      "name": "광복로패션거리",
+      "dist": 151
+    },
+    "image": "",
+    "overview": "크리스마스트리장식+성탄음악행사+시민참여행사+점등식 등",
+    "tourOverview": "",
+    "tel": "051-600-4085",
+    "homepage": "",
+    "eventplace": "광복로 및 중구 관내 일원",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "부산광역시 중구청",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "광복로패션거리",
+        "dist": 151,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/11/3049611_image2_1.JPG",
+        "addr": "부산광역시 중구 광복로 72-1 (광복동2가)"
+      },
+      {
+        "name": "관수옥과 초량왜관 터",
+        "dist": 159,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/24/3049224_image2_1.JPG",
+        "addr": "부산광역시 중구 용두산길 37-55"
+      },
+      {
+        "name": "대각사(부산)",
+        "dist": 184,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3049439_image2_1.JPG",
+        "addr": "부산광역시 중구 광복중앙로 19 (신창동1가)"
+      },
+      {
+        "name": "자갈치 크루즈",
+        "dist": 313,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/18/3064818_image2_1.JPG",
+        "addr": "부산광역시 중구 자갈치해안로 60 (남포동4가)"
+      },
+      {
+        "name": "부산영화체험박물관",
+        "dist": 316,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/19/3539019_image2_1.jpg",
+        "addr": "부산광역시 중구 대청로126번길 12"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "할매가야밀면",
+        "dist": 69,
+        "image": "",
+        "addr": "부산광역시 중구 광복로 56-14"
+      },
+      {
+        "name": "부산명물횟집",
+        "dist": 269,
+        "image": "",
+        "addr": "부산광역시 중구 자갈치해안로 55"
+      },
+      {
+        "name": "18번완당집",
+        "dist": 274,
+        "image": "",
+        "addr": "부산광역시 중구 비프광장로 31"
+      },
+      {
+        "name": "이재모피자 본점",
+        "dist": 298,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/38/2836438_image2_1.jpg",
+        "addr": "부산광역시 중구 광복중앙로 31 (신창동1가, 중앙아파트)"
+      },
+      {
+        "name": "카페제노아",
+        "dist": 408,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/22/2952922_image2_1.jpg",
+        "addr": "부산광역시 중구 중구로29번길 17 (부평동1가)"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "station": {
+        "name": "남포",
+        "lines": [
+          "부산 도시철도 1호선"
+        ],
+        "dist": 355,
+        "walkMin": 5
+      },
+      "stops": [
+        {
+          "name": "비프광장",
+          "dist": 152,
+          "walkMin": 2
+        },
+        {
+          "name": "남포동",
+          "dist": 183,
+          "walkMin": 3
+        }
+      ],
+      "parking": [
+        {
+          "name": "용두산 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 292,
+          "fee": "기본 10분 500원 · 추가 10분 500원 · 1일 15,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-600-4556",
+          "dist": 328,
+          "walkMin": 5
+        },
+        {
+          "name": "신창 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 44,
+          "fee": "기본 10분 500원 · 추가 10분 500원 · 1일 15,000원",
+          "hours": "08:00~21:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-600-4556",
+          "dist": 421,
+          "walkMin": 6
+        },
+        {
+          "name": "건어물시장 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 11,
+          "fee": "기본 10분 500원 · 추가 10분 500원",
+          "hours": "08:00~19:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-600-4556",
+          "dist": 292,
+          "walkMin": 4
+        }
+      ]
+    }
   }
 ]
