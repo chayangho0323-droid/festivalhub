@@ -1,4 +1,10 @@
 {
+  "140682": {
+    "tier": 0,
+    "query": "",
+    "photos": [],
+    "checked": "20261204"
+  },
   "617992": {
     "tier": 1,
     "query": "광주비엔날레",
@@ -202,6 +208,21 @@
     "query": "",
     "photos": [],
     "checked": "20261007"
+  },
+  "2702333": {
+    "tier": 2,
+    "query": "광안리해수욕장",
+    "photos": [
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/41/2952341.jpg",
+        "title": "광안리해수욕장",
+        "keyword": "광안리해수욕장, 부산광역시 수영구, 광안리해변, 바닷가, 바다, 별바다부산, 부산야간관광",
+        "location": "부산광역시 수영구 광안동",
+        "month": "202205",
+        "photographer": "디자인글꼴"
+      }
+    ],
+    "checked": "20261204"
   },
   "2720203": {
     "tier": 0,
@@ -421,6 +442,21 @@
       }
     ],
     "checked": "20261021"
+  },
+  "3073454": {
+    "tier": 2,
+    "query": "광화문광장",
+    "photos": [
+      {
+        "url": "https://tong.visitkorea.or.kr/cms2/website/03/3551103.jpg",
+        "title": "광화문광장",
+        "keyword": "광화문광장, 서울특별시 종로구, 차도, 드론촬영, 드론사진, 항공촬영, 7월 추천여행지, 사진기자단, 프레임코리아3기",
+        "location": "서울특별시 종로구 세종로",
+        "month": "202507",
+        "photographer": "서문교"
+      }
+    ],
+    "checked": "20261204"
   },
   "3107059": {
     "tier": 2,
@@ -1294,6 +1330,24 @@
     "query": "",
     "photos": [],
     "checked": "20261203"
+  },
+  "4185155": {
+    "tier": 0,
+    "query": "",
+    "photos": [],
+    "checked": "20261204"
+  },
+  "4185167": {
+    "tier": 0,
+    "query": "",
+    "photos": [],
+    "checked": "20261204"
+  },
+  "4185183": {
+    "tier": 0,
+    "query": "",
+    "photos": [],
+    "checked": "20261204"
   },
   "s19r73d5": {
     "tier": 0,
@@ -2904,7 +2958,7 @@
         "photographer": "강시몬"
       }
     ],
-    "checked": "20261103"
+    "checked": "20261204"
   },
   "s5oy8sb": {
     "tier": 0,
@@ -2916,13 +2970,13 @@
     "tier": 0,
     "query": "",
     "photos": [],
-    "checked": "20261103"
+    "checked": "20261204"
   },
   "s1u6b6q5": {
     "tier": 0,
     "query": "",
     "photos": [],
-    "checked": "20261103"
+    "checked": "20261204"
   },
   "s1gwlo7x": {
     "tier": 2,
