@@ -429,32 +429,6 @@
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
   },
   {
-    "name": "Generation",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "19:00~20:20",
-    "place": "연지홀",
-    "address": "전북특별자치도 전주시 덕진구 소리로 31",
-    "charge": "무료",
-    "desc": "클래식",
-    "tel": "063-270-8027",
-    "host": "전주대학교",
-    "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
-    "name": "가야금으로 잇는 신(新) 실크로드",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "19:00~21:00",
-    "place": "명인홀",
-    "address": "전북특별자치도 전주시 덕진구 소리로 31",
-    "charge": "무료",
-    "desc": "국악",
-    "tel": "063-270-8028",
-    "host": "가야금 앙상블 금하",
-    "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
     "name": "기획전시(미술협회)",
     "startDate": "20261204",
     "endDate": "20261210",
@@ -465,19 +439,6 @@
     "desc": "전시",
     "tel": "",
     "host": "전남광주통합특별시 광양시",
-    "homepage": ""
-  },
-  {
-    "name": "호두까기 인형",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "10:10~14:00",
-    "place": "광양문화예술회관",
-    "address": "전남광주통합특별시 광양시 광양읍 향교길 9-30",
-    "charge": "유료",
-    "desc": "뮤지컬",
-    "tel": "",
-    "host": "극단키즈샘",
     "homepage": ""
   },
   {
@@ -494,84 +455,6 @@
     "homepage": ""
   },
   {
-    "name": "2026 시민과 함께하는 시 낭송회",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "18:30~20:00",
-    "place": "148 아트스퀘어(예정)",
-    "address": "경상북도 영주시 대학로 77",
-    "charge": "무료",
-    "desc": "예술",
-    "tel": "054-639-6565",
-    "host": "한국문인협회 영주지부",
-    "homepage": ""
-  },
-  {
-    "name": "7080 밴드 초청 공연 <불꽃 밴드>",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "19:30~21:00",
-    "place": "북부문화예술회관 대극장",
-    "address": "경기도 평택시 경기대로 1366",
-    "charge": "유료",
-    "desc": "70-80 명품 밴드 초청 공연",
-    "tel": "031-669-0914",
-    "host": "평택시문화재단",
-    "homepage": ""
-  },
-  {
-    "name": "과천시립여성합창단 콰이어시리즈3",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "19:30~21:00",
-    "place": "과천시민회관 대극장",
-    "address": "경기도 과천시 통영로 5",
-    "charge": "유료",
-    "desc": "클래식",
-    "tel": "02-2009-9700",
-    "host": "경기도 과천시",
-    "homepage": "https://www.gcart.or.kr"
-  },
-  {
-    "name": "기획연주회 <재즈와 캐롤>",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "19:30~21:30",
-    "place": "부천아트센터 콘서트홀",
-    "address": "경기도 부천시 원미구 소향로 165",
-    "charge": "유료",
-    "desc": "부천시립합창단 연주회",
-    "tel": "032-327-7523",
-    "host": "부천시립예술단",
-    "homepage": "https://www.bucheonphil.or.kr/"
-  },
-  {
-    "name": "소년소녀합창단 정기연주회",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "19:30~21:00",
-    "place": "김천시문화예술회관",
-    "address": "경상북도 김천시 운동장길3",
-    "charge": "무료",
-    "desc": "음악회",
-    "tel": "054-420-7827",
-    "host": "경상북도 김천시",
-    "homepage": ""
-  },
-  {
-    "name": "창작뮤지컬 <쉐도우>",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "19:30~21:10",
-    "place": "제물포구문화체육센터 공연장",
-    "address": "인천광역시 제물포구 송림로110번길 5-8",
-    "charge": "유료",
-    "desc": "우수공연 초청",
-    "tel": "032-745-3233",
-    "host": "인천광역시 제물포구청",
-    "homepage": "https://cscenter.jemulpo.go.kr/cscenter/fmcs/1"
-  },
-  {
     "name": "윤종신 콘서트",
     "startDate": "20261204",
     "endDate": "20261206",
@@ -583,19 +466,6 @@
     "tel": "",
     "host": "드림티켓",
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
-  },
-  {
-    "name": "제3회 씨어터링크 지원 공연<환희의 송가 -교향곡 제9번 합창>",
-    "startDate": "20261204",
-    "endDate": "20261204",
-    "time": "19:30~21:00",
-    "place": "을숙도문화회관 대공연장",
-    "address": "부산광역시 사하구 낙동남로1233번길 25",
-    "charge": "유료",
-    "desc": "웅장한 오케스트라와 합창의 조화를 통해 인간 정신의 숭고함을 드러내고 음악이 지닌 치유와 고양의 힘을 관객에게 전달하고자 하는 공연",
-    "tel": "051-220-5811",
-    "host": "을숙도문화회관+부산내셔널심포니오케스트라",
-    "homepage": "https://www.saha.go.kr/eulsukdo/spclArtInfo/list.do?mId=0201000000"
   },
   {
     "name": "송년음악회",

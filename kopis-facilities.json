@@ -10406,5 +10406,37 @@
     "lng": 127.26720780000005,
     "tel": "031-766-7585",
     "homepage": "http://edutheater.co.kr/"
+  },
+  "FC003362": {
+    "name": "김수현드라마아트홀",
+    "address": "충청북도 청주시 상당구 우암산로41번길 21(수동)",
+    "lat": 36.6413094,
+    "lng": 127.4941215,
+    "tel": "043-225-9262",
+    "homepage": "http://kimsoohyundrama.org/"
+  },
+  "FC002396": {
+    "name": "건양대학교",
+    "address": "충청남도 논산시 은진면 대학로 121",
+    "lat": 36.1821463,
+    "lng": 127.1086932,
+    "tel": "041-746-5114",
+    "homepage": "https://www.konyang.ac.kr/kor.do"
+  },
+  "FC005241": {
+    "name": "MoN Takanawa: The Museum of Narratives [일본 도쿄]",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "tel": "",
+    "homepage": ""
+  },
+  "FC004271": {
+    "name": "카페 인더볼 (inthebowl)",
+    "address": "경기도 용인시 수지구 동천로113번길 22-10 (동천동)",
+    "lat": 37.3353185,
+    "lng": 127.0907505,
+    "tel": "",
+    "homepage": "https://www.instagram.com/space_inthebowl"
   }
 }
