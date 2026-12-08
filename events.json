@@ -390,19 +390,6 @@
     "homepage": ""
   },
   {
-    "name": "전시",
-    "startDate": "20261201",
-    "endDate": "20261207",
-    "time": "09:00~22:00",
-    "place": "소1전시실",
-    "address": "충청북도 청주시 서원구 흥덕로 69",
-    "charge": "유료",
-    "desc": "전시",
-    "tel": "",
-    "host": "연제호",
-    "homepage": "https://www.cheongju.go.kr/ac/index.do"
-  },
-  {
     "name": "기획전시(미술협회)",
     "startDate": "20261204",
     "endDate": "20261210",
