@@ -10654,5 +10654,21 @@
     "lng": 126.9294188,
     "tel": "",
     "homepage": ""
+  },
+  "FC002848": {
+    "name": "스타인웨이 갤러리 서울",
+    "address": "서울특별시 서초구 반포대로 25(서초동)",
+    "lat": 37.4826551,
+    "lng": 127.0113819,
+    "tel": "",
+    "homepage": ""
+  },
+  "FC005106": {
+    "name": "비오비하우스",
+    "address": "경기도 성남시 수정구 청계산로4길 63 (고등동)",
+    "lat": 37.425027,
+    "lng": 127.100686,
+    "tel": "",
+    "homepage": "https://www.instagram.com/bobhouse_official"
   }
 }

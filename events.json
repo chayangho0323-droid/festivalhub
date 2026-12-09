@@ -429,19 +429,6 @@
     "homepage": ""
   },
   {
-    "name": "2026년 12월 공연 <김현철의 유쾌한 오케스트라>",
-    "startDate": "20261208",
-    "endDate": "20261208",
-    "time": "19:00~20:40",
-    "place": "장성문화예술회관 대공연장",
-    "address": "전남광주통합특별시 장성군 장성읍 문화로 110",
-    "charge": "유료",
-    "desc": "기획공연",
-    "tel": "061-390-8578",
-    "host": "전남광주통합특별시 장성군 문화교육과",
-    "homepage": "https://www.jangseong.go.kr/home/www/openinfo/openinfo_15/openinfo_15_01"
-  },
-  {
     "name": "연극 한뼘사이",
     "startDate": "20261208",
     "endDate": "20261212",
@@ -465,19 +452,6 @@
     "desc": "전시",
     "tel": "",
     "host": "(사)한국서예협회 충북지회",
-    "homepage": "https://www.cheongju.go.kr/ac/index.do"
-  },
-  {
-    "name": "청주콘서트윈드오케스트라 제40회 정기연주회",
-    "startDate": "20261208",
-    "endDate": "20261208",
-    "time": "09:00~22:00",
-    "place": "대공연장",
-    "address": "충청북도 청주시 서원구 흥덕로 69",
-    "charge": "유료",
-    "desc": "순수공연",
-    "tel": "",
-    "host": "청주콘서트윈드오케스트라",
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
   },
   {
