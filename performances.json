@@ -7497,45 +7497,6 @@
     "venueHomepage": "https://www.instagram.com/londonstage_dj"
   },
   {
-    "id": "PF304512",
-    "name": "김동완의 뮤지컬 콘서트",
-    "startDate": "20261030",
-    "endDate": "20261211",
-    "venue": "웨스트브릿지 라이브홀",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304512_261026_155846.png",
-    "area": "서울특별시",
-    "genre": "뮤지컬",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001608",
-      "cast": "김동완, 정혜원, 최찬영, 김병준, 유종광, 강호정",
-      "crew": "",
-      "runtime": "2시간",
-      "age": "만 7세 이상",
-      "producer": "도데미",
-      "price": "R석 160,000원, S석 120,000원",
-      "schedule": "금요일(19:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304512_202610260358465240.png"
-      ],
-      "tickets": [
-        {
-          "name": "멜론티켓",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214160"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-10-26 18:00:00.096362"
-    },
-    "address": "서울특별시 마포구 와우산로25길 6 (서교동)",
-    "lat": 37.553639,
-    "lng": 126.92614449999996,
-    "venueTel": "02-325-9660",
-    "venueHomepage": "http://www.west-bridge.co.kr/main/main.asp"
-  },
-  {
     "id": "PF307222",
     "name": "마술사의 초대 [대구]",
     "startDate": "20261030",
@@ -13941,45 +13902,6 @@
     "venueHomepage": "https://www.guroartsvalley.or.kr/user/home.do"
   },
   {
-    "id": "PF305471",
-    "name": "국립극단 청년교육단원 연극제: 어떤 연극, 한여름 밤의 꿈 The Clown",
-    "startDate": "20261210",
-    "endDate": "20261211",
-    "venue": "우란2경",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305471_261104_143248.jpg",
-    "area": "서울특별시",
-    "genre": "연극",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002016",
-      "cast": "곡성진, 권수민, 권정현, 김민규, 김태훈, 나규미, 박한샘 등",
-      "crew": "홍성연, 송성원, 공연화 등",
-      "runtime": "1시간 40분",
-      "age": "만 12세 이상",
-      "producer": "(재) 국립극단",
-      "price": "전석무료",
-      "schedule": "목요일 ~ 금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305471_202611040234242850.png"
-      ],
-      "tickets": [
-        {
-          "name": "국립극단",
-          "url": "http://www.ntck.or.kr/ko/performance/info/257370"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-04 15:00:03.081636"
-    },
-    "address": "서울특별시 성동구 연무장7길 11 (성수동2가)",
-    "lat": 37.5438039,
-    "lng": 127.0544279,
-    "venueTel": "02-465-1418",
-    "venueHomepage": "http://www.wooranfdn.org/about/space.jsp"
-  },
-  {
     "id": "PF306581",
     "name": "그리고, 마침표.",
     "startDate": "20261210",
@@ -14097,47 +14019,6 @@
     "venueHomepage": "http://www.daejin.ac.kr/index.do?sso=ok"
   },
   {
-    "id": "PF307298",
-    "name": "로제타 홀: 빛의 일기 [인천]",
-    "startDate": "20261210",
-    "endDate": "20261211",
-    "venue": "제물포구 문화회관(구.인천중구문화회관)",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307298_261124_102553.jpg",
-    "area": "인천광역시",
-    "genre": "뮤지컬",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000158",
-      "cast": "김재아, 남다해, 고윤호, 최수빈, 박지은, 이유경, 노소망 등",
-      "crew": "",
-      "runtime": "2시간",
-      "age": "7세 이상",
-      "producer": "",
-      "price": "전석 25,000원",
-      "schedule": "목요일(19:00), 금요일(11:00,19:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307298_202611241025534332.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307298_202611241025534131.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307298_202611241025533720.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "엔티켓",
-          "url": "https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4518"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-24 15:00:03.04272"
-    },
-    "address": "인천광역시 제물포구 축항대로296번길 81 (신흥동3가)",
-    "lat": 37.440372,
-    "lng": 126.62932,
-    "venueTel": "032-760-6400",
-    "venueHomepage": "http://icjg.go.kr/index.html"
-  },
-  {
     "id": "PF307918",
     "name": "맛동산은 안다 [대학로]",
     "startDate": "20261210",
@@ -14253,45 +14134,6 @@
     "lng": 126.92025420000004,
     "venueTel": "00-1899-5566",
     "venueHomepage": "https://www.acc.go.kr/"
-  },
-  {
-    "id": "PF307014",
-    "name": "사랑은 비를 타고 [제천]",
-    "startDate": "20261210",
-    "endDate": "20261211",
-    "venue": "제천예술의전당",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307014_261119_155348.gif",
-    "area": "충청북도",
-    "genre": "뮤지컬",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC003948",
-      "cast": "이영호, 김주왕, 안은채",
-      "crew": "이재진, 정유란, 오은희 등",
-      "runtime": "1시간 40분",
-      "age": "만 7세 이상",
-      "producer": "(주)문화아이콘",
-      "price": "R석 30,000원, S석 20,000원",
-      "schedule": "목요일 ~ 금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307014_202611190353481210.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016625"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-19 18:00:03.032953"
-    },
-    "address": "충청북도 제천시 동명로 77 (명동)",
-    "lat": 37.1356797,
-    "lng": 128.2083233,
-    "venueTel": "043-641-5520",
-    "venueHomepage": "https://www.jecheon.go.kr/jcac"
   },
   {
     "id": "PF307015",
@@ -14688,45 +14530,6 @@
     "venueHomepage": ""
   },
   {
-    "id": "PF307039",
-    "name": "1415 단독 공연: ROOM TO BLOOM",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "우무지",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307039_261120_105032.png",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC004500",
-      "cast": "",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "전체 관람가",
-      "producer": "(사) 코드(우무지)",
-      "price": "전석 77,000원",
-      "schedule": "금요일(20:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307039_202611201050328900.png"
-      ],
-      "tickets": [
-        {
-          "name": "멜론티켓",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214351"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-20 15:00:03.040802"
-    },
-    "address": "서울특별시 마포구 독막로8길 7 (합정동)",
-    "lat": 37.547514,
-    "lng": 126.918374,
-    "venueTel": "",
-    "venueHomepage": ""
-  },
-  {
     "id": "PF307491",
     "name": "3번째 안착한 청소년극 페스티벌, 만화의 이해",
     "startDate": "20261211",
@@ -14764,49 +14567,6 @@
     "lng": 126.945526907783,
     "venueTel": "02-3274-8500",
     "venueHomepage": "http://www.mapoartcenter.or.kr/"
-  },
-  {
-    "id": "PF306436",
-    "name": "67주년 한국기타협회 정기연주회",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "세종문화회관",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306436_261113_173444.png",
-    "area": "서울특별시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000020",
-      "cast": "원경화, 원수빈, 원승식, 백자현, 김재학, 한형일, 김상욱 등",
-      "crew": "",
-      "runtime": "1시간 40분",
-      "age": "만 7세 이상",
-      "producer": "한국기타협회",
-      "price": "R석 50,000원, S석 30,000원",
-      "schedule": "금요일(19:30)",
-      "story": "[프로그램]\n\nⅠ. GUITAR TRIO 원 트리오\n\nGeorges Bizet\n‒Carmen Suite Ⅰ & Ⅱ 中\nAragonaise\nHabanera\nLes Toréadors\n\nFranz Schubert\n‒ Auf dem ‒ Wasser zu singen\n\nAntonio Vivaldi\n‒ La Follia\n\nⅡ. SOPRANO & GUITAR 백자현 & 김유정\n\nErik Satie\n‒ Je te veux\n\nFrançoise Hardy\n‒ Comment te dire adieu\n\nPink Martini\n‒ Sympathique\n\nⅢ. GUITAR QUARTET 서울기타콰르텟\n\nRoland Dyens\n‒ Tango en Skai\n‒ Première Nouvelle\n‒ Tunis, Tunisie in Hamsa\n\nINTERMISSION\n\nⅣ. GUITAR SOLO 황민웅\n\nÁgel Barrios Fernádez\n-Arroyos de la Alhambra\nPreludio\nTonadilla\n\nFrancisco Tárrega\n‒ El Columpio\n‒ Endecha y Oremus\n‒ Rosita\n‒ Carnaval de Venecia\n\nⅤ. GUITAR ENSEMBLE 한국기타협회 임원\n\nAntonio Vivaldi\n– Concerto for Guitar in D Major, RV 93\n\nKorean Traditional Folk Song\n– Arirang (Arranged by Sang-wook Kim)",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306436_202611130534442870.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004914"
-        },
-        {
-          "name": "세종문화회관",
-          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37836&menuNo=200320"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-13 18:05:32"
-    },
-    "address": "서울특별시 종로구 세종대로 175 (세종로)",
-    "lat": 37.5725254,
-    "lng": 126.97564290000003,
-    "venueTel": "02-399-1000",
-    "venueHomepage": "http://www.sejongpac.or.kr/"
   },
   {
     "id": "PF308471",
@@ -14888,84 +14648,6 @@
     "venueHomepage": "http://citf.or.kr/"
   },
   {
-    "id": "PF305075",
-    "name": "경기 청년예술 기회무대: 탈, 탈 털어 무탈하게 [수원]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "경기아트센터(구. 경기도문화의전당)",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305075_261102_134538.gif",
-    "area": "경기도",
-    "genre": "한국음악(국악)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000017",
-      "cast": "김가은, 김율아, 김은진, 김지원, 김지은, 김한별, 박정연 등",
-      "crew": "최진욱, 김봉곤, 김재덕 등",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "(재)경기아트센터",
-      "price": "전석무료",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305075_202611020145384740.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015701"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-02 15:00:03.100972"
-    },
-    "address": "경기도 수원시 팔달구 효원로307번길 20 (인계동) 경기도문화의전당",
-    "lat": 37.2618899,
-    "lng": 127.0374319,
-    "venueTel": "031-230-3200",
-    "venueHomepage": "http://www.ggac.or.kr/"
-  },
-  {
-    "id": "PF293713",
-    "name": "경기필 마스터피스 시리즈 Ⅵ. 무소륵스키 전람회의 그림 [서울]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "예술의전당 [서울]",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF293713_260615_132644.gif",
-    "area": "서울특별시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000001",
-      "cast": "지중배, 김서현 등",
-      "crew": "",
-      "runtime": "2시간",
-      "age": "만 7세 이상",
-      "producer": "(재)경기아트센터",
-      "price": "R석 80,000원, S석 60,000원, A석 50,000원, B석 30,000원, C석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF293713_202606150126446450.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26008517"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-06-15 15:00:04.187711"
-    },
-    "address": "서울특별시 서초구 남부순환로 2406 (서초동)",
-    "lat": 37.4786896,
-    "lng": 127.01182410000001,
-    "venueTel": "02-580-1300",
-    "venueHomepage": "http://www.sac.or.kr"
-  },
-  {
     "id": "PF307439",
     "name": "고블린파티 X 보카델루포: 비하인 더 스마일 [서울 금천]",
     "startDate": "20261211",
@@ -15003,88 +14685,6 @@
     "lng": 126.8944749,
     "venueTel": "02-2627-2183",
     "venueHomepage": "https://www.instagram.com/gcmc.kr/"
-  },
-  {
-    "id": "PF300640",
-    "name": "고음악 오디세이, 음악의 언어: 극장 (Theatrum)",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "반포심산아트홀",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF300640_260910_151118.gif",
-    "area": "서울특별시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001958",
-      "cast": "에릭 보스그라프, 김규리, 안정아, 박경소, 윤현종, 아렌트 흐로스펠트",
-      "crew": "",
-      "runtime": "1시간 40분",
-      "age": "만 7세 이상",
-      "producer": "무지카 엑스 마키나(Musica ex Machina)",
-      "price": "R석 20,000원, S석 15,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300640_202609100311188891.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300640_202609100311188540.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013117"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-09-10 18:00:00.092124"
-    },
-    "address": "서울특별시 서초구 사평대로 55 (반포동)",
-    "lat": 37.4988598,
-    "lng": 126.9905166,
-    "venueTel": "02-3477-2666",
-    "venueHomepage": "www.seochocf.or.kr"
-  },
-  {
-    "id": "PF306918",
-    "name": "공간결 하우스 콘서트, 영아티스트 콘서트: 결의 파동 vol.8 고유 [부산]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "공간결",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306918_261119_100020.jpg",
-    "area": "부산광역시",
-    "genre": "한국음악(국악)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC004864",
-      "cast": "최지아, 홍소은, 조혜진 등",
-      "crew": "",
-      "runtime": "1시간",
-      "age": "전체 관람가",
-      "producer": "공간결",
-      "price": "전석 10,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306918_202611191000209023.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306918_202611191000208982.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306918_202611191000208941.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306918_202611191000208730.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/5/bizes/1644681"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-20 15:00:03.040802"
-    },
-    "address": "부산광역시 수영구 광안해변로370번길 9-8 (민락동)",
-    "lat": 35.155602,
-    "lng": 129.133851,
-    "venueTel": "",
-    "venueHomepage": ""
   },
   {
     "id": "PF308022",
@@ -15177,49 +14777,6 @@
     "venueHomepage": "https://www.moduarttheater.or.kr/home/ko/main"
   },
   {
-    "id": "PF296001",
-    "name": "국립국악관현악단, 윈터 콘서트",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "국립극장",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF296001_260713_175350.gif",
-    "area": "서울특별시",
-    "genre": "한국음악(국악)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000003",
-      "cast": "백윤학 등",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "국립극장",
-      "price": "R석 70,000원, A석 50,000원, A석 30,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF296001_202607130553503520.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "국립극장",
-          "url": "https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267183"
-        },
-        {
-          "name": "놀유니버스",
-          "url": "https://tickets.interpark.com/goods/26009564"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-07-15 14:10:16"
-    },
-    "address": "서울특별시 중구 장충단로 59 (장충동2가)",
-    "lat": 37.5523153,
-    "lng": 126.99963600000001,
-    "venueTel": "02-2280-4114",
-    "venueHomepage": "http://www.ntok.go.kr"
-  },
-  {
     "id": "PF305407",
     "name": "국립현대무용단, Being Being 氷 빙빙빙",
     "startDate": "20261211",
@@ -15300,321 +14857,6 @@
     "lng": 127.00265549999995,
     "venueTel": "02-985-5654",
     "venueHomepage": "https://www.instagram.com/dbncom/"
-  },
-  {
-    "id": "PF307964",
-    "name": "기획공연 힙합콘서트 낭만비행: 원슈타인 & 자이언티 [서산]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "서산시문화회관",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307964_261202_105519.jpg",
-    "area": "충청남도",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000429",
-      "cast": "",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "7세 이상",
-      "producer": "(주)리히더스",
-      "price": "S석 40,000원, A석 30,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307964_202612021055197740.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "서산시문화회관",
-          "url": "http://seosan.moonhwain.kr/rsvc/rsv_pm.html?b_id=seosan&p_idx=275"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-02 15:00:03.111332"
-    },
-    "address": "충청남도 서산시 문화로 54 (읍내동)",
-    "lat": 36.7861243,
-    "lng": 126.44837029999997,
-    "venueTel": "041-661-8023",
-    "venueHomepage": "http://www.seosan.go.kr/culture/index.do"
-  },
-  {
-    "id": "PF304507",
-    "name": "김경미 & 이도휘 피아노 듀오 리사이틀: Paris meets New York [대구]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "대구콘서트하우스",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304507_261026_154854.jpg",
-    "area": "대구광역시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001193",
-      "cast": "김경미, 이도휘",
-      "crew": "",
-      "runtime": "1시간 10분",
-      "age": "만 7세 이상",
-      "producer": "",
-      "price": "전석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304507_202610260348548730.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/66482"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-10-26 18:00:00.096362"
-    },
-    "address": "대구광역시 중구 태평로 141 (태평로2가)",
-    "lat": 35.8760471,
-    "lng": 128.59384449999993,
-    "venueTel": "053-250-1400",
-    "venueHomepage": "https://daeguconcerthouse.or.kr/"
-  },
-  {
-    "id": "PF308426",
-    "name": "김동희 리사이틀 [대전]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "음악정원홀",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308426_261207_174624.png",
-    "area": "대전광역시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC004957",
-      "cast": "김동희, 강민경",
-      "crew": "",
-      "runtime": "1시간",
-      "age": "7세 이상",
-      "producer": "",
-      "price": "전석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308426_202612070546243041.png",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308426_202612070546242960.png"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/1684115"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-07 18:00:03.049566"
-    },
-    "address": "대전광역시 유성구 지족로328번길 14-26 (지족동)",
-    "lat": 36.386291,
-    "lng": 127.311994,
-    "venueTel": "",
-    "venueHomepage": ""
-  },
-  {
-    "id": "PF307225",
-    "name": "김마리 연말 단독 콘서트: MARIE Christmas",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "KT&G 상상마당 라이브홀 [마포]",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307225_261123_145559.png",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000328",
-      "cast": "김현지",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "전체 관람가",
-      "producer": "위트(weete)",
-      "price": "전석 77,000원",
-      "schedule": "금요일(20:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307225_202611230255599500.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "멜론티켓",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214331"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-23 18:00:03.090735"
-    },
-    "address": "서울특별시 마포구 어울마당로 65 (서교동)",
-    "lat": 37.550925,
-    "lng": 126.92114200000003,
-    "venueTel": "02-2014-2024",
-    "venueHomepage": "http://www.sangsangmadang.com/"
-  },
-  {
-    "id": "PF307416",
-    "name": "김빛나 작곡 아쟁발표회: Meta-message Ⅲ, 시간이력지도 TIME GRAPH",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "서울돈화문국악당",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307416_261125_130231.png",
-    "area": "서울특별시",
-    "genre": "한국음악(국악)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001441",
-      "cast": "김빛나",
-      "crew": "",
-      "runtime": "1시간",
-      "age": "만 7세 이상",
-      "producer": "아트플랫폼 유연",
-      "price": "전석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "[프로그램]\n\n-시간이력지도\n-피어나는 속삭임\n-별의 시간\n-거대공허\n-심연\n-바람이 머문 자리",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307416_202611250102312890.png"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/1761941"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-25 15:00:03.083677"
-    },
-    "address": "서울특별시 종로구 율곡로 102 - 0",
-    "lat": 37.5772009,
-    "lng": 126.99067390000005,
-    "venueTel": "02-3210-7001",
-    "venueHomepage": "http://sdtt.or.kr/user/"
-  },
-  {
-    "id": "PF304752",
-    "name": "김소현×손준호: 뮤지컬 갈라 콘서트 [공주]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "공주문예회관",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304752_261028_154457.gif",
-    "area": "충청남도",
-    "genre": "뮤지컬",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000415",
-      "cast": "김소현, 손준호, 정나라 등",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "(재) 공주문화관광재단(공주문예회관)",
-      "price": "R석 50,000원, S석 30,000원, A석 20,000원, B석 10,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304752_202610280344576780.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015506"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-10-28 18:00:00.068657"
-    },
-    "address": "충청남도 공주시 고마나루길 5 (웅진동)",
-    "lat": 36.46003280000001,
-    "lng": 127.11140380000006,
-    "venueTel": "041-840-2180",
-    "venueHomepage": "http://acc.gongju.go.kr/"
-  },
-  {
-    "id": "PF305707",
-    "name": "김영 피아노 독주회 [성남]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "성남아트센터",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305707_261109_110020.gif",
-    "area": "경기도",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000016",
-      "cast": "김영",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "클라시코 예술기획 (CLASSICO)",
-      "price": "전석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305707_202611091100206270.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015544"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-09 15:00:03.078038"
-    },
-    "address": "경기도 성남시 분당구 성남대로 808 (야탑동)",
-    "lat": 37.4027309,
-    "lng": 127.13124349999998,
-    "venueTel": "031-783-8000",
-    "venueHomepage": "http://www.snart.or.kr/"
-  },
-  {
-    "id": "PF304549",
-    "name": "꽃다지 콘서트 Vol.01, 정혜윤",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "예스24 원더로크홀",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304549_261027_104110.jpg",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC003954",
-      "cast": "정혜윤",
-      "crew": "",
-      "runtime": "2시간",
-      "age": "만 6세 이상",
-      "producer": "마운드미디어",
-      "price": "전석 50,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304549_202610271041107512.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304549_202610271041107451.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304549_202610271041107390.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "예스24",
-          "url": "https://ticket.yes24.com/Perf/60795"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-10-27 15:00:00.104381"
-    },
-    "address": "서울특별시 서대문구 신촌로 129 (창천동)",
-    "lat": 37.5565639,
-    "lng": 126.9403281,
-    "venueTel": "",
-    "venueHomepage": "http://www.wanderlochhall.com"
   },
   {
     "id": "PF307088",
@@ -15699,85 +14941,6 @@
     "venueHomepage": "https://art.icheon.go.kr/files/intro_02_01.php"
   },
   {
-    "id": "PF307652",
-    "name": "대구시립교향악단 수험생 힐링콘서트 2 (12.11)",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "대구콘서트하우스",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307652_261127_120226.png",
-    "area": "대구광역시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001193",
-      "cast": "류명우 등",
-      "crew": "",
-      "runtime": "1시간",
-      "age": "8세 이상",
-      "producer": "",
-      "price": "전석무료",
-      "schedule": "금요일(11:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307652_202611270504250780.gif",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307652_202611271202261770.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016561"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-27 18:00:03.195837"
-    },
-    "address": "대구광역시 중구 태평로 141 (태평로2가)",
-    "lat": 35.8760471,
-    "lng": 128.59384449999993,
-    "venueTel": "053-250-1400",
-    "venueHomepage": "https://daeguconcerthouse.or.kr/"
-  },
-  {
-    "id": "PF300444",
-    "name": "대니 구의 윈터 콘서트: HOME [부천]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "복사골문화센터",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF300444_260929_172201.jpg",
-    "area": "경기도",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000564",
-      "cast": "구교현, 조윤성, 신동하, 신동진",
-      "crew": "",
-      "runtime": "1시간 20분",
-      "age": "만 7세 이상",
-      "producer": "(재)부천문화재단",
-      "price": "R석 40,000원, S석 30,000원, A석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300444_202609290522018660.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012863"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-09-29 18:00:00.063448"
-    },
-    "address": "경기도 부천시 장말로 107 (상동)",
-    "lat": 37.49479,
-    "lng": 126.75404900000001,
-    "venueTel": "032-320-6300",
-    "venueHomepage": "http://www.bcf.or.kr/coro/conc/conctour/concerttourList3.act"
-  },
-  {
     "id": "PF291898",
     "name": "더 드레서 [김해]",
     "startDate": "20261211",
@@ -15819,88 +14982,6 @@
     "lng": 128.863909609837,
     "venueTel": "055-320-1234",
     "venueHomepage": "http://www.gasc.or.kr/"
-  },
-  {
-    "id": "PF301446",
-    "name": "더 베스트 오브 라흐마니노프 with 일리야 라쉬코프스키 & 세르게이 타라소프",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "롯데콘서트홀",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301446_260921_144924.gif",
-    "area": "서울특별시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001513",
-      "cast": "최영선, 일리야 라쉬코프스키, 세르게이 타라소프 등",
-      "crew": "",
-      "runtime": "2시간 30분",
-      "age": "만 7세 이상",
-      "producer": "(사)밀레니엄심포니오케스트라",
-      "price": "R석 132,000원, S석 110,000원, A석 88,000원, B석 55,000원, 시야방해R 92,400원, 시야방해S 77,000원, 시야방해A 61,600원, 시야방해B 38,500원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF301446_202609210249240660.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013242"
-        },
-        {
-          "name": "롯데콘서트홀",
-          "url": "https://www.lotteconcerthall.com/product/performance/261203"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-10-01 10:35:39"
-    },
-    "address": "서울특별시 송파구 올림픽로 300 (신천동) 롯데월드몰 8층 롯데문화재단",
-    "lat": 37.5130605,
-    "lng": 127.10349500000007,
-    "venueTel": "00-1544-7744",
-    "venueHomepage": "http://www.lotteconcerthall.com/"
-  },
-  {
-    "id": "PF307686",
-    "name": "더레이 이십세기 SONG년 뮤직 토크쇼",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "K-POP STAGE (구. 윤형빈소극장 [홍대] )",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307686_261127_144051.gif",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001624",
-      "cast": "강주원",
-      "crew": "",
-      "runtime": "2시간",
-      "age": "전체 관람가",
-      "producer": "K-POP STAGE(케이팝 스테이지)",
-      "price": "전석 55,000원",
-      "schedule": "금요일(20:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307686_202611270240513060.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017008"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-27 15:00:03.073252"
-    },
-    "address": "서울특별시 마포구 와우산로21길 29 (서교동)",
-    "lat": 37.5521866,
-    "lng": 126.9223673,
-    "venueTel": "",
-    "venueHomepage": "https://www.instagram.com/kpop_stage__/"
   },
   {
     "id": "PF305549",
@@ -16021,88 +15102,6 @@
     "lng": 126.72345,
     "venueTel": "",
     "venueHomepage": "https://www.siheung.go.kr/sac/main.do"
-  },
-  {
-    "id": "PF304158",
-    "name": "라보엠 [울산]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "울산중구문화의전당",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304158_261022_131630.jpg",
-    "area": "울산광역시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001328",
-      "cast": "김지훈, 성이현, 류동휘, 김승윤, 이찬영, 박현아, 홍승범 등",
-      "crew": "장희원, 김태영, 이기쁨 등",
-      "runtime": "2시간 30분",
-      "age": "8세 이상",
-      "producer": "영아츠컴퍼니",
-      "price": "R석 30,000원, S석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304158_202611200326269800.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "울산중구문화의전당",
-          "url": "https://artscenter.junggu.ulsan.kr/01_Menu/01_view.do?prcValue=P0001929&searchCat1=PFMANC"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-20 18:00:03.032292"
-    },
-    "address": "울산광역시 중구 종가로 405 (성안동)",
-    "lat": 35.5675422,
-    "lng": 129.3215364,
-    "venueTel": "052-290-4000",
-    "venueHomepage": "http://artscenter.junggu.ulsan.kr"
-  },
-  {
-    "id": "PF304812",
-    "name": "리베란테 X 오은철 X KNCO: THE HARMONY [김해]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "김해서부문화센터",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304812_261029_125438.jpg",
-    "area": "경상남도",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001890",
-      "cast": "김지훈, 진원, 노현우, 오은철, 백승현 등",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "(재) 김해문화관광재단",
-      "price": "R석 70,000원, S석 50,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304812_202610291254383170.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/1765349"
-        },
-        {
-          "name": "예스24",
-          "url": "https://ticket.yes24.com/Perf/60786"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-10-29 15:00:00.11594"
-    },
-    "address": "경상남도 김해시 율하2로 210 (율하동)",
-    "lat": 35.1718789,
-    "lng": 128.81382729999996,
-    "venueTel": "055-344-1824",
-    "venueHomepage": "https://wgcc.ghct.or.kr/home/main"
   },
   {
     "id": "PF307157",
@@ -16232,85 +15231,6 @@
     "venueHomepage": "http://www.bpart.kr/"
   },
   {
-    "id": "PF307605",
-    "name": "문턱, Dear, Winter",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "보헤미안 소극장",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307605_261126_172532.jpg",
-    "area": "전남광주통합특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002045",
-      "cast": "김영훈, 곽우영, 김범창, 노건하",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "전체 관람가",
-      "producer": "",
-      "price": "전석 25,000원",
-      "schedule": "금요일(19:30)",
-      "story": "[공연소개]\n<Dear, Winter>\n어떤 노래는 우리를 웃게 하고,\n어떤 노래는 우리를 위로 하고,\n어떤 노래는 잠시 추억에 머물게 했습니다.\n한 해를 마무리하는 어느 겨울날,\n음악으로 인사를 전합니다.\n\nDear, Winter",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307605_202611260525320981.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307605_202611260525320300.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/5/bizes/1183421"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-26 18:00:03.022076"
-    },
-    "address": "전남광주통합특별시 동구 문화전당로 43 (광산동)",
-    "lat": 35.1463079,
-    "lng": 126.9185474,
-    "venueTel": "010-4605-0334",
-    "venueHomepage": "http://cafe.daum.net/bOHEmiAN"
-  },
-  {
-    "id": "PF306692",
-    "name": "뮤지컬 빨래 with 전남학생교육문화회관 [전남 광주]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "여수엑스포컨벤션센터 (여수세계박람회장)",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306692_261117_132533.png",
-    "area": "전남광주통합특별시",
-    "genre": "뮤지컬",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001992",
-      "cast": "김도원, 정형석, 조영임, 김은지, 김영환, 박준성, 서태인 등",
-      "crew": "최세연, 추민주, 서정선 등",
-      "runtime": "2시간 45분",
-      "age": "만 18세 이상",
-      "producer": "(주)씨에이치수박",
-      "price": "전석무료",
-      "schedule": "금요일(19:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306692_202611170125330660.png"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/66159"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-17 15:00:03.079705"
-    },
-    "address": "전남광주통합특별시 여수시 박람회길 1 (덕충동)",
-    "lat": 34.750948,
-    "lng": 127.7469375,
-    "venueTel": "061-659-2093",
-    "venueHomepage": "http://expo2012.kr/web/bbs/content.php?co_id=sub032_01"
-  },
-  {
     "id": "PF304126",
     "name": "박지현 팬콘서트, 멤버쉽 시즌2: 박지현 어워즈 [서울]",
     "startDate": "20261211",
@@ -16350,124 +15270,6 @@
     "venueHomepage": "http://www.olympicpark.co.kr/"
   },
   {
-    "id": "PF305243",
-    "name": "박학기 콘서트: 계절학기",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "롤링홀",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305243_261103_125827.gif",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000073",
-      "cast": "박학기",
-      "crew": "",
-      "runtime": "2시간",
-      "age": "만 7세 이상",
-      "producer": "민트박스",
-      "price": "전석 88,000원",
-      "schedule": "금요일(20:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305243_202611031258273070.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015676"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-03 15:00:03.094823"
-    },
-    "address": "서울특별시 마포구 어울마당로 35 (서교동) 지하 1층",
-    "lat": 37.5484417,
-    "lng": 126.92010579999999,
-    "venueTel": "02-325-6071",
-    "venueHomepage": "http://www.rollinghall.co.kr/"
-  },
-  {
-    "id": "PF306211",
-    "name": "박혜미 피아노 독주회",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "예술의전당 [서울]",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306211_261112_113026.gif",
-    "area": "서울특별시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000001",
-      "cast": "박혜미",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "",
-      "price": "전석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306211_202611121130264251.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306211_202611121130264190.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016084"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-12 15:00:03.095404"
-    },
-    "address": "서울특별시 서초구 남부순환로 2406 (서초동)",
-    "lat": 37.4786896,
-    "lng": 127.01182410000001,
-    "venueTel": "02-580-1300",
-    "venueHomepage": "http://www.sac.or.kr"
-  },
-  {
-    "id": "PF308433",
-    "name": "반의 생일 라이브: 꿈에서 또보자",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "세티 라이브홀 (SETI LIVE HALL)",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308433_261208_101525.png",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC004237",
-      "cast": "",
-      "crew": "",
-      "runtime": "5시간",
-      "age": "만 12세 이상",
-      "producer": "",
-      "price": "전석 20,000원",
-      "schedule": "금요일(18:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308433_202612081015258610.png"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/5/bizes/1208279"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-09 18:00:03.075104"
-    },
-    "address": "서울특별시 마포구 와우산로21길 31 (서교동)",
-    "lat": 37.5522263,
-    "lng": 126.9221353,
-    "venueTel": "",
-    "venueHomepage": ""
-  },
-  {
     "id": "PF307148",
     "name": "부산시립무용단 특별공연, 홀로홀춤: 아재들의 夜한놀이",
     "startDate": "20261211",
@@ -16505,84 +15307,6 @@
     "lng": 129.09361390000004,
     "venueTel": "051-607-6000",
     "venueHomepage": "http://culture.busan.go.kr/Main.bs"
-  },
-  {
-    "id": "PF307913",
-    "name": "부산원먼스페스티벌: 우리동네문화살롱페스타 9th, Letters in Melody (레터 인 멜로디)",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "공간523",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307913_261201_130540.jpg",
-    "area": "부산광역시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC003904",
-      "cast": "이진아, 이승언, 김수환",
-      "crew": "",
-      "runtime": "1시간",
-      "age": "전체 관람가",
-      "producer": "",
-      "price": "전석 10,000원",
-      "schedule": "금요일(19:00)",
-      "story": "[공연소개]\n\n[Letters in Melody]\n'당신에게 도착한 한 통의 음악 편지'\n\n누군가에게 전하지 못한 말, 문득 떠오르는 그리운 순간, 그리고 지금 가장 듣고 싶은 위로의 한마디.\n\n우리의 마음속에는 저마다 간직하고 있는 이야기가 있습니다.\n'Letters in Melody'는 피아노와 세 사람의 목소리로 그 이야기들을 꺼내어 전하는 음악 편지입니다.\n\n지나간 시절의 나에게, 사랑과 이별의 순간에게, 그리고 오늘을 살아가는 우리에게 보내는 세 통의 편지.\n\n익숙한 멜로디에 담긴 추억과 사랑, 위로와 희망을 함께 나누며 음악이 전하는 따뜻한 마음을 느껴보세요.\n\n12월의 겨울밤, 공간523에서 당신을 위한 음악 편지가 펼쳐집니다.",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307913_202612010105404790.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/1109045"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-01 15:00:03.039801"
-    },
-    "address": "부산광역시 사상구 강변대로532번길 94 (엄궁동)",
-    "lat": 35.1302123,
-    "lng": 128.9692218,
-    "venueTel": "",
-    "venueHomepage": "https://blog.naver.com/gonggan_523"
-  },
-  {
-    "id": "PF307061",
-    "name": "사뮈 10주년 기념: 진심 투어 [대구]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "하이마트음악감상실",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307061_261120_121600.jpg",
-    "area": "대구광역시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC005211",
-      "cast": "여민환",
-      "crew": "",
-      "runtime": "1시간",
-      "age": "12세 이상",
-      "producer": "마운드미디어",
-      "price": "전석 32,000원",
-      "schedule": "금요일(20:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307061_202611201216004890.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "멜론티켓",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214338"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-20 15:00:03.040802"
-    },
-    "address": "대구광역시 중구 동성로6길 45 (공평동)",
-    "lat": 35.868976,
-    "lng": 128.597884,
-    "venueTel": "",
-    "venueHomepage": ""
   },
   {
     "id": "PF304475",
@@ -16708,360 +15432,6 @@
     "venueHomepage": "https://www.instagram.com/theater_dak/"
   },
   {
-    "id": "PF307012",
-    "name": "성남시립교향악단 송년음악회 [성남]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "성남아트센터",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307012_261119_154548.gif",
-    "area": "경기도",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000016",
-      "cast": "정한결, 이유빈, 김순영, 김종표 등",
-      "crew": "",
-      "runtime": "1시간 40분",
-      "age": "만 7세 이상",
-      "producer": "성남시청",
-      "price": "R석 20,000원, S석 15,000원, A석 10,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307012_202611190345485431.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307012_202611190345485380.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016730"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-19 18:00:03.032953"
-    },
-    "address": "경기도 성남시 분당구 성남대로 808 (야탑동)",
-    "lat": 37.4027309,
-    "lng": 127.13124349999998,
-    "venueTel": "031-783-8000",
-    "venueHomepage": "http://www.snart.or.kr/"
-  },
-  {
-    "id": "PF306777",
-    "name": "소원춤터 [울산]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "울산문화예술회관",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306777_261118_110424.jpg",
-    "area": "울산광역시",
-    "genre": "무용(서양/한국무용)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000081",
-      "cast": "",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "5세 이상",
-      "producer": "",
-      "price": "전석 5,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306777_202611181104248230.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "울산문화예술회관",
-          "url": "https://www.ulsan.go.kr/ucac/art/page.do?mnu_code=mnu001002"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-18 15:00:03.110891"
-    },
-    "address": "울산광역시 남구 번영로 200 (달동)",
-    "lat": 35.5429378079717,
-    "lng": 129.327089892733,
-    "venueTel": "052-266-8282",
-    "venueHomepage": "http://ucac.ulsan.go.kr/"
-  },
-  {
-    "id": "PF307385",
-    "name": "송년음악회, 빅쇼 [울산]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "서울주문화센터",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307385_261125_104433.jpg",
-    "area": "울산광역시",
-    "genre": "뮤지컬",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002626",
-      "cast": "최정원, 안세권, 민영치, 최용호, 우정훈, 송근혁, 최진호 등",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "서울주문화센터",
-      "price": "전석 40,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307385_202611251044339010.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "서울주문화센터(울주문화재단)",
-          "url": "https://www.ucf.or.kr:478/culturearts/pe_detail.html?pfmIng=1&p_idx=1718"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-25 15:00:03.083677"
-    },
-    "address": "울산광역시 울주군 언양읍 언양로 40-7",
-    "lat": 35.5612048,
-    "lng": 129.1313812,
-    "venueTel": "052-204-0318",
-    "venueHomepage": "https://wucc.or.kr/"
-  },
-  {
-    "id": "PF307216",
-    "name": "송우영 JAZZ PARADISO",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "거암아트홀",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307216_261123_143445.gif",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC003195",
-      "cast": "송우영, 이종원, 임슬기, 전재욱, 정성재, 김현미",
-      "crew": "",
-      "runtime": "1시간 20분",
-      "age": "전체 관람가",
-      "producer": "에바 레코드(EVA RECORD)",
-      "price": "전석 40,000원",
-      "schedule": "금요일(18:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307216_202611230234458410.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016657"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-23 15:00:03.047714"
-    },
-    "address": "서울특별시 강남구 강남대로 652(신사동)",
-    "lat": 37.5195101,
-    "lng": 127.019106,
-    "venueTel": "",
-    "venueHomepage": "http://sinsasquare.co.kr/"
-  },
-  {
-    "id": "PF307939",
-    "name": "수상한스테이지 (12.11)",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "수상한창고",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307939_261201_142543.png",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC003365",
-      "cast": "",
-      "crew": "",
-      "runtime": "2시간",
-      "age": "만 15세 이상",
-      "producer": "수상한 창고(수상한협동조합)",
-      "price": "현장판매 16,000원, 사전예약 14,000원",
-      "schedule": "금요일(20:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307939_202612010225431472.png",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307939_202612010225431221.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307939_202612010225430900.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/5/bizes/726879"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-01 15:00:03.039801"
-    },
-    "address": "서울특별시 금천구 금하로24길 7(시흥동)",
-    "lat": 37.4506581,
-    "lng": 126.9088159,
-    "venueTel": "070-8812-2020",
-    "venueHomepage": "https://suscoop.com/"
-  },
-  {
-    "id": "PF306567",
-    "name": "수원문화재단 X 수원시립합창단 느린 아침 콘서트: 겨울빛 랩소디 [수원]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "수원SK아트리움",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306567_261116_155243.gif",
-    "area": "경기도",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001438",
-      "cast": "박선이, 우아미, 유은정, 하지영, 조용혁 등",
-      "crew": "",
-      "runtime": "1시간 10분",
-      "age": "만 7세 이상",
-      "producer": "(재) 수원문화재단(수원SK아트리움)",
-      "price": "전석 10,000원",
-      "schedule": "금요일(11:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306567_202611160352431860.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016488"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-16 18:00:03.025754"
-    },
-    "address": "경기도 수원시 장안구 이목로 24-25 (정자동)",
-    "lat": 37.3096379,
-    "lng": 126.98655699999995,
-    "venueTel": "031-250-5300",
-    "venueHomepage": "http://www.suwonskartrium.or.kr/"
-  },
-  {
-    "id": "PF307047",
-    "name": "숲세권 라이브, 소년: 달 단독 공연, 깽깽이풀",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "숲세권 라이브 카인드스퀘어점",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307047_261120_110546.jpg",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC005062",
-      "cast": "김종원, 정세영, 박주선, 한이진",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "폰드메이커스",
-      "price": "전석 44,000원",
-      "schedule": "금요일(20:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307047_202611201105467140.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "멜론티켓",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214337"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-20 15:00:03.040802"
-    },
-    "address": "서울특별시 종로구 사직로 8 (교북동)",
-    "lat": 37.57212,
-    "lng": 126.961099,
-    "venueTel": "",
-    "venueHomepage": ""
-  },
-  {
-    "id": "PF304440",
-    "name": "신효건 피아노 독주회",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "예술의전당 [서울]",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304440_261113_115420.gif",
-    "area": "서울특별시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000001",
-      "cast": "신효건",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "예인예술기획",
-      "price": "전석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304440_202611131154208400.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015332"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-13 15:00:03.532917"
-    },
-    "address": "서울특별시 서초구 남부순환로 2406 (서초동)",
-    "lat": 37.4786896,
-    "lng": 127.01182410000001,
-    "venueTel": "02-580-1300",
-    "venueHomepage": "http://www.sac.or.kr"
-  },
-  {
-    "id": "PF307842",
-    "name": "쌀롱드무지끄, 예술 가곡의 정점: 슈베르트의 겨울 나그네",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "쌀롱드무지끄",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307842_261130_162607.jpg",
-    "area": "서울특별시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002062",
-      "cast": "이기승, 현지윤",
-      "crew": "",
-      "runtime": "1시간",
-      "age": "만 8세 이상",
-      "producer": "",
-      "price": "전석 28,000원",
-      "schedule": "금요일(19:00)",
-      "story": "[PROGRAM]\n\n* F. Schubert: Winterreise, D. 911\n1. Gute Nacht\n2. Die Wetterfahne\n3. Gefrorene Thranen\n4. Erstarrung\n5. Der Lindenbaum\n6. Wasserfluth\n7. Auf dem Flusse\n8. Ruckblick\n9. Irrlicht\n10. Rast\n11. Fruhlingstraum\n12. Einsamkeit\n13. Die Post\n14. Der greise Kopf\n15. Die Krahe\n16. Letzte Hoffnung\n17. Im Dorfe\n18. Der sturmische Morgen\n19. Tauschung\n20. Der Wegweiser\n21. Das Wirtshaus\n22. Muth\n23. Die Nebensonnen\n24. Der Leiermann",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307842_202611300426071950.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/205605"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-30 18:00:03.103222"
-    },
-    "address": "서울특별시 종로구 창의문로 129 (부암동)",
-    "lat": 37.5923644,
-    "lng": 126.965995,
-    "venueTel": "010-8826-8364",
-    "venueHomepage": "https://salondemusique.modoo.at/"
-  },
-  {
     "id": "PF307303",
     "name": "아마씨 각각의 방 Ⅱ. 뮤직 씨네 단편선: 사ㅡ이",
     "startDate": "20261211",
@@ -17099,89 +15469,6 @@
     "lng": 126.92854110000007,
     "venueTel": "010-3441-5877",
     "venueHomepage": "http://yeonheeart.com/INTRO"
-  },
-  {
-    "id": "PF300832",
-    "name": "알버트 카노 스미트 피아노 리사이틀 [부천]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "부천아트센터",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF300832_260914_140506.jpg",
-    "area": "경기도",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC003150",
-      "cast": "알버트 카노 스미트",
-      "crew": "",
-      "runtime": "1시간 50분",
-      "age": "만 7세 이상",
-      "producer": "",
-      "price": "R석 30,000원, S석 20,000원, A석 10,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF300832_202609140205067210.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26011128"
-        },
-        {
-          "name": "부천아트센터",
-          "url": "https://www.bac.or.kr/product/ko/performance/253498"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-09-29 14:02:41"
-    },
-    "address": "경기도 부천시 소향로 165(중동)",
-    "lat": 37.5021641,
-    "lng": 126.7663981,
-    "venueTel": "00-1533-0202",
-    "venueHomepage": "https://www.bac.or.kr/home/ko/main"
-  },
-  {
-    "id": "PF307242",
-    "name": "앙상블 라퐁뗀의 크리스마스 콘서트: 올겨울, 당신에게 전하는 음악 선물",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "라율아트홀",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307242_261123_153418.gif",
-    "area": "서울특별시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002132",
-      "cast": "최연우, 조재형, 김지훈",
-      "crew": "",
-      "runtime": "1시간 10분",
-      "age": "36개월 이상",
-      "producer": "삼윤(라율아트홀)",
-      "price": "1층석 30,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307242_202611230334181411.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307242_202611230334181350.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016395"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-23 18:00:03.090735"
-    },
-    "address": "서울특별시 서초구 반포대로 20 (서초동) 2층",
-    "lat": 37.482461,
-    "lng": 127.0126495,
-    "venueTel": "02-522-7278",
-    "venueHomepage": "https://rayularthall.modoo.at/"
   },
   {
     "id": "PF306042",
@@ -17378,84 +15665,6 @@
     "lng": 127.3837135,
     "venueTel": "042-270-8333",
     "venueHomepage": "https://www.daejeon.go.kr/djac/index.do"
-  },
-  {
-    "id": "PF308362",
-    "name": "윤도경 4집 만학도 발매 쇼케이스 [서울]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "재미공작소",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308362_261207_144212.png",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002058",
-      "cast": "윤도경, 이원주",
-      "crew": "",
-      "runtime": "1시간",
-      "age": "전체 관람가",
-      "producer": "",
-      "price": "전석 30,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308362_202612070242129400.png"
-      ],
-      "tickets": [
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/396582"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-07 15:00:03.077844"
-    },
-    "address": "서울특별시 영등포구 도림로 428-1 (문래동3가)",
-    "lat": 37.514221,
-    "lng": 126.8954809,
-    "venueTel": "070-7517-6961",
-    "venueHomepage": "https://blog.naver.com/studiozemi"
-  },
-  {
-    "id": "PF307728",
-    "name": "이동현 단독콘서트: 내가 이렇게 너에게 약해",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "살롱 문보우",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307728_261130_112149.jpg",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002040",
-      "cast": "이동현",
-      "crew": "",
-      "runtime": "2시간 30분",
-      "age": "6세 이상",
-      "producer": "스타트어뉴 레코드",
-      "price": "전석 55,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307728_202611301121490380.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "멜론티켓",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214401"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-30 15:00:03.093967"
-    },
-    "address": "서울특별시 마포구 잔다리로 113 (서교동)",
-    "lat": 37.5570807,
-    "lng": 126.9137973,
-    "venueTel": "02-322-6406",
-    "venueHomepage": "https://www.instagram.com/salon.moonbow/"
   },
   {
     "id": "PF307590",
@@ -17671,85 +15880,6 @@
     "venueHomepage": "https://yes24stage.com/"
   },
   {
-    "id": "PF304912",
-    "name": "인천시티발레단, 미녀와 야수 [평택]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "평택시서부문예회관",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304912_261030_121808.jpg",
-    "area": "경기도",
-    "genre": "무용(서양/한국무용)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000336",
-      "cast": "황지원, 김현우, 김세용, 김민지, 우인영, 장은영 등",
-      "crew": "박태희, 전효정, 장운규 등",
-      "runtime": "1시간",
-      "age": "만 4세 이상",
-      "producer": "(재)평택시문화재단",
-      "price": "전석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304912_202610301218086771.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304912_202610301218086700.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "예스24",
-          "url": "https://ticket.yes24.com/Perf/60687"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-10-30 15:00:03.089931"
-    },
-    "address": "경기도 평택시 안중읍 서동대로 1531",
-    "lat": 36.9898031,
-    "lng": 126.91995559999998,
-    "venueTel": "031-8024-8321",
-    "venueHomepage": "http://www.pyeongtaek.go.kr/pyeongtaek/contents.do?mId=0601060500"
-  },
-  {
-    "id": "PF305404",
-    "name": "자살예방, 유족지원 마음잇기 콘서트: 김창완 밴드가 들려주는 너의 의미 [춘천]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "강원대학교 백령아트센터",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305404_261104_111227.png",
-    "area": "강원특별자치도",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000521",
-      "cast": "",
-      "crew": "",
-      "runtime": "1시간 40분",
-      "age": "만 6세 이상",
-      "producer": "",
-      "price": "전석무료",
-      "schedule": "금요일(19:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305404_202611041112274980.png"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/66743"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-04 15:00:03.081636"
-    },
-    "address": "강원도 춘천시 강원대학길 1 (효자동)",
-    "lat": 37.8691718944428,
-    "lng": 127.744539492098,
-    "venueTel": "033-250-7201",
-    "venueHomepage": "https://kwbc.kangwon.ac.kr/"
-  },
-  {
     "id": "PF303103",
     "name": "자양스테이션 살롱 오페라, 사랑의 묘약",
     "startDate": "20261211",
@@ -17790,45 +15920,6 @@
     "venueHomepage": "https://blog.naver.com/parismusicforum"
   },
   {
-    "id": "PF308154",
-    "name": "장예림 판소리 발표회 Vol. 1, 초지일관",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "국립국악원",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308154_261203_151146.png",
-    "area": "서울특별시",
-    "genre": "한국음악(국악)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000009",
-      "cast": "장예림, 김민철, 심윤아",
-      "crew": "송지원, 최승희, 유서정 등",
-      "runtime": "1시간 30분",
-      "age": "7세 이상",
-      "producer": "",
-      "price": "전석무료",
-      "schedule": "금요일(19:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308154_202612030311463820.png"
-      ],
-      "tickets": [
-        {
-          "name": "국립국악원",
-          "url": "https://www.gugak.go.kr/site/program/performance/detail?menuid=001001001001&performance_id=397231"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-03 18:00:03.083506"
-    },
-    "address": "서울특별시 서초구 남부순환로 2364 (서초동) 국립국악원",
-    "lat": 37.4786094,
-    "lng": 127.01130690000002,
-    "venueTel": "02-580-3300",
-    "venueHomepage": "http://www.gugak.go.kr"
-  },
-  {
     "id": "PF304054",
     "name": "정승환 10주년 콘서트: 발라드 좋아하세요?",
     "startDate": "20261211",
@@ -17866,84 +15957,6 @@
     "lng": 127.052773,
     "venueTel": "02-961-9250",
     "venueHomepage": "http://khugpp.khu.ac.kr/"
-  },
-  {
-    "id": "PF305153",
-    "name": "제109회 카로스 타악기 앙상블 정기연주회",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "예술의전당 [서울]",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305153_261102_163351.gif",
-    "area": "서울특별시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000001",
-      "cast": "이영완, 윤경화, 배종선, 이승준 등",
-      "crew": "이영완, 윤경화, 김재신 등",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "카로스타악기앙상블",
-      "price": "R석 70,000원, S석 50,000원, A석 30,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305153_202611020433516560.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015553"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-02 18:00:03.123264"
-    },
-    "address": "서울특별시 서초구 남부순환로 2406 (서초동)",
-    "lat": 37.4786896,
-    "lng": 127.01182410000001,
-    "venueTel": "02-580-1300",
-    "venueHomepage": "http://www.sac.or.kr"
-  },
-  {
-    "id": "PF304956",
-    "name": "제11회 안동청춘합창단 정기연주회: 노래로 피어나는 청춘",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "안동문화예술의전당",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304956_261030_143609.png",
-    "area": "경상북도",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000537",
-      "cast": "정은주, 권순연, 김예민, 김청자, 오인경, 장재수, 최난미 등",
-      "crew": "",
-      "runtime": "1시간 20분",
-      "age": "만 4세 이상",
-      "producer": "안동문화예술의전당",
-      "price": "전석무료",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304956_202610300236099050.png"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/66657"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-10-30 15:00:03.089931"
-    },
-    "address": "경상북도 안동시 축제장길 66 (안흥동)",
-    "lat": 36.5595259,
-    "lng": 128.7256906,
-    "venueTel": "054-840-3600",
-    "venueHomepage": "http://andongart.go.kr/"
   },
   {
     "id": "PF305690",
@@ -17988,85 +16001,6 @@
     "lng": 128.58196509999993,
     "venueTel": "053-246-2925",
     "venueHomepage": "http://www.hanwoollim.com/bbs/board.php?bo_table=notice&wr_id=8"
-  },
-  {
-    "id": "PF308567",
-    "name": "제3회 경기 대학생 뮤지컬 페스티벌, 사의 찬미 (안양대학교 (광명①) )",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "광명문화예술교육지원센터 광명극장",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308567_261209_131848.jpg",
-    "area": "경기도",
-    "genre": "뮤지컬",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002857",
-      "cast": "진성원, 장서하, 최현서, 곽민철, 김시원, 김장원, 박신양 등",
-      "crew": "최현서, 조민서, 서정 등",
-      "runtime": "1시간 40분",
-      "age": "만 15세 이상",
-      "producer": "안양대학교 공연예술학과",
-      "price": "전석무료",
-      "schedule": "금요일(17:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308567_202612090118489251.png",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308567_202612090118488880.png"
-      ],
-      "tickets": [
-        {
-          "name": "언스픽",
-          "url": "https://unspick.com/shows/e6bf07cb-e45d-4c1a-befb-c34ed4c78d7d"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-09 15:00:03.172044"
-    },
-    "address": "경기도 광명시 철망산로 2(하안동)",
-    "lat": 37.4667641,
-    "lng": 126.8699008,
-    "venueTel": "02-2621-8890",
-    "venueHomepage": "http://gm-arte.or.kr/index.php"
-  },
-  {
-    "id": "PF306653",
-    "name": "제51회 굿모닝콘서트, GOOD MORNING, CIK",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "을숙도문화회관",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306653_261117_102311.jpg",
-    "area": "부산광역시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000178",
-      "cast": "",
-      "crew": "",
-      "runtime": "1시간",
-      "age": "만 7세 이상",
-      "producer": "을숙도문화회관",
-      "price": "전석 10,000원",
-      "schedule": "금요일(11:00)",
-      "story": "[공연소개]\n브라스 사운드와 함께 활기찬 하루를 시작해 보세요! 🌞\n\n2024년 KBS 「불후의 명곡」 출연으로 대중에게 이름을 알린 CIK는 트럼펫, 트롬본, 호른, 테너색소폰, 수자폰, 드럼으로 구성된 팀으로, \n클래식부터 팝, 재즈, 대중음악까지 장르를 넘나드는 다채로운 음악을 선보입니다.\n이번 공연에서는 익숙하고 신나는 멜로디를 CIK만의 풍성한 브라스 사운드와 에너지 넘치는 연주로 만나볼 수 있습니다.\n「I Want You Back」, 「Stand By Me」, 「Funky Town」, 「그대에게」 등 귀에 익은 음악과 함께 웃음과 즐거움이 가득한 특별한 아침을 즐겨보세요! 🎶",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306653_202611171025472730.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "을숙도문화회관",
-          "url": "https://esd.moonhwain.net:451/rsvc/rsv_pm_detail.html?pfmIng=1&p_idx=449"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-17 15:00:03.079705"
-    },
-    "address": "부산광역시 사하구 낙동남로1233번길 25 (하단동)",
-    "lat": 35.1099098,
-    "lng": 128.94485229999998,
-    "venueTel": "051-220-5804",
-    "venueHomepage": "http://www.saha.go.kr/eulsukdo/contents.do?mId=0103000000"
   },
   {
     "id": "PF304748",
@@ -18265,85 +16199,6 @@
     "venueHomepage": ""
   },
   {
-    "id": "PF308026",
-    "name": "최백호 송년 콘서트 [김제]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "김제문화예술회관",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308026_261202_141912.jpg",
-    "area": "전북특별자치도",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000449",
-      "cast": "최백호",
-      "crew": "",
-      "runtime": "1시간 40분",
-      "age": "8세 이상",
-      "producer": "오마주컴퍼니",
-      "price": "전석 7,000원",
-      "schedule": "금요일(19:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308026_202612020219122311.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308026_202612020219122240.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/67100"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-02 15:00:03.111332"
-    },
-    "address": "전라북도 김제시 성산길 20 (교동)",
-    "lat": 35.8028856,
-    "lng": 126.87719349999998,
-    "venueTel": "063-540-4172",
-    "venueHomepage": "http://art.gimje.go.kr/index.sko"
-  },
-  {
-    "id": "PF305018",
-    "name": "최정철 연말콘서트, EPIC: A Night to Remember",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "구름아래소극장",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305018_261102_111353.gif",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002033",
-      "cast": "최정철",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "르흐 아트 컴퍼니",
-      "price": "VIP석 119,000원, S석 109,000원",
-      "schedule": "금요일(19:30)",
-      "story": "[공연소개]\n\n*노래로 기억되고, 마음으로 남는 밤*\n\n2026년, 최정철은 다섯 곡의 신곡과 두 번의 음악적 무대 《Re:Born> , <1+1> 을 통해 자신만의 이야기를 노래해 왔습니다.\n\n그리고 한 해의 마지막 무대, <EPIC> .\n\n오랜 시간 노래해 온 마음과 앞으로 들려줄 새로운 음악, 그리고 그 모든 순간을 함께해 준 팬들을 향한 진심을 담아 여러분을 만나려 합니다.\n\n** \"제 노래를 들어주셔서, 기다려 주셔서, 그리고 함께해 주셔서 감사합니다.\" **\n\n더 좋은 노래로 보답하고, 여러분의 마음에 오래 남는 가수가 되겠습니다.\n\n한 해의 끝에서 음악으로 서로의 마음을 나누는 밤.\n최정철과 함께 오래도록 기억될 순간을 만들어 보세요.",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305018_202611021113539930.gif"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015745"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-18 15:00:03.110891"
-    },
-    "address": "서울특별시 마포구 와우산로29가길 15 (서교동)",
-    "lat": 37.5541887,
-    "lng": 126.928539,
-    "venueTel": "02-3280-8800",
-    "venueHomepage": "http://gurumare.co.kr/"
-  },
-  {
     "id": "PF307662",
     "name": "춤춤5: Together",
     "startDate": "20261211",
@@ -18381,49 +16236,6 @@
     "lng": 126.994431,
     "venueTel": "02-6358-5500",
     "venueHomepage": "https://sgtt.kr/"
-  },
-  {
-    "id": "PF306275",
-    "name": "케이윌 x 소향, 송년콘서트: Happy ending [김천]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "김천시문화예술회관",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306275_261112_144611.jpg",
-    "area": "경상북도",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001108",
-      "cast": "김형수, 김소향",
-      "crew": "",
-      "runtime": "2시간",
-      "age": "만 7세 이상",
-      "producer": "김천시(김천시청), 김천시문화예술회관",
-      "price": "R석 50,000원, S석 40,000원, A석 30,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306275_202611120246113990.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/66727"
-        },
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/1777134"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-12 18:00:03.078823"
-    },
-    "address": "경상북도 김천시 운동장길 3 (삼락동)",
-    "lat": 36.1382834,
-    "lng": 128.08868029999996,
-    "venueTel": "054-420-7820",
-    "venueHomepage": "https://www.gc.go.kr/gcart/main.do"
   },
   {
     "id": "PF308045",
@@ -18543,49 +16355,6 @@
     "venueHomepage": "https://www.gangdongarts.or.kr/"
   },
   {
-    "id": "PF305742",
-    "name": "파리나무십자가 소년합창단 초청공연 [부산]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "부산콘서트홀",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305742_261109_124820.gif",
-    "area": "부산광역시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC004296",
-      "cast": "",
-      "crew": "",
-      "runtime": "2시간",
-      "age": "만 7세 이상",
-      "producer": "클래식부산",
-      "price": "R석 70,000원, S석 50,000원, A석 30,000원, 학생석  10,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305742_202611091248205730.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016006"
-        },
-        {
-          "name": "부산콘서트홀",
-          "url": "https://classicbusan.busan.go.kr/product/performance/253351"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-09 15:00:03.078038"
-    },
-    "address": "부산광역시 부산진구 동평로 250 (연지동)",
-    "lat": 35.1693728,
-    "lng": 129.0542532,
-    "venueTel": "051-640-8888",
-    "venueHomepage": "https://classicbusan.busan.go.kr/"
-  },
-  {
     "id": "PF306647",
     "name": "파린 (PALING)",
     "startDate": "20261211",
@@ -18623,88 +16392,6 @@
     "lng": 126.997156,
     "venueTel": "",
     "venueHomepage": ""
-  },
-  {
-    "id": "PF302844",
-    "name": "포크 포에버: 사랑과 낭만을 노래하는 포크음악축제",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "연세대학교 대강당",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302844_261008_144450.png",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001792",
-      "cast": "",
-      "crew": "",
-      "runtime": "2시간",
-      "age": "만 7세 이상",
-      "producer": "비전컴퍼니",
-      "price": "R석 132,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF302844_202610080244506560.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/66097"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-10-08 15:00:00.092925"
-    },
-    "address": "서울특별시 서대문구 연세로 50 (신촌동)",
-    "lat": 37.5643122,
-    "lng": 126.93891789999998,
-    "venueTel": "02-2123-3818",
-    "venueHomepage": "https://yonsei-arts.com/"
-  },
-  {
-    "id": "PF308072",
-    "name": "프리마돈나 (Primadonna) [양양]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "양양문화복지회관",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308072_261203_103432.jpg",
-    "area": "강원특별자치도",
-    "genre": "뮤지컬",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001753",
-      "cast": "신미연, 김유림, 윤형빈, 손진영, 유영섭, 김정훈",
-      "crew": "송연익, 문경화, 김기석 등",
-      "runtime": "1시간 30분",
-      "age": "13세 이상",
-      "producer": "",
-      "price": "전석무료",
-      "schedule": "금요일(19:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308072_202612031035479260.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308072_202612031034322403.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308072_202612031034322072.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308072_202612031034321301.jpg",
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308072_202612031034320570.png"
-      ],
-      "tickets": [
-        {
-          "name": "양양문화복지회관",
-          "url": "http://yywc.moonhwain.net/rsvc/rsv_pm.html?b_id=yywc&p_idx=59"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-03 15:00:03.155719"
-    },
-    "address": "강원도 양양군 양양읍 일출로 540",
-    "lat": 38.0769952,
-    "lng": 128.6268473,
-    "venueTel": "033-670-2348",
-    "venueHomepage": "https://www.yangyang.go.kr/gw/portal/sub03_06_02_01"
   },
   {
     "id": "PF303096",
@@ -18785,88 +16472,6 @@
     "venueHomepage": ""
   },
   {
-    "id": "PF308326",
-    "name": "홍지민 피아노 독주회",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "금호아트홀 연세",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308326_261207_133057.gif",
-    "area": "서울특별시",
-    "genre": "서양음악(클래식)",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC001556",
-      "cast": "홍지민",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "8세 이상",
-      "producer": "(주) 프로아트매니지먼트(프로아트엔터테인먼트)",
-      "price": "전석 20,000원",
-      "schedule": "금요일(19:30)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308326_202612070130570210.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015438"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-07 15:00:03.077844"
-    },
-    "address": "서울특별시 서대문구 연세로 50 (신촌동) 연세대학교 백양누리 B1 금호아트홀 연세",
-    "lat": 37.564089,
-    "lng": 126.93898089999993,
-    "venueTel": "02-6303-1977",
-    "venueHomepage": "http://www.kumhoarthall.com/"
-  },
-  {
-    "id": "PF305779",
-    "name": "황민호 & 오유진 트롯 콘서트 [익산]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "솜리문화예술회관",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305779_261109_135529.jpg",
-    "area": "전북특별자치도",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000463",
-      "cast": "황민호, 오유진",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "만 7세 이상",
-      "producer": "익산예술의전당",
-      "price": "전석 20,000원",
-      "schedule": "금요일(19:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305779_202611090155298560.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "NHN티켓링크",
-          "url": "http://www.ticketlink.co.kr/product/66771"
-        },
-        {
-          "name": "네이버N예약",
-          "url": "https://booking.naver.com/booking/12/bizes/1774035"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-09 15:00:03.078038"
-    },
-    "address": "전라북도 익산시 선화1로 106 (마동)",
-    "lat": 35.939343,
-    "lng": 126.96868100000006,
-    "venueTel": "00-1577-0072",
-    "venueHomepage": "http://arts.iksan.go.kr/index.iksan?menuCd=DOM_000000103002002000"
-  },
-  {
     "id": "PF308061",
     "name": "AI-랑의 삼각형: TR-AI-NGLE OF LOVE",
     "startDate": "20261211",
@@ -18904,88 +16509,6 @@
     "lng": 126.9381984,
     "venueTel": "010-4334-2862",
     "venueHomepage": "www.theatreplot.com"
-  },
-  {
-    "id": "PF301636",
-    "name": "Jane Remover: Live Exhibit in Seoul",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "무신사 개러지 (구. 왓챠홀)",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301636_260923_104058.jpg",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002949",
-      "cast": "제인 리무버",
-      "crew": "",
-      "runtime": "1시간 40분",
-      "age": "만 19세 이상",
-      "producer": "HIGHJINKX(하이징크스)",
-      "price": "전석 99,000원",
-      "schedule": "금요일(20:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF301636_202609231040583100.jpg"
-      ],
-      "tickets": [
-        {
-          "name": "29CM",
-          "url": "https://ticket.29cm.co.kr/catalog/4209721"
-        },
-        {
-          "name": "예스24",
-          "url": "https://ticket.yes24.com/Perf/60113"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-09-23 15:00:00.065979"
-    },
-    "address": "서울특별시 마포구 잔다리로 32(서교동)",
-    "lat": 37.5515788,
-    "lng": 126.9198284,
-    "venueTel": "02-3144-0409",
-    "venueHomepage": "https://www.musinsagarage.com/"
-  },
-  {
-    "id": "PF306157",
-    "name": "JOVYNN: LIVE [부산]",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "클럽 벨포스",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306157_261111_160530.gif",
-    "area": "부산광역시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC005187",
-      "cast": "",
-      "crew": "",
-      "runtime": "6시간",
-      "age": "만 19세 이상",
-      "producer": "클럽 벨포스(belpos)",
-      "price": "스탠딩 Early Bird 22,000원",
-      "schedule": "금요일(23:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306157_202611110405304530.png"
-      ],
-      "tickets": [
-        {
-          "name": "놀유니버스",
-          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015876"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-11 18:00:03.074637"
-    },
-    "address": "부산광역시 부산진구 서전로10번길 61 (부전동)",
-    "lat": 35.155107,
-    "lng": 129.060353,
-    "venueTel": "",
-    "venueHomepage": "https://www.instagram.com/belpos_official"
   },
   {
     "id": "PF305787",
@@ -19106,84 +16629,6 @@
     "venueHomepage": "http://www.wjyc.or.kr/"
   },
   {
-    "id": "PF307914",
-    "name": "TUNE UP MEETS FRESH FINDS VOL.4",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "CJ아지트 광흥창",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307914_261201_131628.jpg",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC000082",
-      "cast": "신온유, 하형언, 문정환, 이문환",
-      "crew": "",
-      "runtime": "1시간 30분",
-      "age": "12세 이상",
-      "producer": "(주)비이피씨탄젠트",
-      "price": "전석 44,000원",
-      "schedule": "금요일(20:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307914_202612010116281790.png"
-      ],
-      "tickets": [
-        {
-          "name": "멜론티켓",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214430"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-12-01 15:00:03.039801"
-    },
-    "address": "서울특별시 마포구 창전로 14 (신정동) CJ아지트",
-    "lat": 37.5442311,
-    "lng": 126.93044699999996,
-    "venueTel": "02-3272-2616",
-    "venueHomepage": "https://www.cjazit.org/cjazit/1st"
-  },
-  {
-    "id": "PF307328",
-    "name": "Vel.R 기획공연, HANZ: 화답",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "venue": "Vel.R 벨르 (구. 벨로주 [홍대])",
-    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307328_261124_125054.jpg",
-    "area": "서울특별시",
-    "genre": "대중음악",
-    "openrun": false,
-    "state": "공연중",
-    "detail": {
-      "facilityId": "FC002035",
-      "cast": "김두한",
-      "crew": "",
-      "runtime": "1시간 20분",
-      "age": "전체 관람가",
-      "producer": "Vel.R 벨르",
-      "price": "전석 55,000원",
-      "schedule": "금요일(20:00)",
-      "story": "",
-      "images": [
-        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307328_202611241250548730.png"
-      ],
-      "tickets": [
-        {
-          "name": "멜론티켓",
-          "url": "https://ticket.melon.com/performance/index.htm?prodId=214348"
-        }
-      ],
-      "kids": false,
-      "updatedAt": "2026-11-24 15:00:03.04272"
-    },
-    "address": "서울특별시 마포구 잔다리로 46 (서교동)",
-    "lat": 37.5524309,
-    "lng": 126.9188172,
-    "venueTel": "",
-    "venueHomepage": ""
-  },
-  {
     "id": "PF306732",
     "name": "WBB: We Borrowed Brokenness [대학로]",
     "startDate": "20261211",
@@ -19272,7 +16717,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001531",
       "cast": "이민경, 안명아, 김예람, 최용석 등",
@@ -19312,7 +16757,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000788",
       "cast": "",
@@ -19351,7 +16796,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000788",
       "cast": "",
@@ -19394,7 +16839,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000788",
       "cast": "",
@@ -19437,7 +16882,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000788",
       "cast": "",
@@ -19480,7 +16925,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000788",
       "cast": "",
@@ -19523,7 +16968,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000788",
       "cast": "",
@@ -19565,7 +17010,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000028",
       "cast": "",
@@ -19604,7 +17049,7 @@
     "area": "전남광주통합특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000849",
       "cast": "",
@@ -19643,7 +17088,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000091",
       "cast": "",
@@ -19686,7 +17131,7 @@
     "area": "경상북도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001337",
       "cast": "노종윤, 진원, 노현우, 김수인, 강경신",
@@ -19725,7 +17170,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004816",
       "cast": "조혜윤",
@@ -19766,7 +17211,7 @@
     "area": "충청남도",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000412",
       "cast": "이영현 등",
@@ -19805,7 +17250,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001066",
       "cast": "이종선, 길우혁, 김다예, 박연주, 홍성민, 박성빈, 이지은 등",
@@ -19844,7 +17289,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001814",
       "cast": "박연철",
@@ -19883,7 +17328,7 @@
     "area": "강원특별자치도",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001336",
       "cast": "",
@@ -19926,7 +17371,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": true,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003462",
       "cast": "한송희, 남태령, 박공주, 장홍제",
@@ -19965,7 +17410,7 @@
     "area": "경기도",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000819",
       "cast": "이승희, 이상홍, 이향하, 이유준",
@@ -20004,7 +17449,7 @@
     "area": "부산광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001347",
       "cast": "김나영",
@@ -20051,7 +17496,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000118",
       "cast": "김대진, 강유경, 윤소희, 이동열, 최승규, 장승호",
@@ -20090,7 +17535,7 @@
     "area": "대구광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004506",
       "cast": "김지민",
@@ -20129,7 +17574,7 @@
     "area": "경기도",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003664",
       "cast": "김준수",
@@ -20168,7 +17613,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005244",
       "cast": "김현정 글로리아, 한가영",
@@ -20210,7 +17655,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000567",
       "cast": "태선이, 백건, 박건우, 홍채원, 김우연, 문재원, 이상준",
@@ -20253,7 +17698,7 @@
     "area": "인천광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001873",
       "cast": "김성진 등",
@@ -20292,7 +17737,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002203",
       "cast": "",
@@ -20332,7 +17777,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005009",
       "cast": "신은진, 임지원, 한성철, 김예빈, 강혜윤",
@@ -20372,7 +17817,7 @@
     "area": "경상북도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001561",
       "cast": "",
@@ -20411,7 +17856,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002035",
       "cast": "곽승현, 주준규, 이충희, 신예찬",
@@ -20450,7 +17895,7 @@
     "area": "부산광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001074",
       "cast": "김윤성, 최재호",
@@ -20489,7 +17934,7 @@
     "area": "인천광역시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000216",
       "cast": "장인혁, 이일진, 손예슬, 박세웅",
@@ -20532,7 +17977,7 @@
     "area": "충청남도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000424",
       "cast": "이재향, 박수빈, 고예인, 박혜림, 김영실, 박재영, 강태옥 등",
@@ -20574,7 +18019,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001438",
       "cast": "대니 구, 조윤성, 신동진, 신동하",
@@ -20615,7 +18060,7 @@
     "area": "경기도",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000016",
       "cast": "",
@@ -20662,7 +18107,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004355",
       "cast": "김민지, 한은지, 오의영, 장지원, 김우진, 김혜정, 이수진 등",
@@ -20701,7 +18146,7 @@
     "area": "대전광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002318",
       "cast": "",
@@ -20740,7 +18185,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004693",
       "cast": "임철",
@@ -20783,7 +18228,7 @@
     "area": "경상남도",
     "genre": "무용(서양/한국무용)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000879",
       "cast": "정민찬, 강준하, 서기범, 손광중, 안남근, 전정아, 이동건 등",
@@ -20824,7 +18269,7 @@
     "area": "울산광역시",
     "genre": "서커스/마술",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005230",
       "cast": "이반디, 김서연, 김효정, 정여진, 김호성",
@@ -20866,7 +18311,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000059",
       "cast": "",
@@ -20913,7 +18358,7 @@
     "area": "제주특별자치도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001231",
       "cast": "",
@@ -20952,7 +18397,7 @@
     "area": "인천광역시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002833",
       "cast": "",
@@ -20991,7 +18436,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000649",
       "cast": "",
@@ -21031,7 +18476,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000258",
       "cast": "이윤재, 박옥출, 이세영, 신윤지, 김진복, 신강수",
@@ -21070,7 +18515,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004310",
       "cast": "김나현, 박효진, 유혜빈, 황영지, 이유빈",
@@ -21109,7 +18554,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002088",
       "cast": "윤성희, 임대섭, 김영진, 현용선",
@@ -21148,7 +18593,7 @@
     "area": "세종특별자치시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002784",
       "cast": "정화, 강한성, 최성환, 최보미, 박주경, 김석환, 전혜성 등",
@@ -21187,7 +18632,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003776",
       "cast": "김우연, 김승재, 이록경",
@@ -21230,7 +18675,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000823",
       "cast": "",
@@ -21279,7 +18724,7 @@
     "area": "경기도",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004375",
       "cast": "김수환, 한혜민, 임호경, 지웅, 송지우, 우선영, 정진 등",
@@ -21318,7 +18763,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000001",
       "cast": "장민경, 최윤애, 윤여진, 정미경, 윤진원, 최희진, 전양미 등",
@@ -21361,7 +18806,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000001",
       "cast": "박선화",
@@ -21400,7 +18845,7 @@
     "area": "경상남도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001675",
       "cast": "배장흠, 이어진, 이한나, 김주원 등",
@@ -21439,7 +18884,7 @@
     "area": "부산광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000497",
       "cast": "백지영",
@@ -21486,7 +18931,7 @@
     "area": "부산광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002785",
       "cast": "",
@@ -21525,7 +18970,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002949",
       "cast": "",
@@ -21566,7 +19011,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000613",
       "cast": "",
@@ -21605,7 +19050,7 @@
     "area": "인천광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000013",
       "cast": "변진섭",
@@ -21648,7 +19093,7 @@
     "area": "부산광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005131",
       "cast": "",
@@ -21687,7 +19132,7 @@
     "area": "부산광역시",
     "genre": "무용(서양/한국무용)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004044",
       "cast": "",
@@ -21730,7 +19175,7 @@
     "area": "인천광역시",
     "genre": "서커스/마술",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001927",
       "cast": "",
@@ -21769,7 +19214,7 @@
     "area": "강원특별자치도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001341",
       "cast": "",
@@ -21808,7 +19253,7 @@
     "area": "부산광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005213",
       "cast": "여민환",
@@ -21847,7 +19292,7 @@
     "area": "경상남도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003302",
       "cast": "",
@@ -21891,7 +19336,7 @@
     "area": "강원특별자치도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001349",
       "cast": "",
@@ -21934,7 +19379,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000934",
       "cast": "",
@@ -21978,7 +19423,7 @@
     "area": "인천광역시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000023",
       "cast": "",
@@ -22017,7 +19462,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002017",
       "cast": "",
@@ -22056,7 +19501,7 @@
     "area": "전남광주통합특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000053",
       "cast": "",
@@ -22095,7 +19540,7 @@
     "area": "부산광역시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000275",
       "cast": "",
@@ -22138,7 +19583,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000020",
       "cast": "",
@@ -22198,7 +19643,7 @@
     "area": "충청북도",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004886",
       "cast": "신유진, 박경은, 이준희, 권주하, 손아선, 이유진, 이향하 등",
@@ -22237,7 +19682,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002055",
       "cast": "",
@@ -22276,7 +19721,7 @@
     "area": "경기도",
     "genre": "서커스/마술",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000808",
       "cast": "",
@@ -22315,7 +19760,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003150",
       "cast": "강성욱, 강성주, 김우진, 김현영, 선휘, 심소연, 여지영 등",
@@ -22354,7 +19799,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002770",
       "cast": "고영배",
@@ -22393,7 +19838,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002349",
       "cast": "",
@@ -22436,7 +19881,7 @@
     "area": "경기도",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000819",
       "cast": "김소향, 김기태",
@@ -22487,7 +19932,7 @@
     "area": "부산광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004296",
       "cast": "카를로 빨레스키, 박지혜, 최승현, 신상근, 문정현, 박현정 등",
@@ -22534,7 +19979,7 @@
     "area": "부산광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000164",
       "cast": "남준봉, 송봉주, 이정봉",
@@ -22573,7 +20018,7 @@
     "area": "경기도",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000142",
       "cast": "주현미, 조상원, 김태호, 하남진, 고중원, 김정균, 박한진 등",
@@ -22613,7 +20058,7 @@
     "area": "경상북도",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000546",
       "cast": "",
@@ -22652,7 +20097,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005062",
       "cast": "",
@@ -22691,7 +20136,7 @@
     "area": "경상북도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000050",
       "cast": "박해미 등",
@@ -22730,7 +20175,7 @@
     "area": "세종특별자치시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000433",
       "cast": "",
@@ -22769,7 +20214,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001130",
       "cast": "조성준, 윤상민, 김예빈, 최두용",
@@ -22808,7 +20253,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000567",
       "cast": "",
@@ -22847,7 +20292,7 @@
     "area": "대구광역시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000287",
       "cast": "",
@@ -22894,7 +20339,7 @@
     "area": "강원특별자치도",
     "genre": "복합",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000345",
       "cast": "박혜미, 김운석, 이건환, 정지용, 염정준, 이태영, 정의진 등",
@@ -22937,7 +20382,7 @@
     "area": "충청남도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000445",
       "cast": "",
@@ -22976,7 +20421,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001472",
       "cast": "",
@@ -23015,7 +20460,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000332",
       "cast": "",
@@ -23054,7 +20499,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004802",
       "cast": "황수연, 고정우, 김효재, 박태원",
@@ -23094,7 +20539,7 @@
     "area": "경기도",
     "genre": "서커스/마술",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004931",
       "cast": "하시모토 마사야",
@@ -23133,7 +20578,7 @@
     "area": "충청북도",
     "genre": "무용(서양/한국무용)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000760",
       "cast": "김도연, 김지은, 문혜린, 박소정, 하권재, 김한빛, 서이서 등",
@@ -23172,7 +20617,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000197",
       "cast": "안성훈, 이상성",
@@ -23215,7 +20660,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000847",
       "cast": "정원호, 이주현, 정귀문, 이지훈, 이정문, 안예은",
@@ -23254,7 +20699,7 @@
     "area": "경상북도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000548",
       "cast": "이희진, 이필모",
@@ -23293,7 +20738,7 @@
     "area": "경상남도",
     "genre": "서커스/마술",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001690",
       "cast": "",
@@ -23332,7 +20777,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001877",
       "cast": "윤지성, 이창엽, 이주순, 김우석, 곽용환, 강찬, 이진혁 등",
@@ -23377,7 +20822,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000122",
       "cast": "",
@@ -23424,7 +20869,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005247",
       "cast": "강서현, 양대희, 오수빈, 정한나, 김지유, 김예인, 이세리 등",
@@ -23464,7 +20909,7 @@
     "area": "제주특별자치도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003798",
       "cast": "",
@@ -23503,7 +20948,7 @@
     "area": "전북특별자치도",
     "genre": "서커스/마술",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000939",
       "cast": "고용진",
@@ -23546,7 +20991,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000384",
       "cast": "권주용, 강정현, 김민정, 김민주, 김시현, 문재원, 양경은 등",
@@ -23589,7 +21034,7 @@
     "area": "인천광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005237",
       "cast": "한진만, 오효진, 김성민, 방영문, 이수연 등",
@@ -23628,7 +21073,7 @@
     "area": "충청북도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000405",
       "cast": "김순화, 이성경, 성진영, 지준혁, 구현모, 정은숙, 이상민",
@@ -23667,7 +21112,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004127",
       "cast": "유웅재",
@@ -23707,7 +21152,7 @@
     "area": "울산광역시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003250",
       "cast": "최성희, 이동신, 신우균, 김신애, 최만호, 김강민, 정민우 등",
@@ -23747,7 +21192,7 @@
     "area": "전남광주통합특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000485",
       "cast": "김윤하, 김정윤, 이승리, 박인선, 백종민, 이재희",
@@ -23786,7 +21231,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000001",
       "cast": "욘 스토르고르스, 김봄소리 등",
@@ -23833,7 +21278,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005206",
       "cast": "",
@@ -23872,7 +21317,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005206",
       "cast": "",
@@ -23911,7 +21356,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000073",
       "cast": "박승진, 이세준",
@@ -23950,7 +21395,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005106",
       "cast": "구본수, 김재우, 백동현",
@@ -23993,7 +21438,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003018",
       "cast": "고해이, 김다은, 김수민, 서시원, 최성아, 김재아",
@@ -24035,7 +21480,7 @@
     "area": "경기도",
     "genre": "무용(서양/한국무용)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000057",
       "cast": "강경호, 강서연, 강수민, 곽지오, 김민섭, 김상영, 김유찬 등",
@@ -24074,7 +21519,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003185",
       "cast": "이윤준",
@@ -24113,7 +21558,7 @@
     "area": "경상북도",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003446",
       "cast": "",
@@ -24152,7 +21597,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000019",
       "cast": "김수미, 안태규, 신유민, 황다원, 김설아, 이은영, 이사란 등",
@@ -24193,7 +21638,7 @@
     "area": "경기도",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002277",
       "cast": "",
@@ -24232,7 +21677,7 @@
     "area": "인천광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003670",
       "cast": "이승철",
@@ -24279,7 +21724,7 @@
     "area": "전북특별자치도",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000469",
       "cast": "이은미",
@@ -24326,7 +21771,7 @@
     "area": "경기도",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000017",
       "cast": "이자람, 이준형",
@@ -24369,7 +21814,7 @@
     "area": "서울특별시",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000009",
       "cast": "서한범, 이동규, 박용호, 하주화, 임진옥, 이창신, 강영근 등",
@@ -24408,7 +21853,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005209",
       "cast": "이지원, 최주은",
@@ -24447,7 +21892,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000384",
       "cast": "이정주, 이선영, 김찬양, 문희준, 이미라, 윤은용, 이지민 등",
@@ -24486,7 +21931,7 @@
     "area": "제주특별자치도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000724",
       "cast": "",
@@ -24534,7 +21979,7 @@
     "area": "대전광역시",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001415",
       "cast": "이원경, 전지원, 김주리, 황현선, 정진우, 장경희, 이우영 등",
@@ -24573,7 +22018,7 @@
     "area": "강원특별자치도",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000902",
       "cast": "조혜연, 심상학",
@@ -24612,7 +22057,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000016",
       "cast": "장진영",
@@ -24651,7 +22096,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001575",
       "cast": "송영주, 황호규, 김종국",
@@ -24690,7 +22135,7 @@
     "area": "서울특별시",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000032",
       "cast": "서민정, 이호연, 이기옥, 김영미, 김보연, 박영희, 최창덕 등",
@@ -24729,7 +22174,7 @@
     "area": "울산광역시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000081",
       "cast": "",
@@ -24776,7 +22221,7 @@
     "area": "부산광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001761",
       "cast": "",
@@ -24815,7 +22260,7 @@
     "area": "인천광역시",
     "genre": "무용(서양/한국무용)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000845",
       "cast": "박유진, 강소연, 김경원, 아더 태뮬른, 조빛나, 박효민, 고수아 등",
@@ -24854,7 +22299,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002433",
       "cast": "김빛날윤미, 황혜선, 황다온 등",
@@ -24893,7 +22338,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003390",
       "cast": "조현우, 김주원, 정석준, 김서희, 윤지영, 이미정, 장우영 등",
@@ -24932,7 +22377,7 @@
     "area": "대구광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000191",
       "cast": "홍영상, 김혜린, 이수정, 이병삼 등",
@@ -24971,7 +22416,7 @@
     "area": "대구광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000204",
       "cast": "",
@@ -25001,6 +22446,45 @@
     "venueHomepage": "http://www.ssartpia.kr"
   },
   {
+    "id": "PF308467",
+    "name": "제15회 북구소년소녀합창단 정기연주회",
+    "startDate": "20261212",
+    "endDate": "20261212",
+    "venue": "울산북구문화예술회관",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308467_261208_114618.png",
+    "area": "울산광역시",
+    "genre": "서양음악(클래식)",
+    "openrun": false,
+    "state": "공연중",
+    "detail": {
+      "facilityId": "FC000084",
+      "cast": "최유지, 곽민경, 전선민 등",
+      "crew": "최유지, 진정환",
+      "runtime": "2시간",
+      "age": "",
+      "producer": "",
+      "price": "전석무료",
+      "schedule": "토요일(17:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308467_202612081146187930.png"
+      ],
+      "tickets": [
+        {
+          "name": "울산북구문화예술회관",
+          "url": "https://crs.ubimc.or.kr/yeyak/event/all_list?prc=view&prg_id=P261202091714482"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "울산광역시 북구 산업로 1000 (연암동)",
+    "lat": 35.58140119999999,
+    "lng": 129.36140920000003,
+    "venueTel": "052-241-7350",
+    "venueHomepage": "https://www.bukgu.ulsan.kr/art/main.mo#"
+  },
+  {
     "id": "PF307848",
     "name": "제15회 현대자동차그룹 필하모닉오케스트라 정기연주회",
     "startDate": "20261212",
@@ -25010,7 +22494,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001513",
       "cast": "김근도, 김선욱, 황수미, 양송이, 국윤종, 윤태현 등",
@@ -25049,7 +22533,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000020",
       "cast": "신현민, 박선애, 김민지 등",
@@ -25088,7 +22572,7 @@
     "area": "대구광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000282",
       "cast": "",
@@ -25127,7 +22611,7 @@
     "area": "부산광역시",
     "genre": "서커스/마술",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000175",
       "cast": "이영민, 고두영, 함서율, 김선우, 민현기, 이유정",
@@ -25171,7 +22655,7 @@
     "area": "부산광역시",
     "genre": "서커스/마술",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000175",
       "cast": "이영민, 고두영, 함서율, 김선우, 민현기, 이유정",
@@ -25211,7 +22695,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005192",
       "cast": "",
@@ -25250,7 +22734,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001485",
       "cast": "우주호, 홍민선, 한민선, 이완이, 김훈용 등",
@@ -25289,7 +22773,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001792",
       "cast": "",
@@ -25328,7 +22812,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003195",
       "cast": "조성현, 유지수, 장형진, 김연수, 김성찬, 왕지연, 김은식 등",
@@ -25367,7 +22851,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005186",
       "cast": "홍유리",
@@ -25408,7 +22892,7 @@
     "area": "전북특별자치도",
     "genre": "복합",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000477",
       "cast": "박형준, 신이나, 양소연, 안동혁, 양도원, 신서희, 전현수 등",
@@ -25451,7 +22935,7 @@
     "area": "경기도",
     "genre": "무용(서양/한국무용)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001359",
       "cast": "차명희 등",
@@ -25494,7 +22978,7 @@
     "area": "대구광역시",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000196",
       "cast": "",
@@ -25533,7 +23017,7 @@
     "area": "제주특별자치도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000260",
       "cast": "전찬솔, 임대흥 등",
@@ -25572,7 +23056,7 @@
     "area": "경상북도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000537",
       "cast": "이효상, 박정권, 김혜민, 김아인, 오슬아, 박가빈, 장정훈 등",
@@ -25611,7 +23095,7 @@
     "area": "세종특별자치시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002877",
       "cast": "김효주 등",
@@ -25654,7 +23138,7 @@
     "area": "전남광주통합특별시",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001396",
       "cast": "",
@@ -25693,7 +23177,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000001",
       "cast": "조성호, 김재원 등",
@@ -25732,7 +23216,7 @@
     "area": "부산광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001345",
       "cast": "조용필 등",
@@ -25775,7 +23259,7 @@
     "area": "경기도",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000819",
       "cast": "홍원표",
@@ -25826,7 +23310,7 @@
     "area": "경상북도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000517",
       "cast": "조희창, 신미정, 박상욱, 안민수",
@@ -25870,7 +23354,7 @@
     "area": "경상남도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001594",
       "cast": "",
@@ -25909,7 +23393,7 @@
     "area": "전북특별자치도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001356",
       "cast": "김유원, 이희주 등",
@@ -25948,7 +23432,7 @@
     "area": "경기도",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000021",
       "cast": "진성철, 조은심, 박수연",
@@ -25995,7 +23479,7 @@
     "area": "충청남도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000437",
       "cast": "",
@@ -26045,7 +23529,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000328",
       "cast": "박찬민",
@@ -26084,7 +23568,7 @@
     "area": "충청남도",
     "genre": "무용(서양/한국무용)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001383",
       "cast": "",
@@ -26123,7 +23607,7 @@
     "area": "대구광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003441",
       "cast": "배찬미, 변진솔, 허찬영, 김태은, 김명현",
@@ -26162,7 +23646,7 @@
     "area": "인천광역시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000013",
       "cast": "",
@@ -26201,7 +23685,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000001",
       "cast": "최선유, 진영선",
@@ -26240,7 +23724,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001247",
       "cast": "최유리",
@@ -26279,7 +23763,7 @@
     "area": "전남광주통합특별시",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004666",
       "cast": "",
@@ -26318,7 +23802,7 @@
     "area": "강원특별자치도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000371",
       "cast": "사혜원, 임동국 등",
@@ -26357,7 +23841,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000016",
       "cast": "윤염광, 김순영, 이승왕 등",
@@ -26396,7 +23880,7 @@
     "area": "경기도",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000095",
       "cast": "김형수, 황윤권",
@@ -26435,7 +23919,7 @@
     "area": "부산광역시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002942",
       "cast": "",
@@ -26477,7 +23961,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000793",
       "cast": "박석용, 조정근, 신인선, 고수민, 김나영, 박혜린, 김재한 등",
@@ -26520,7 +24004,7 @@
     "area": "대전광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004957",
       "cast": "임재성, 김영익",
@@ -26560,7 +24044,7 @@
     "area": "인천광역시",
     "genre": "무용(서양/한국무용)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001696",
       "cast": "",
@@ -26603,7 +24087,7 @@
     "area": "대구광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001169",
       "cast": "",
@@ -26646,7 +24130,7 @@
     "area": "서울특별시",
     "genre": "서커스/마술",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003364",
       "cast": "",
@@ -26686,7 +24170,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000783",
       "cast": "",
@@ -26725,7 +24209,7 @@
     "area": "전남광주통합특별시",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000481",
       "cast": "",
@@ -26764,7 +24248,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000064",
       "cast": "정기열, 송은혜, 길병민",
@@ -26803,7 +24287,7 @@
     "area": "경기도",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000127",
       "cast": "황윤석, 주민규",
@@ -26850,7 +24334,7 @@
     "area": "부산광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000160",
       "cast": "박주영, 이민성",
@@ -26889,7 +24373,7 @@
     "area": "대구광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001381",
       "cast": "",
@@ -26929,7 +24413,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003417",
       "cast": "권미현, 김선희, 김영은, 김원진, 김태은, 김혜영, 서보란 등",
@@ -26969,7 +24453,7 @@
     "area": "서울특별시",
     "genre": "무용(서양/한국무용)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000065",
       "cast": "서라온, 김지아, 김지유, 김양술, 이혜진, 유은경, 김지애 등",
@@ -27008,7 +24492,7 @@
     "area": "인천광역시",
     "genre": "복합",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000214",
       "cast": "유태평양, 한웅원 등",
@@ -27054,7 +24538,7 @@
     "area": "전북특별자치도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002169",
       "cast": "",
@@ -27095,7 +24579,7 @@
     "area": "경기도",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003150",
       "cast": "백윤학, 정선아 등",
@@ -27134,7 +24618,7 @@
     "area": "경기도",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004235",
       "cast": "송해연",
@@ -27173,7 +24657,7 @@
     "area": "전남광주통합특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000420",
       "cast": "",
@@ -27220,7 +24704,7 @@
     "area": "대구광역시",
     "genre": "무용(서양/한국무용)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000836",
       "cast": "정치영, 박민아, 정경표, 강경민, 김예인, 권다인, 심대일 등",
@@ -27259,7 +24743,7 @@
     "area": "부산광역시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003043",
       "cast": "",
@@ -27298,7 +24782,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003360",
       "cast": "",
@@ -27337,7 +24821,7 @@
     "area": "서울특별시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001668",
       "cast": "",
@@ -27384,7 +24868,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000021",
       "cast": "",
@@ -27423,7 +24907,7 @@
     "area": "제주특별자치도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001231",
       "cast": "",
@@ -27467,7 +24951,7 @@
     "area": "부산광역시",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000253",
       "cast": "문석종, 강유정, 윤영식, 구나영, 하현우, 강우혁, 김유빈 등",
@@ -27506,7 +24990,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004798",
       "cast": "",
@@ -27549,7 +25033,7 @@
     "area": "부산광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005191",
       "cast": "김성신, 김성결, 김영우, 이철규, 김호준, 임보민 등",
@@ -27588,7 +25072,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002033",
       "cast": "",
@@ -27627,7 +25111,7 @@
     "area": "인천광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001873",
       "cast": "",
@@ -27666,7 +25150,7 @@
     "area": "경기도",
     "genre": "뮤지컬",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004655",
       "cast": "조영윤, 김상훈, 정지우, 김민영, 변영직, 권주현, 전우진 등",
@@ -27705,7 +25189,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001589",
       "cast": "김성규",
@@ -27744,7 +25228,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001589",
       "cast": "이상민, 최승현, 주상욱, 박세웅",
@@ -27783,7 +25267,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001556",
       "cast": "홍진호, 전유정, 강대현",
@@ -27834,7 +25318,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001247",
       "cast": "이해리, 강민경",
@@ -27873,7 +25357,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001826",
       "cast": "",
@@ -27912,7 +25396,7 @@
     "area": "대구광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000183",
       "cast": "",
@@ -27956,7 +25440,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004237",
       "cast": "",
@@ -27995,7 +25479,7 @@
     "area": "서울특별시",
     "genre": "한국음악(국악)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003694",
       "cast": "남기문, 김유원, 오영빈, 김홍섭, 김진규, 김가을, 마혜지 등",
@@ -28034,7 +25518,7 @@
     "area": "전남광주통합특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000233",
       "cast": "박성언, 장혜란, 서원, 신보영, 박준현, 문성경, 최연류 등",
@@ -28074,7 +25558,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001823",
       "cast": "박지연",
@@ -28121,7 +25605,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004840",
       "cast": "",
@@ -28160,7 +25644,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001793",
       "cast": "김소연",
@@ -28207,7 +25691,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC002127",
       "cast": "김정연 등",
@@ -28246,7 +25730,7 @@
     "area": "대구광역시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001366",
       "cast": "권진아",
@@ -28285,7 +25769,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003954",
       "cast": "",
@@ -28326,7 +25810,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005233",
       "cast": "김민수",
@@ -28365,7 +25849,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000205",
       "cast": "",
@@ -28408,7 +25892,7 @@
     "area": "대구광역시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003190",
       "cast": "김은옥",
@@ -28449,7 +25933,7 @@
     "area": "서울특별시",
     "genre": "연극",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005242",
       "cast": "",
@@ -28488,7 +25972,7 @@
     "area": "서울특별시",
     "genre": "서양음악(클래식)",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005206",
       "cast": "",
@@ -28528,7 +26012,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC003016",
       "cast": "",
@@ -28567,7 +26051,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001444",
       "cast": "박수진",
@@ -28606,7 +26090,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001975",
       "cast": "강선규, 류경선, 정환규, 서민광, 박상규",
@@ -28645,7 +26129,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC000082",
       "cast": "염철훈",
@@ -28684,7 +26168,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC001818",
       "cast": "",
@@ -28723,7 +26207,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC005173",
       "cast": "",
@@ -28762,7 +26246,7 @@
     "area": "서울특별시",
     "genre": "대중음악",
     "openrun": false,
-    "state": "공연예정",
+    "state": "공연중",
     "detail": {
       "facilityId": "FC004237",
       "cast": "",
@@ -36301,6 +33785,45 @@
     "venueHomepage": ""
   },
   {
+    "id": "PF308445",
+    "name": "오늘의 운세 수배중",
+    "startDate": "20261216",
+    "endDate": "20261227",
+    "venue": "설렘아트홀",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308445_261208_105313.png",
+    "area": "서울특별시",
+    "genre": "연극",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC002819",
+      "cast": "신락훈, 김만중, 김반짝, 윤수영, 손현, 문종석, 온소리 등",
+      "crew": "최영광, 신다슬, 김만중 등",
+      "runtime": "1시간 15분",
+      "age": "만 12세 이상",
+      "producer": "",
+      "price": "전석 50,000원",
+      "schedule": "월요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00,18:00), HOL(15:00,18:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308445_202612081053137790.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1783361"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "서울특별시 광진구 능동로19길 23(화양동)",
+    "lat": 37.5470491,
+    "lng": 127.0723822,
+    "venueTel": "010-3518-7843",
+    "venueHomepage": "https://arthallserlem.modoo.at/"
+  },
+  {
     "id": "PF308110",
     "name": "오디세이 청소년극 시리즈 Vol.1 와타시노 유메와 히어로 [대구]",
     "startDate": "20261216",
@@ -40330,6 +37853,45 @@
     "lng": 126.98655699999995,
     "venueTel": "031-250-5300",
     "venueHomepage": "http://www.suwonskartrium.or.kr/"
+  },
+  {
+    "id": "PF308791",
+    "name": "제3회 경기 대학생 뮤지컬 페스티벌, 록키호러쇼 (경복대학교 (수원②) )",
+    "startDate": "20261217",
+    "endDate": "20261217",
+    "venue": "수원문화원 (빛누리아트홀)",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308791_261211_155600.jpg",
+    "area": "경기도",
+    "genre": "뮤지컬",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC004065",
+      "cast": "장예성, 김서담, 김려원, 윤진서, 최연진, 주민혁, 이슬비 등",
+      "crew": "전수민, 차민정, 전민재 등",
+      "runtime": "1시간 50분",
+      "age": "만 15세 이상",
+      "producer": "경복대학교 공연예술과",
+      "price": "전석무료",
+      "schedule": "목요일(17:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308791_202612110356003880.png"
+      ],
+      "tickets": [
+        {
+          "name": "언스픽",
+          "url": "https://unspick.com/shows/2c9ba671-7f61-4610-b9bc-f3b0e159e069"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "경기도 수원시 권선구 호매실로 237 (호매실동)",
+    "lat": 37.2653772,
+    "lng": 126.9569357,
+    "venueTel": "",
+    "venueHomepage": ""
   },
   {
     "id": "PF307360",
@@ -55234,6 +52796,45 @@
     "lng": 127.01182410000001,
     "venueTel": "02-580-1300",
     "venueHomepage": "http://www.sac.or.kr"
+  },
+  {
+    "id": "PF308765",
+    "name": "꽃신 기획공연, 이부산의 연 [대구]",
+    "startDate": "20261220",
+    "endDate": "20261220",
+    "venue": "대구문화예술회관",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308765_261211_141637.jpg",
+    "area": "대구광역시",
+    "genre": "한국음악(국악)",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC000191",
+      "cast": "박여경, 이부산",
+      "crew": "박지혜, 김선미, 김성수 등",
+      "runtime": "1시간 40분",
+      "age": "만 7세 이상",
+      "producer": "공연집단 꽃신",
+      "price": "전석 30,000원",
+      "schedule": "일요일(17:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308765_202612110220250370.png"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/67593"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "대구광역시 달서구 공원순환로 201 (성당동)",
+    "lat": 35.8446585,
+    "lng": 128.55874089999998,
+    "venueTel": "053-606-6114",
+    "venueHomepage": "http://artcenter.daegu.go.kr/content.html?md=0047"
   },
   {
     "id": "PF307043",
@@ -83939,6 +81540,45 @@
     "venueHomepage": "https://dive.hyundaicard.com/web/understage/spaceMain.hdc"
   },
   {
+    "id": "PF308786",
+    "name": "권영준 2부작, 소리 속 풍경들",
+    "startDate": "20261228",
+    "endDate": "20270103",
+    "venue": "씨어터 쿰",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308786_261211_153635.gif",
+    "area": "서울특별시",
+    "genre": "연극",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC002588",
+      "cast": "이호성, 한정호, 이현주, 김인아, 김양균, 유인, 최규선 등",
+      "crew": "권영준, 윤광진, 이경표 등",
+      "runtime": "1시간 10분",
+      "age": "만 13세 이상",
+      "producer": "공연제작센터",
+      "price": "전석 10,000원",
+      "schedule": "월요일 ~ 수요일(19:30), 토요일 ~ 일요일(15:00), HOL(15:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308786_202612110336357110.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017332"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "서울특별시 종로구 창경궁로 253-7 (명륜2가)",
+    "lat": 37.5844442,
+    "lng": 126.9994928,
+    "venueTel": "02-6085-0015",
+    "venueHomepage": ""
+  },
+  {
     "id": "PF307723",
     "name": "김우주 피아노 리사이틀",
     "startDate": "20261228",
@@ -89318,6 +86958,45 @@
     "venueHomepage": "http://nmarthall.co.kr/main/main.php"
   },
   {
+    "id": "PF308770",
+    "name": "The Kandle [서울]",
+    "startDate": "20261231",
+    "endDate": "20261231",
+    "venue": "도곡2문화센터",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308770_261211_144822.png",
+    "area": "서울특별시",
+    "genre": "서양음악(클래식)",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC001100",
+      "cast": "",
+      "crew": "",
+      "runtime": "1시간",
+      "age": "5세 이상",
+      "producer": "",
+      "price": "VIP석 40,000원",
+      "schedule": "목요일(19:00)",
+      "story": "[프로그램]\n\n[Ghibli & Disney, Year-End Special]\n\n1. 인생의 회전목마 - 하울의 움직이는 성\n2. 바다가 보이는 마을 - 마녀 배달부 키키\n3. The Name of Life - 센과 치히로의 행방불명\n4. 벼랑 위의 포뇨 - 벼랑 위의 포뇨\n5. 토토로 & 하나비 - 지브리 메들리\n6. Another Day of Sun - 라라랜드\n7. Into the Unknown - 겨울왕국 2\n8. Beauty and the Beast - 미녀와 야수\n9. Prince Ali - 알라딘\n10. Jingle Bell Rock - 캐롤\n11. It's Beginning to Look a Lot Like Christmas - 캐롤\n\n' 무토 앙상블 '\n무토 앙상블은 섬세한 해석과 풍부한 감성, 뛰어난 호흡을 선보이는 현악 4중주 앙상블입니다. 아름다운 하모니로 관객들에게 깊은 울림과 특별한 감동을 전합니다.",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308770_202612110248225570.png"
+      ],
+      "tickets": [
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/796595"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "서울특별시 강남구 남부순환로378길 34-9 (도곡동)",
+    "lat": 37.4837128,
+    "lng": 127.04643740000006,
+    "venueTel": "02-2176-0743",
+    "venueHomepage": ""
+  },
+  {
     "id": "PF308599",
     "name": "The Kandle [평택 남부]",
     "startDate": "20261231",
@@ -90488,6 +88167,49 @@
     "lng": 127.0551411,
     "venueTel": "",
     "venueHomepage": "https://www.artewith.com/"
+  },
+  {
+    "id": "PF308796",
+    "name": "인간실격",
+    "startDate": "20270102",
+    "endDate": "20270110",
+    "venue": "한국콘텐츠진흥원 CKL스테이지",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308796_261211_162247.jpg",
+    "area": "서울특별시",
+    "genre": "연극",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC001428",
+      "cast": "공지수, 김세환, 박솔, 오정윤, 이영은, 최명호, 이창범 등",
+      "crew": "엄예솔, 신채절, 김예지 등",
+      "runtime": "1시간 30분",
+      "age": "15세 이상",
+      "producer": "이방인(2roomperson)",
+      "price": "전석 50,000원",
+      "schedule": "화요일 ~ 금요일(20:00), 토요일(14:00,17:00), 일요일(17:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308796_202612110422479170.png"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/67583"
+        },
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1801279"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "서울특별시 중구 청계천로 40",
+    "lat": 37.5684894,
+    "lng": 126.98161340000001,
+    "venueTel": "02-6441-3951",
+    "venueHomepage": "https://venture.ckl.or.kr/stage/main.do"
   },
   {
     "id": "PF305492",
@@ -97131,6 +94853,45 @@
     "venueHomepage": "http://www.sac.or.kr"
   },
   {
+    "id": "PF308757",
+    "name": "롤링32주년 기념공연, Hi-Fi Un!corn LIVE: TURN THE PAGE",
+    "startDate": "20270110",
+    "endDate": "20270110",
+    "venue": "롤링홀",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308757_261211_134328.jpg",
+    "area": "서울특별시",
+    "genre": "대중음악",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC000073",
+      "cast": "",
+      "crew": "",
+      "runtime": "2시간",
+      "age": "전체 관람가",
+      "producer": "롤링홀",
+      "price": "스탠딩 99,000원",
+      "schedule": "일요일(17:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308757_202612110143283320.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "멜론티켓",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214473"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "서울특별시 마포구 어울마당로 35 (서교동) 지하 1층",
+    "lat": 37.5484417,
+    "lng": 126.92010579999999,
+    "venueTel": "02-325-6071",
+    "venueHomepage": "http://www.rollinghall.co.kr/"
+  },
+  {
     "id": "PF306631",
     "name": "미녀와 야수 [부산]",
     "startDate": "20270110",
@@ -97620,6 +95381,45 @@
     "venueHomepage": "https://www.suwonudc.co.kr/jacc/PageLink.do"
   },
   {
+    "id": "PF308783",
+    "name": "피노키오 [남양주]",
+    "startDate": "20270110",
+    "endDate": "20270110",
+    "venue": "남양주 어린이비전센터",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308783_261211_151740.png",
+    "area": "경기도",
+    "genre": "뮤지컬",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC001875",
+      "cast": "",
+      "crew": "",
+      "runtime": "50분",
+      "age": "전체 관람가",
+      "producer": "",
+      "price": "1인권 판매석(예매가) 14,900원, 특가 판매석(예매가) 9,900원",
+      "schedule": "일요일(11:30,14:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308783_202612110317402330.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1799191"
+        }
+      ],
+      "kids": true,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "경기도 남양주시 진접읍 해밀예당1로 96 (금곡리)",
+    "lat": 37.7169754,
+    "lng": 127.19123460000003,
+    "venueTel": "031-560-1552",
+    "venueHomepage": "http://www.ncuc.or.kr/children/"
+  },
+  {
     "id": "PF308504",
     "name": "홍경민 매달리스트 콘서트 Season4 (1월)",
     "startDate": "20270110",
@@ -97696,6 +95496,45 @@
     "lng": 126.92114200000003,
     "venueTel": "02-2014-2024",
     "venueHomepage": "http://www.sangsangmadang.com/"
+  },
+  {
+    "id": "PF308814",
+    "name": "제1208회 하우스콘서트, 신년음악회: 유홍 (대금) , 이원석 (Percussion) , 박창수 (Piano)",
+    "startDate": "20270111",
+    "endDate": "20270111",
+    "venue": "예술가의 집",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308814_261211_175248.png",
+    "area": "서울특별시",
+    "genre": "서양음악(클래식)",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC002634",
+      "cast": "유홍, 이원석, 박창수",
+      "crew": "",
+      "runtime": "",
+      "age": "8세 이상",
+      "producer": "더하우스콘서트",
+      "price": "전석 50,000원",
+      "schedule": "월요일(20:00)",
+      "story": "[PROGRAM]\n\n\n프리뮤직 | Free Music\n\n\n프리뮤직은 가장 간단히 말하자면 즉흥 연주이다. 작곡된 곡을 연주하는 것과 차별화되는 것으로, 미리 준비된 것을 연주하는 것이 아닌 '작곡을 해 나가는 과정'을 보여주는 음악이다.\n\n\n프리뮤직의 정확한 표기는 Free Improvising Music인데, 이는 전위음악의 요소인 우연성, 불확정성과 재즈의 즉흥성이 결합된 장르라고 할 수 있다. 재즈에서 발전된 프리재즈(Free Jazz)가 현대음악과 접목되면서 프리뮤직이라는 형태로 발전해온 것으로, 재즈에서의 즉흥성이 미리 만들어진 아우트라인(outline) 아래에서 이뤄진다면 프리뮤직은 그 조차도 없는 완전한 즉흥이다. 악보도 구체적인 계획도 없이 연주하여 무대에서의 매우 빠른 계산이 요구되는 음악이기에 상당히 지성에 기반한 작업이기도 하다.\n\n\n프리뮤직은 정해진 프로그램 없이 공연 당일 연주자의 즉흥, 즉 리듬, 음계, 화성의 고정된 제약을 거부한 상황성에 기초하여 음악이 만들어진다. 이는 청중과 연주인 간의 교감, 공연 장소의 분위기, 연주인에게 축적된 삶의 경험과 생각, 연주 스타일, 단련된 기교가 한데 어우러지는 음악이고, 생동하는 기(氣)의 음악이며 그 전개를 예측할 수 없는 음악이라고도 할 수 있다. 무엇보다 연주자의 내면 세계를 무대에서 즉흥적으로 표현하여 연주하는 이의 마음과 음악성이 매우 확실하게 전해지는 프리뮤직은 함께하는 연주자에 따라 현대음악, 민속음악, 재즈 등 다양한 장르의 음악과도 융합할 수 있는 폭넓음을 가지고 있다. (글: 박창수)",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308814_202612110552487780.png"
+      ],
+      "tickets": [
+        {
+          "name": "더하우스콘서트",
+          "url": "https://thehouseconcert.com/sub/concert/schedule_view.php?idx=1520"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "서울특별시 종로구 동숭길 3 (동숭동)",
+    "lat": 37.5805023,
+    "lng": 127.0032562,
+    "venueTel": "02-760-4715",
+    "venueHomepage": "https://arko.or.kr/infra/pm1_01/m2_07/m3_03.do"
   },
   {
     "id": "PF308028",
@@ -99206,6 +97045,46 @@
     "venueHomepage": "http://www.sac.or.kr"
   },
   {
+    "id": "PF308815",
+    "name": "주혜진 귀국 피아노 독주회",
+    "startDate": "20270115",
+    "endDate": "20270115",
+    "venue": "세종문화회관",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308815_261211_175658.png",
+    "area": "서울특별시",
+    "genre": "서양음악(클래식)",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC000020",
+      "cast": "주혜진",
+      "crew": "",
+      "runtime": "1시간 30분",
+      "age": "7세 이상",
+      "producer": "",
+      "price": "전석 20,000원",
+      "schedule": "금요일(19:30)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308815_202612110556589891.png",
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308815_202612110556589840.png"
+      ],
+      "tickets": [
+        {
+          "name": "세종문화회관",
+          "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37950&menuNo=200320"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "서울특별시 종로구 세종대로 175 (세종로)",
+    "lat": 37.5725254,
+    "lng": 126.97564290000003,
+    "venueTel": "02-399-1000",
+    "venueHomepage": "http://www.sejongpac.or.kr/"
+  },
+  {
     "id": "PF308383",
     "name": "지브리와 사랑에 빠지다: 지브리 영화음악 콘서트 [수원]",
     "startDate": "20270115",
@@ -100443,6 +98322,45 @@
     "lng": 129.164337,
     "venueTel": "",
     "venueHomepage": "https://jglib.gijang.go.kr/edupark/main.do"
+  },
+  {
+    "id": "PF308807",
+    "name": "빨간모자 [울산]",
+    "startDate": "20270116",
+    "endDate": "20270117",
+    "venue": "울산북구문화예술회관",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308807_261211_171156.png",
+    "area": "울산광역시",
+    "genre": "뮤지컬",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC000084",
+      "cast": "",
+      "crew": "",
+      "runtime": "55분",
+      "age": "전체 관람가",
+      "producer": "",
+      "price": "전석 40,000원",
+      "schedule": "토요일(13:00,15:00,17:00), 일요일(11:00,14:00,16:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308807_202612110511567930.gif"
+      ],
+      "tickets": [
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1800577"
+        }
+      ],
+      "kids": true,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "울산광역시 북구 산업로 1000 (연암동)",
+    "lat": 35.58140119999999,
+    "lng": 129.36140920000003,
+    "venueTel": "052-241-7350",
+    "venueHomepage": "https://www.bukgu.ulsan.kr/art/main.mo#"
   },
   {
     "id": "PF307925",
@@ -103600,6 +101518,45 @@
     "lng": 128.863909609837,
     "venueTel": "055-320-1234",
     "venueHomepage": "http://www.gasc.or.kr/"
+  },
+  {
+    "id": "PF308748",
+    "name": "어린이 참여공연, 아빠와 난 초등1학년 [서울 구로]",
+    "startDate": "20270122",
+    "endDate": "20270123",
+    "venue": "구로창의아트홀",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308748_261211_131623.gif",
+    "area": "서울특별시",
+    "genre": "연극",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC004310",
+      "cast": "",
+      "crew": "",
+      "runtime": "1시간 10분",
+      "age": "36개월 이상",
+      "producer": "피비컴퍼니",
+      "price": "전석 40,000원",
+      "schedule": "금요일(19:30), 토요일(11:00,14:00,16:30)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308748_202612110116234990.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017392"
+        }
+      ],
+      "kids": true,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "서울특별시 구로구 경인로 416 (고척동)",
+    "lat": 37.4982916,
+    "lng": 126.8658154,
+    "venueTel": "02-2039-6309",
+    "venueHomepage": "https://www.guroartsvalley.or.kr/user/overall/overallArt10.do"
   },
   {
     "id": "PF302528",
@@ -111549,6 +109506,47 @@
     "venueHomepage": "http://hwajung.korea.ac.kr/main.do"
   },
   {
+    "id": "PF308773",
+    "name": "미녀와 야수 [경남 진주]",
+    "startDate": "20270220",
+    "endDate": "20270220",
+    "venue": "경상대학교 칠암캠퍼스",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308773_261211_145411.jpg",
+    "area": "경상남도",
+    "genre": "뮤지컬",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC003302",
+      "cast": "",
+      "crew": "",
+      "runtime": "1시간",
+      "age": "24개월 이상",
+      "producer": "즐겨찾기",
+      "price": "전석 40,000원",
+      "schedule": "토요일(11:00,13:00,15:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308773_202612110254114272.jpg",
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308773_202612110254114231.jpg",
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308773_202612110254114200.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/67574"
+        }
+      ],
+      "kids": true,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "경상남도 진주시 동진로 33(칠암동)",
+    "lat": 35.1792659,
+    "lng": 128.0920809,
+    "venueTel": "055-751-3114",
+    "venueHomepage": ""
+  },
+  {
     "id": "PF308306",
     "name": "사과가 쿵!",
     "startDate": "20270220",
@@ -112497,6 +110495,53 @@
     "venueHomepage": "https://www.guroartsvalley.or.kr/meetingHall?guroart_menu_cd=U0015"
   },
   {
+    "id": "PF308801",
+    "name": "로보카폴리: 브룸스타운의 에너지를 지켜라! [울산]",
+    "startDate": "20270227",
+    "endDate": "20270228",
+    "venue": "울산북구문화예술회관",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308801_261211_163702.gif",
+    "area": "울산광역시",
+    "genre": "뮤지컬",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC000084",
+      "cast": "",
+      "crew": "오세준, 김현오, 최하은 등",
+      "runtime": "1시간 5분",
+      "age": "24개월 이상",
+      "producer": "(주)더화랑이엔티",
+      "price": "전석 66,000원",
+      "schedule": "토요일(11:00,14:00,16:30), 일요일(11:00,14:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308801_202612110437030150.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "NHN티켓링크",
+          "url": "http://www.ticketlink.co.kr/product/67578"
+        },
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1799222"
+        },
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017505"
+        }
+      ],
+      "kids": true,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "울산광역시 북구 산업로 1000 (연암동)",
+    "lat": 35.58140119999999,
+    "lng": 129.36140920000003,
+    "venueTel": "052-241-7350",
+    "venueHomepage": "https://www.bukgu.ulsan.kr/art/main.mo#"
+  },
+  {
     "id": "PF303501",
     "name": "몽글몽글꿈공장 [수원]",
     "startDate": "20270227",
@@ -112624,6 +110669,45 @@
     "lng": 127.72793172676,
     "venueTel": "061-659-3770",
     "venueHomepage": ""
+  },
+  {
+    "id": "PF308778",
+    "name": "오즈의 마법사 [서울 구로]",
+    "startDate": "20270227",
+    "endDate": "20270227",
+    "venue": "구로창의아트홀",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308778_261211_151329.jpg",
+    "area": "서울특별시",
+    "genre": "뮤지컬",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC004310",
+      "cast": "",
+      "crew": "",
+      "runtime": "50분",
+      "age": "전체 관람가",
+      "producer": "",
+      "price": "1인권 판매석(예매가) 14,900원, 특가 판매석(예매가) 9,900원",
+      "schedule": "토요일(11:30,14:30)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308778_202612110313295950.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1796915"
+        }
+      ],
+      "kids": true,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "서울특별시 구로구 경인로 416 (고척동)",
+    "lat": 37.4982916,
+    "lng": 126.8658154,
+    "venueTel": "02-2039-6309",
+    "venueHomepage": "https://www.guroartsvalley.or.kr/user/overall/overallArt10.do"
   },
   {
     "id": "PF307258",
@@ -112823,6 +110907,45 @@
     "lng": 127.3837135,
     "venueTel": "042-270-8333",
     "venueHomepage": "https://www.daejeon.go.kr/djac/index.do"
+  },
+  {
+    "id": "PF308775",
+    "name": "라푼젤 [청주]",
+    "startDate": "20270228",
+    "endDate": "20270228",
+    "venue": "청주아트홀 (구. 청주시민회관)",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308775_261211_150811.png",
+    "area": "충청북도",
+    "genre": "뮤지컬",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC001258",
+      "cast": "",
+      "crew": "",
+      "runtime": "50분",
+      "age": "전체 관람가",
+      "producer": "",
+      "price": "1인권 판매석(예매가) 14,900원, 특가 판매석(예매가) 9,900원",
+      "schedule": "일요일(11:00,14:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308775_202612110308110850.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "네이버N예약",
+          "url": "https://booking.naver.com/booking/12/bizes/1796924"
+        }
+      ],
+      "kids": true,
+      "updatedAt": "2026-12-12 15:00:03.084676"
+    },
+    "address": "충청북도 청주시 서원구 예체로 118-1 (사직동)",
+    "lat": 36.6374278,
+    "lng": 127.4694055,
+    "venueTel": "043-201-2363",
+    "venueHomepage": "http://www.cheongju.go.kr/ac/contents.do?key=16276"
   },
   {
     "id": "PF307469",
@@ -113233,5 +111356,48 @@
     "lng": 126.93898089999993,
     "venueTel": "02-6303-1977",
     "venueHomepage": "http://www.kumhoarthall.com/"
+  },
+  {
+    "id": "PF307306",
+    "name": "진격의 거인 오피셜 오케스트라 콘서트: Symphony from Paradis",
+    "startDate": "20270312",
+    "endDate": "20270314",
+    "venue": "롯데콘서트홀",
+    "poster": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307306_261124_105433.gif",
+    "area": "서울특별시",
+    "genre": "서양음악(클래식)",
+    "openrun": false,
+    "state": "공연예정",
+    "detail": {
+      "facilityId": "FC001513",
+      "cast": "",
+      "crew": "",
+      "runtime": "2시간 10분",
+      "age": "13세 이상",
+      "producer": "제이티앤미디어(주)(JTN미디어(주))",
+      "price": "R석 154,000원, S석 143,000원, A석 121,000원, B석 99,000원, 시야방해R  143,000원, 시야방해S  132,000원, 시야방해A  110,000원",
+      "schedule": "금요일(19:30), 토요일(14:00,19:30), 일요일(14:00)",
+      "story": "",
+      "images": [
+        "http://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307306_202611241054330940.jpg"
+      ],
+      "tickets": [
+        {
+          "name": "놀유니버스",
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016420"
+        },
+        {
+          "name": "롯데콘서트홀",
+          "url": "https://www.lotteconcerthall.com/product/performance/261284"
+        }
+      ],
+      "kids": false,
+      "updatedAt": "2026-11-24 15:00:03.04272"
+    },
+    "address": "서울특별시 송파구 올림픽로 300 (신천동) 롯데월드몰 8층 롯데문화재단",
+    "lat": 37.5130605,
+    "lng": 127.10349500000007,
+    "venueTel": "00-1544-7744",
+    "venueHomepage": "http://www.lotteconcerthall.com/"
   }
 ]

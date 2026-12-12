@@ -286,19 +286,6 @@
     "homepage": "https://garts.kr/"
   },
   {
-    "name": "내 인생의 클래식",
-    "startDate": "20260904",
-    "endDate": "20261211",
-    "time": "10:00~12:00",
-    "place": "경주예술의전당 대회의실",
-    "address": "경상북도 경주시 첨성로 140-25",
-    "charge": "유료",
-    "desc": "예술 이론 강의",
-    "tel": "054-777-2945",
-    "host": "(재)경주문화재단",
-    "homepage": "https://garts.kr/"
-  },
-  {
     "name": "2026 국립민속국악원 국악스테이지",
     "startDate": "20260912",
     "endDate": "20261226",
@@ -377,45 +364,6 @@
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
   },
   {
-    "name": "2026 송년음악회",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "time": "19:30~21:00",
-    "place": "연지홀",
-    "address": "전북특별자치도 전주시 덕진구 소리로 31",
-    "charge": "유료",
-    "desc": "클래식",
-    "tel": "063-270-8037",
-    "host": "전주시립교향악단",
-    "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
-    "name": "2026 강정금 피아노 독주회",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "time": "19:00~20:30",
-    "place": "명인홀",
-    "address": "전북특별자치도 전주시 덕진구 소리로 31",
-    "charge": "유료",
-    "desc": "클래식",
-    "tel": "063-270-8038",
-    "host": "강정금",
-    "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
-    "name": "구립소년소녀합창단 정기공연",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "time": "19:30~21:00",
-    "place": "연수아트홀",
-    "address": "인천광역시 연수구 원인재로 115",
-    "charge": "무료",
-    "desc": "금요예술무대",
-    "tel": "032-749-7292",
-    "host": "인천광역시 연수구청 문화관광과",
-    "homepage": ""
-  },
-  {
     "name": "뮤지컬 <오지게 재밌는 가시나들>",
     "startDate": "20261211",
     "endDate": "20261212",
@@ -442,32 +390,6 @@
     "homepage": ""
   },
   {
-    "name": "파주 브랜드 공연(가제)",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "time": "19:00~20:00",
-    "place": "문산행복센터 대공연장",
-    "address": "경기도 파주시 문산읍 통일로 1680",
-    "charge": "무료",
-    "desc": "파주 지역 예술인이 참여하는 공연",
-    "tel": "031-950-8432",
-    "host": "파주문화재단",
-    "homepage": "https://pajucf.or.kr/main/main.php"
-  },
-  {
-    "name": "송년 콘서트",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "time": "19:30~21:00",
-    "place": "김천시문화예술회관",
-    "address": "경상북도 김천시 운동장길3",
-    "charge": "유료",
-    "desc": "음악회",
-    "tel": "054-420-7824",
-    "host": "경상북도 김천시",
-    "homepage": ""
-  },
-  {
     "name": "뮤지컬 <오지게 재밌는 가시나들>",
     "startDate": "20261211",
     "endDate": "20261212",
@@ -481,32 +403,6 @@
     "homepage": "https://www.gcart.or.kr"
   },
   {
-    "name": "이은결 30주년 <ONE OF ONE>",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "time": "19:30~21:30",
-    "place": "평택아트센터대공연장",
-    "address": "경기도 평택시 고덕로310",
-    "charge": "유료",
-    "desc": "매지션을 넘어 일루셔니스트라는 새로운 영역을 만든 이은결의 30주년 기념 공연",
-    "tel": "031-669-0819",
-    "host": "평택시문화재단",
-    "homepage": ""
-  },
-  {
-    "name": "미녀와야수(인천시티발레단)",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "time": "19:30~21:30",
-    "place": "서부문화예술회관 대극장",
-    "address": "경기도 평택시 안중읍 서동대로 1531",
-    "charge": "유료",
-    "desc": "발레 전막 공연",
-    "tel": "031-8053-3531",
-    "host": "예술경영지원센터",
-    "homepage": "https://www.pccf.or.kr/main.do"
-  },
-  {
     "name": "김영임 효드림 콘서트",
     "startDate": "20261211",
     "endDate": "20261213",
@@ -518,19 +414,6 @@
     "tel": "",
     "host": "(주)충청타임즈",
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
-  },
-  {
-    "name": "제51회 굿모닝콘서트<GOOD MORNING CIK>",
-    "startDate": "20261211",
-    "endDate": "20261211",
-    "time": "11:00~12:00",
-    "place": "을숙도문화회관 소공연장",
-    "address": "부산광역시 사하구 낙동남로1233번길 25",
-    "charge": "유료",
-    "desc": "다양한 장르의 음악을 CIK만의 감성과 에너지로 풀어내어 관객들에게 즐거움과 감동을 전하고자하는 공연",
-    "tel": "051-220-5811",
-    "host": "을숙도문화회관",
-    "homepage": "https://www.saha.go.kr/eulsukdo/spclArtInfo/list.do?mId=0201000000"
   },
   {
     "name": "2026 임창정 콘서트",
