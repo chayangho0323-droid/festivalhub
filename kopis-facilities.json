@@ -10790,5 +10790,37 @@
     "lng": 127.2109957,
     "tel": "031-796-6556",
     "homepage": "https://hanholthearter.modoo.at/"
+  },
+  "FC002685": {
+    "name": "KOTE(코트)",
+    "address": "서울특별시 종로구 인사동길 7 (인사동)",
+    "lat": 37.5715579,
+    "lng": 126.9868358,
+    "tel": "02-2138-8351",
+    "homepage": "https://www.kote.kr/Rent_kote_live"
+  },
+  "FC005265": {
+    "name": "서울XR센터",
+    "address": "서울특별시 마포구 매봉산로 37 (상암동)",
+    "lat": 37.576046,
+    "lng": 126.890599,
+    "tel": "",
+    "homepage": "https://seoulxrcenter.kr/index.php"
+  },
+  "FC005264": {
+    "name": "오브레멘 [포항]",
+    "address": "경상북도 포항시 북구 해안로 191-1 (두호동)",
+    "lat": 36.064422,
+    "lng": 129.384227,
+    "tel": "",
+    "homepage": "https://www.instagram.com/ohbremen/"
+  },
+  "FC005261": {
+    "name": "소천권태호 음악관",
+    "address": "경상북도 안동시 관광단지로 303 (성곡동)",
+    "lat": 36.569185,
+    "lng": 128.772528,
+    "tel": "054-821-7779",
+    "homepage": "http://socheonmusic.kr/htm/main.htm"
   }
 }
