@@ -10822,5 +10822,21 @@
     "lng": 128.772528,
     "tel": "054-821-7779",
     "homepage": "http://socheonmusic.kr/htm/main.htm"
+  },
+  "FC002174": {
+    "name": "두잇아카펠라 Abar",
+    "address": "서울특별시 종로구 성균관로 18 (명륜2가)",
+    "lat": 37.5843973,
+    "lng": 126.9976541,
+    "tel": "010-7367-7788",
+    "homepage": "http://abar.modoo.at/"
+  },
+  "FC005263": {
+    "name": "마마랜드",
+    "address": "경기도 안양시 동안구 갈산로 64 (호계동)",
+    "lat": 37.377703,
+    "lng": 126.960471,
+    "tel": "",
+    "homepage": ""
   }
 }
