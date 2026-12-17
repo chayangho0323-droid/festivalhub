@@ -351,58 +351,6 @@
     "homepage": ""
   },
   {
-    "name": "신아름 피아노 독주회",
-    "startDate": "20261216",
-    "endDate": "20261216",
-    "time": "19:00~21:00",
-    "place": "연지홀",
-    "address": "전북특별자치도 전주시 덕진구 소리로 31",
-    "charge": "무료",
-    "desc": "클래식",
-    "tel": "063-270-8044",
-    "host": "신아름",
-    "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
-    "name": "박찬근 피아노 독주회",
-    "startDate": "20261216",
-    "endDate": "20261216",
-    "time": "19:00~20:30",
-    "place": "명인홀",
-    "address": "전북특별자치도 전주시 덕진구 소리로 31",
-    "charge": "유료",
-    "desc": "클래식",
-    "tel": "063-270-8045",
-    "host": "박찬근",
-    "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
-    "name": "제177회 정기연주회<헨델: 메시아>",
-    "startDate": "20261216",
-    "endDate": "20261216",
-    "time": "19:30~21:30",
-    "place": "부천아트센터 콘서트홀",
-    "address": "경기도 부천시 원미구 소향로 165",
-    "charge": "유료",
-    "desc": "부천필하모닉오케스트라+부천시립합창단 연주회",
-    "tel": "032-327-7523",
-    "host": "부천시립예술단",
-    "homepage": "https://www.bucheonphil.or.kr/"
-  },
-  {
-    "name": "수요음감회(12월)",
-    "startDate": "20261216",
-    "endDate": "20261216",
-    "time": "19:00~20:00",
-    "place": "과천시민회관 3층 스테이지",
-    "address": "경기도 과천시 통영로 5",
-    "charge": "무료",
-    "desc": "복합",
-    "tel": "02-2009-9700",
-    "host": "과천문화재단",
-    "homepage": "https://www.gcart.or.kr"
-  },
-  {
     "name": "겸재 예술학교 강사진전",
     "startDate": "20261216",
     "endDate": "20261227",
@@ -414,19 +362,6 @@
     "tel": "02-2659-2206",
     "host": "겸재정선미술관",
     "homepage": "https://culture.gangseo.seoul.kr"
-  },
-  {
-    "name": "제952회 금정수요음악회 <아인클랑피아노앙상블 특별연주회 2 PIANOS x ALL>",
-    "startDate": "20261216",
-    "endDate": "20261216",
-    "time": "19:30~21:00",
-    "place": "금정문화회관 은빛샘홀",
-    "address": "부산광역시 금정구 체육공원로7",
-    "charge": "유료",
-    "desc": "실내악공연",
-    "tel": "051-519-5664",
-    "host": "금정문화회관",
-    "homepage": "http://art.geumjeong.go.kr/"
   },
   {
     "name": "송년국악큰잔치",

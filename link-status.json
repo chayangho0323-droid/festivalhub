@@ -3585,5 +3585,10 @@
   "state": "ok",
   "status": 200,
   "checkedAt": "2026-12-16T09:06:28.352Z"
+ },
+ "http://www.k-maskon.kr": {
+  "state": "unknown",
+  "status": 403,
+  "checkedAt": "2026-12-17T01:14:13.407Z"
  }
 }
