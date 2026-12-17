@@ -4940,160 +4940,6 @@
     }
   },
   {
-    "contentid": "2702333",
-    "name": "카운트다운 부산",
-    "startDate": "20261231",
-    "endDate": "20270101",
-    "address": "부산광역시 수영구 광안해변로 219 (광안동)",
-    "lat": "35.1537727886",
-    "lng": "129.1185199367",
-    "image": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
-    "overview": "2027 카운트다운 부산은 2026년 12월 31일부터 2027년 1월 1일까지 부산 광안리해수욕장 일원에서 KNN과 수영구청이 공동 주최·주관하는 새해맞이 축제이다. 정미년 붉은 양의 해를 맞아 'GOOD VIBES, BUSAN(좋은 기운이 모여, 새해를 밝히다)'을 콘셉트로, 시민들의 긍정적인 에너지와 온기를 나누며 희망찬 새해를 여는 행사이다. 본 행사에서는 사회자와 함께하는 관람객 참여 레크리에이션 및 사전 공모 시민 사연 이벤트를 시작으로, 다양한 장르의 아티스트가 참여하는 새해맞이 음악회가 펼쳐진다. 자정에는 시민들의 구호에 맞춰 2,000대 규모의 드론쇼와 멀티미디어 레이저쇼가 광안대교 야경과 어우러져 연출된다. 또한 12월 28일부터 31일까지 양 테마 LED 조명 포토존, 새해 소망 메시지월, 친환경 ESG 체험 부스 등 다채로운 부대행사가 함께 운영되며, 본 행사는 유튜브 생방송과 KNN TV를 통해 송출된다.",
-    "tel": "051-987-1924",
-    "homepage": "https://www.countdownbusan.co.kr/",
-    "eventplace": "광안리해수욕장 일원",
-    "playtime": "20:00~24:00",
-    "usefee": "무료",
-    "sponsor": "부산경남 대표방송 KNN",
-    "images": [
-      "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png"
-    ],
-    "extraInfo": [
-      {
-        "name": "행사소개",
-        "text": "2027 카운트다운 부산은 2026년 12월 31일부터 2027년 1월 1일까지 부산 광안리해수욕장 일원에서 KNN과 수영구청이 공동 주최·주관하는 새해맞이 축제이다. 정미년 붉은 양의 해를 맞아 'GOOD VIBES, BUSAN(좋은 기운이 모여, 새해를 밝히다)'을 콘셉트로, 시민들의 긍정적인 에너지와 온기를 나누며 희망찬 새해를 여는 행사이다. 본 행사에서는 사회자와 함께하는 관람객 참여 레크리에이션 및 사전 공모 시민 사연 이벤트를 시작으로, 다양한 장르의 아티스트가 참여하는 새해맞이 음악회가 펼쳐진다. 자정에는 시민들의 구호에 맞춰 2,000대 규모의 드론쇼와 멀티미디어 레이저쇼가 광안대교 야경과 어우러져 연출된다. 또한 12월 28일부터 31일까지 양 테마 LED 조명 포토존, 새해 소망 메시지월, 친환경 ESG 체험 부스 등 다채로운 부대행사가 함께 운영되며, 본 행사는 유튜브 생방송과 KNN TV를 통해 송출된다."
-      },
-      {
-        "name": "행사내용",
-        "text": "1. 메인프로그램\n- 새해맞이 음악회(인기가수 축하공연), 시민과 함께하는 2027 카운트다운, 카운트다운 축하 드론쇼(2,000대) 및 멀티미디어 레이저쇼\n2. 부대프로그램\n- 2027 정미년 양 테마 LED 조명 포토스팟, 광안대교 배경 테마 포토존(액자·SNS·미러·이정표 포토존), 협찬사 홍보 및 체험 부스\n3. 소비자 참여 프로그램\n- 식전행사(사회자와 함께하는 관람객 레크리에이션, 시민 인터뷰), 사전 공모 시민 사연 이벤트(주제: 감사·사랑, 무대 낭독 및 경품 증정), 새해 소망 메시지월, 친환경 ESG 실천 체험 이벤트(분리수거 연계 게임 등)\n4. 기타 내용\n- 유튜브('캐내네 뮤직', '수영구 TV') 생방송 및 KNN TV 녹화방송 송출, 관람객 대상 방한용품(손난로) 배포 및 현장 안전 관리 운영"
-      }
-    ],
-    "nearbySpots": [
-      {
-        "name": "광안리해수욕장",
-        "dist": 76,
-        "image": "https://tong.visitkorea.or.kr/cms/resource_photo/46/4140046_image2_1.JPG",
-        "addr": "부산광역시 수영구 광안해변로 219 (광안동)"
-      },
-      {
-        "name": "하버요가&무브먼트",
-        "dist": 182,
-        "image": "https://tong.visitkorea.or.kr/cms/resource/33/4041433_image2_1.jpg",
-        "addr": "부산광역시 수영구 광남로 129 (광안동)"
-      },
-      {
-        "name": "광안리해변 테마거리",
-        "dist": 352,
-        "image": "https://tong.visitkorea.or.kr/cms/resource/42/3071042_image2_1.JPG",
-        "addr": "부산광역시 수영구 민락동"
-      },
-      {
-        "name": "민락해변공원",
-        "dist": 468,
-        "image": "https://tong.visitkorea.or.kr/cms/resource/62/3014362_image2_1.JPG",
-        "addr": "부산광역시 수영구 민락동"
-      },
-      {
-        "name": "주식회사뷰티홀릭",
-        "dist": 622,
-        "image": "",
-        "addr": "부산광역시 수영구 광안로7번길 17 (광안동, 세종 엠스테이3차)"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "할매재첩국",
-        "dist": 266,
-        "image": "",
-        "addr": "부산광역시 수영구 광남로120번길 8"
-      },
-      {
-        "name": "나사리식당 광안점",
-        "dist": 371,
-        "image": "",
-        "addr": "부산광역시 수영구 광안로61번길 60 (민락동)"
-      },
-      {
-        "name": "콩셉트",
-        "dist": 447,
-        "image": "https://tong.visitkorea.or.kr/cms/resource/61/3582161_image2_1.jpg",
-        "addr": "부산광역시 수영구 광남로 187 (광안동)"
-      },
-      {
-        "name": "옥이네밀면칼국수",
-        "dist": 461,
-        "image": "",
-        "addr": "부산광역시 수영구 민락로 13"
-      },
-      {
-        "name": "성진활어판매장",
-        "dist": 508,
-        "image": "https://tong.visitkorea.or.kr/cms/resource/93/3014393_image2_1.JPG",
-        "addr": "부산광역시 수영구 민락동"
-      }
-    ],
-    "transit": {
-      "station": {
-        "name": "광안",
-        "lines": [
-          "부산 도시철도 2호선"
-        ],
-        "dist": 668,
-        "walkMin": 10
-      },
-      "stops": [
-        {
-          "name": "어방축제",
-          "dist": 53,
-          "walkMin": 1
-        },
-        {
-          "name": "광안리해수욕장",
-          "dist": 66,
-          "walkMin": 1
-        }
-      ],
-      "parking": [
-        {
-          "name": "광안리해수욕장 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 54,
-          "fee": "기본 10분 500원 · 추가 10분 500원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-610-4552",
-          "dist": 341,
-          "walkMin": 5
-        },
-        {
-          "name": "민락해변공원 공영주차장",
-          "se": "공영",
-          "type": "노상",
-          "cap": 26,
-          "fee": "기본 10분 300원 · 추가 10분 300원",
-          "hours": "09:00~01:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-610-4552",
-          "dist": 545,
-          "walkMin": 8
-        },
-        {
-          "name": "민락 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 314,
-          "fee": "기본 10분 300원 · 추가 10분 300원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-610-4552",
-          "dist": 796,
-          "walkMin": 12
-        }
-      ]
-    }
-  },
-  {
     "contentid": "4115260",
     "name": "쿼드, 연극의 질문들：〈서안화차〉",
     "startDate": "20261216",
@@ -8739,144 +8585,589 @@
     }
   },
   {
-    "contentid": "s1w0oczx",
-    "name": "호미곶한민족해맞이축전",
+    "contentid": "s1apw0ka",
+    "name": "정서진 해넘이 행사",
     "startDate": "20261231",
-    "endDate": "20270101",
-    "address": "경상북도 포항시 남구 호미곶면 해맞이로 136",
-    "lat": "36.07608308",
-    "lng": "129.5665319",
+    "endDate": "20261231",
+    "address": "인천광역시 서해구 정서진1로 41",
+    "lat": "37.55843603",
+    "lng": "126.6074644",
     "venuePhoto": {
-      "image": "https://tong.visitkorea.or.kr/cms2/website/39/2939539.jpg",
-      "name": "호미곶 해맞이광장",
+      "image": "https://tong.visitkorea.or.kr/cms2/website/76/3457876.jpg",
+      "name": "정서진",
       "dist": null,
-      "credit": "한국관광공사 포토코리아 · 촬영 한국관광공사 김지호"
+      "credit": "한국관광공사 포토코리아 · 촬영 안영관"
     },
     "image": "",
-    "overview": "호미곶등대 미디어파사드+호랑이탈춤 및 만들기 체험 등",
+    "overview": "경관조명행사 + 체험프로그램",
     "tourOverview": "",
-    "tel": "054-289-7852",
-    "homepage": "http://www.phcf.or.kr",
-    "eventplace": "호미곶 해맞이광장",
+    "tel": "032-582-4341",
+    "homepage": "https://www.inscc.kr/user/index.php",
+    "eventplace": "정서진",
     "playtime": "",
     "usefee": "",
-    "sponsor": "경상북도 포항시",
+    "sponsor": "인천광역시 서해구문화원",
     "images": [],
     "extraInfo": [],
     "nearbySpots": [
       {
-        "name": "호미곶 등대",
-        "dist": 292,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/98/3410998_image2_1.jpg",
-        "addr": "경상북도 포항시 남구 호미곶면 호미곶길 99"
+        "name": "경인아라뱃길 아라타워 전망대",
+        "dist": 6,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/42/3395842_image2_1.JPG",
+        "addr": "인천광역시 검단구 정서진1로 41"
       },
       {
-        "name": "포항 독수리바위",
-        "dist": 1285,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/12/3409912_image2_1.jpg",
-        "addr": "경상북도 포항시 남구 호미곶면 구만길 226"
+        "name": "늘푸른공원",
+        "dist": 2292,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/83/3524483_image2_1.jpg",
+        "addr": "인천광역시 서해구 국제대로 29"
       },
       {
-        "name": "다무포하얀마을",
-        "dist": 4138,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/18/3409918_image2_1.jpg",
-        "addr": "경상북도 포항시 남구 호미곶면 일출로574번길 8"
+        "name": "아라빛섬",
+        "dist": 3855,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/96/3395796_image2_1.JPG",
+        "addr": "인천광역시 검단구 오류동"
       },
       {
-        "name": "구룡소 돌개구멍 (경북 동해안 국가지질공원)",
-        "dist": 4256,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/77/2614477_image2_1.bmp",
-        "addr": "경상북도 포항시 남구 호미곶면 대동배리"
+        "name": "드림파크 주민체육공원",
+        "dist": 4119,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/51/3524551_image2_1.jpg",
+        "addr": "인천광역시 검단구 왕길동 581-15"
       },
       {
-        "name": "포항 발산리 모감주나무와 병아리꽃나무 군락",
-        "dist": 5555,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3528339_image2_1.jpg",
-        "addr": "경상북도 포항시 남구 동해면 호미로2122번길 64"
+        "name": "인천 경서동 녹청자 요지",
+        "dist": 4349,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/18/3524618_image2_1.jpg",
+        "addr": "인천광역시 서해구 도요지로 54 (경서동)"
       }
     ],
     "nearbyFood": [
       {
-        "name": "케이프라운지",
-        "dist": 1341,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/03/2842603_image2_1.jpg",
-        "addr": "경상북도 포항시 남구 호미곶면 구만길 214"
+        "name": "타니스 레스토랑",
+        "dist": 1004,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/88/2843888_image2_1.jpg",
+        "addr": "인천광역시 검단구 정서진5로 29 (오류동)"
       },
       {
-        "name": "더자리카페",
-        "dist": 1440,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/33/2839233_image2_1.jpg",
-        "addr": "경상북도 포항시 남구 해맞이로46번길 74-16"
+        "name": "청라풍천장어마을",
+        "dist": 3346,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/97/2877297_image2_1.jpg",
+        "addr": "인천광역시 서해구 로봇랜드로249번길 84 (청라동)"
       },
       {
-        "name": "Auspice coffee",
-        "dist": 2235,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/36/2837736_image2_1.jpg",
-        "addr": "경상북도 포항시 남구 호미로1132번길 5"
+        "name": "비스트로페르레이",
+        "dist": 3777,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/27/2781727_image2_1.jpg",
+        "addr": "인천광역시 서해구 크리스탈로 100"
       },
       {
-        "name": "네스트 코퍼레이션",
-        "dist": 2384,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/39/2836139_image2_1.jpg",
-        "addr": "경상북도 포항시 남구 해맞이로46번길 164"
+        "name": "소풀이양평해장국 청라본점",
+        "dist": 3851,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/25/2843825_image2_1.jpg",
+        "addr": "인천광역시 서해구 중봉대로 783 (경서동)"
       },
       {
-        "name": "짬홍",
-        "dist": 9431,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/19/2834319_image2_1.jpg",
-        "addr": "경상북도 포항시 남구 구룡포읍 호미로 259-1"
+        "name": "호가화",
+        "dist": 4012,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/42/2843942_image2_1.jpg",
+        "addr": "인천광역시 서해구 청라커낼로319번길 3-14 (청라동)"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "station": {
+        "name": "청라국제도시",
+        "lines": [
+          "인천국제공항선"
+        ],
+        "dist": 1537,
+        "walkMin": 23
+      },
+      "stops": [
+        {
+          "name": "경인아라뱃길여객터미널",
+          "dist": 79,
+          "walkMin": 1
+        },
+        {
+          "name": "인천여객터미널",
+          "dist": 145,
+          "walkMin": 2
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "sh961vb",
+    "name": "크리스마스 문화축제",
+    "startDate": "20261127",
+    "endDate": "20270120",
+    "address": "인천광역시 연수구 원인재로 115",
+    "lat": "37.40949381",
+    "lng": "126.6783379",
+    "venuePhoto": null,
+    "image": "",
+    "overview": "크리스마스트리 경관조성+문화공연",
+    "tourOverview": "",
+    "tel": "032-749-7330",
+    "homepage": "https://www.yeonsu.go.kr/tour/festival/christmas/info.asp",
+    "eventplace": "연수구청 한마음광장",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "인천광역시 연수구청",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "흥륜사(인천)",
+        "dist": 1872,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/38/3043938_image2_1.jpg",
+        "addr": "인천광역시 연수구 청량로70번길 40-18 (동춘동)"
+      },
+      {
+        "name": "장미공원",
+        "dist": 1934,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/87/3524787_image2_1.jpg",
+        "addr": "인천광역시 연수구 연수동"
+      },
+      {
+        "name": "마리앤쥬",
+        "dist": 2924,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/40/3437040_image2_1.jpg",
+        "addr": "인천광역시 연수구 신송로125번길 13 (송도동)"
+      },
+      {
+        "name": "인천도호부관아",
+        "dist": 3347,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/85/3079385_image2_1.jpg",
+        "addr": "인천광역시 미추홀구 매소홀로 553"
+      },
+      {
+        "name": "아암도해안공원",
+        "dist": 3498,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/50/3037250_image2_1.jpg",
+        "addr": "인천광역시 연수구 아암대로 612"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "진시황감자탕",
+        "dist": 502,
+        "image": "",
+        "addr": "인천광역시 연수구 청능대로113번길 37"
+      },
+      {
+        "name": "남동공단떡볶이",
+        "dist": 1365,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/31/2837031_image2_1.jpg",
+        "addr": "인천광역시 남동구 남동서로 226 (논현동)"
+      },
+      {
+        "name": "장독집",
+        "dist": 1746,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/78/2906978_image2_1.jpg",
+        "addr": "인천광역시 연수구 청량로46번길 30 (동춘동)"
+      },
+      {
+        "name": "우판등심",
+        "dist": 1831,
+        "image": "",
+        "addr": "인천광역시 연수구 청량로 61"
+      },
+      {
+        "name": "세인트커피",
+        "dist": 1883,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/41/2852141_image2_1.jpg",
+        "addr": "인천광역시 연수구 청량로 67"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "station": {
+        "name": "동춘",
+        "lines": [
+          "인천지하철 1호선"
+        ],
+        "dist": 579,
+        "walkMin": 9
+      },
+      "stops": [
+        {
+          "name": "연수구청",
+          "dist": 64,
+          "walkMin": 1
+        },
+        {
+          "name": "연수구청입구",
+          "dist": 162,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "맛고을길 임시주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 43,
+          "fee": "기본 30분 400원 · 추가 15분 200원 · 1일 4,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "032-830-8073",
+          "dist": 398,
+          "walkMin": 6
+        },
+        {
+          "name": "늘봄공원지하주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 65,
+          "fee": "기본 30분 600원 · 추가 15분 300원 · 1일 6,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "032-579-2701",
+          "dist": 412,
+          "walkMin": 6
+        },
+        {
+          "name": "늘봄공원",
+          "se": "공영",
+          "type": "노외",
+          "cap": 63,
+          "fee": "기본 30분 600원 · 추가 15분 300원 · 1일 6,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "032-579-2701",
+          "dist": 412,
+          "walkMin": 6
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "swhbd2v",
+    "name": "해넘이해맞이축제",
+    "startDate": "20261231",
+    "endDate": "20270101",
+    "address": "전남광주통합특별시 해남군 송지면 땅끝마을길 82",
+    "lat": "34.29977814",
+    "lng": "126.5285887",
+    "venuePhoto": {
+      "image": "https://tong.visitkorea.or.kr/cms2/website/02/2728802.jpg",
+      "name": "땅끝마을",
+      "dist": null,
+      "credit": "한국관광공사 포토코리아 · 촬영 한국관광공사 송재근"
+    },
+    "image": "",
+    "overview": "땅끝음악회+체험행사+먹거리 등",
+    "tourOverview": "",
+    "tel": "061-530-5158",
+    "homepage": "",
+    "eventplace": "땅끝마을일원",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "전남광주통합특별시 해남군청",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "땅끝항",
+        "dist": 178,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/80/3587580_image2_1.jpg",
+        "addr": "전남광주통합특별시 해남군 송지면 땅끝마을길 111"
+      },
+      {
+        "name": "땅끝관광지",
+        "dist": 642,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/52/3564352_image2_1.jpg",
+        "addr": "전남광주통합특별시 해남군 송지면 땅끝마을길 100"
+      },
+      {
+        "name": "해남 송호리 해송림",
+        "dist": 1802,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/74/3562874_image2_1.jpg",
+        "addr": "전남광주통합특별시 해남군 송지면 땅끝해안로 1827"
+      },
+      {
+        "name": "땅끝송호마을",
+        "dist": 2048,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/53/3562753_image2_1.jpg",
+        "addr": "전남광주통합특별시 해남군 송지면 송호길 35"
+      },
+      {
+        "name": "사구미해수욕장",
+        "dist": 5070,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/69/3587569_image2_1.jpg",
+        "addr": "전남광주통합특별시 해남군 송지면 사구미길 20 "
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "해남땅끝전망대카페",
+        "dist": 642,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3452239_image2_1.jpg",
+        "addr": "전남광주통합특별시 해남군 송지면 땅끝마을길 100"
       }
     ],
     "source": "std",
     "transit": {
       "stops": [
         {
-          "name": "호미곶 해맞이광장",
-          "dist": 49,
-          "walkMin": 1
+          "name": "땅끝마을",
+          "dist": 134,
+          "walkMin": 2
         },
         {
-          "name": "대보중학교",
-          "dist": 149,
-          "walkMin": 2
+          "name": "광명사",
+          "dist": 572,
+          "walkMin": 9
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "s180vyzb",
+    "name": "산타축제",
+    "startDate": "20261225",
+    "endDate": "20261227",
+    "address": "전북특별자치도 임실군 성수면 도인2길 50",
+    "lat": "35.63310329",
+    "lng": "127.3012599",
+    "venuePhoto": null,
+    "image": "",
+    "overview": "산타 및 겨울 관련 공연 이벤트 체험행사 등",
+    "tourOverview": "",
+    "tel": "063-643-8850",
+    "homepage": "",
+    "eventplace": "임실치즈테마파크",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "(재)임실치즈테마파크",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "운수사(임실)",
+        "dist": 2089,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/74/3536874_image2_1.jpg",
+        "addr": "전북특별자치도 임실군 임실읍 봉황10길 109"
+      },
+      {
+        "name": "3.1동산",
+        "dist": 2502,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/25/3361625_image2_1.JPG",
+        "addr": "전북특별자치도 임실군 임실읍"
+      },
+      {
+        "name": "임실향교",
+        "dist": 2638,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/48/3363848_image2_1.JPG",
+        "addr": "전북특별자치도 임실군 임실읍 봉황7길 23"
+      },
+      {
+        "name": "왜가리서식지",
+        "dist": 3551,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/89/3536889_image2_1.jpg",
+        "addr": "전북특별자치도 임실군 임실읍 성가리"
+      },
+      {
+        "name": "효충서원",
+        "dist": 5447,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/12/3576312_image2_1.jpg",
+        "addr": "전북특별자치도 임실군 임실읍 임삼로 1590-20"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "치즈밸리참나무집",
+        "dist": 229,
+        "image": "",
+        "addr": "전북특별자치도 임실군 성수면 도인2길 36"
+      },
+      {
+        "name": "청정임실 성미당",
+        "dist": 2993,
+        "image": "",
+        "addr": "전북특별자치도 임실군 임실읍 중동로 16"
+      },
+      {
+        "name": "포레드노드",
+        "dist": 4753,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/70/2839270_image2_1.jpg",
+        "addr": "전북특별자치도 임실군 사선2길 46-25"
+      },
+      {
+        "name": "호수정",
+        "dist": 4796,
+        "image": "",
+        "addr": "전북특별자치도 임실군 관촌면 사선2길 46-12"
+      },
+      {
+        "name": "초원장",
+        "dist": 4805,
+        "image": "",
+        "addr": "전북특별자치도 임실군 관촌면 사선2길 46-14"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "stops": [
+        {
+          "name": "담당마을",
+          "dist": 413,
+          "walkMin": 6
+        },
+        {
+          "name": "비슬마을",
+          "dist": 426,
+          "walkMin": 6
         }
       ],
       "parking": [
         {
-          "name": "대보호미곶광장 주차장",
+          "name": "임실치즈테마파크 주차장",
           "se": "공영",
           "type": "노외",
-          "cap": 122,
+          "cap": 350,
           "fee": "무료",
           "hours": "00:00~23:59",
           "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 136,
-          "walkMin": 2
+          "tel": "063-640-2523",
+          "dist": 0,
+          "walkMin": 1
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "s7id9wl",
+    "name": "천을산 해맞이",
+    "startDate": "20270101",
+    "endDate": "20270101",
+    "address": "대구광역시 수성구 가천동 산11-3",
+    "lat": "35.851692",
+    "lng": "128.695018",
+    "venuePhoto": null,
+    "image": "",
+    "overview": "신년메세지+해오름 퍼포먼스 등",
+    "tourOverview": "",
+    "tel": "053-666-2163",
+    "homepage": "https://www.suseong.kr",
+    "eventplace": "천을산 정상",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "대구광역시 수성구청",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "고산서당",
+        "dist": 2107,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/82/3349582_image2_1.jpg",
+        "addr": "대구광역시 수성구 성동로37길 39-3"
+      },
+      {
+        "name": "나불지 생태공원",
+        "dist": 3839,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/81/3573281_image2_1.jpg",
+        "addr": "대구광역시 동구 각산동"
+      },
+      {
+        "name": "영영축성비",
+        "dist": 4179,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/61/3349361_image2_1.jpg",
+        "addr": "대구광역시 수성구 팔현길 248"
+      },
+      {
+        "name": "영남제일관",
+        "dist": 4200,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/22/3531622_image2_1.jpg",
+        "addr": "대구광역시 수성구 팔현길 248"
+      },
+      {
+        "name": "대구부수성비",
+        "dist": 4210,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/32/3349232_image2_1.jpg",
+        "addr": "대구광역시 수성구 팔현길 248"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "룰리커피",
+        "dist": 1476,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/54/2850654_image2_1.jpg",
+        "addr": "대구광역시 수성구 고모로 188 (고모동)"
+      },
+      {
+        "name": "고모역쭈꾸미",
+        "dist": 1476,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/26/2866226_image2_1.jpg",
+        "addr": "대구광역시 수성구 고모로 188 (고모동)"
+      },
+      {
+        "name": "시지본카페",
+        "dist": 1488,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/48/3454848_image2_1.jpg",
+        "addr": "대구광역시 수성구 노변로 79 (노변동)"
+      },
+      {
+        "name": "서민수산회",
+        "dist": 1619,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/20/2850520_image2_1.jpg",
+        "addr": "대구광역시 수성구 달구벌대로641길 7 (매호동)"
+      },
+      {
+        "name": "부부식당",
+        "dist": 2212,
+        "image": "",
+        "addr": "대구광역시 동구 율하동로24길 31"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "station": {
+        "name": "고산",
+        "lines": [
+          "대구 도시철도 2호선"
+        ],
+        "dist": 983,
+        "walkMin": 15
+      },
+      "parking": [
+        {
+          "name": "매호동임시공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 46,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "053-666-3043",
+          "dist": 1223,
+          "walkMin": 18
         },
         {
-          "name": "대보2리 마을회관 노외주차장",
+          "name": "노변공영주차장",
           "se": "공영",
           "type": "노외",
-          "cap": 10,
+          "cap": 64,
           "fee": "무료",
           "hours": "00:00~23:59",
           "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 442,
-          "walkMin": 7
+          "tel": "053-666-3043",
+          "dist": 1362,
+          "walkMin": 20
         },
         {
-          "name": "대보방파제 노외주차장",
+          "name": "율하3 공영주차장",
           "se": "공영",
-          "type": "노외",
-          "cap": 51,
-          "fee": "무료",
-          "hours": "00:00~23:59",
+          "type": "노상",
+          "cap": 38,
+          "fee": "기본 30분 400원 · 추가 10분 200원 · 1일 4,000원",
+          "hours": "09:00~19:30",
           "days": "평일+토요일+공휴일",
-          "tel": "",
-          "dist": 803,
-          "walkMin": 12
+          "tel": "053-662-3596",
+          "dist": 1238,
+          "walkMin": 18
         }
       ]
     }
@@ -9020,664 +9311,144 @@
     }
   },
   {
-    "contentid": "srdvrbp",
-    "name": "부산시민의종 타종식",
+    "contentid": "s1w0oczx",
+    "name": "호미곶한민족해맞이축전",
     "startDate": "20261231",
-    "endDate": "20261231",
-    "address": "부산광역시 중구 용두산길 37-55(광복동2가)",
-    "lat": "35.100209",
-    "lng": "129.032278",
-    "venuePhoto": {
-      "image": "http://tong.visitkorea.or.kr/cms/resource/24/3049224_image2_1.JPG",
-      "name": "관수옥과 초량왜관 터",
-      "dist": 56
-    },
-    "image": "",
-    "overview": "시민의종 타종+문화공연",
-    "tourOverview": "",
-    "tel": "051-888-5221",
-    "homepage": "https://festivalbusan.com/",
-    "eventplace": "용두산공원",
-    "playtime": "",
-    "usefee": "",
-    "sponsor": "부산광역시청",
-    "images": [],
-    "extraInfo": [],
-    "nearbySpots": [
-      {
-        "name": "관수옥과 초량왜관 터",
-        "dist": 56,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/24/3049224_image2_1.JPG",
-        "addr": "부산광역시 중구 용두산길 37-55"
-      },
-      {
-        "name": "대각사(부산)",
-        "dist": 170,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3049439_image2_1.JPG",
-        "addr": "부산광역시 중구 광복중앙로 19 (신창동1가)"
-      },
-      {
-        "name": "광복로패션거리",
-        "dist": 179,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/11/3049611_image2_1.JPG",
-        "addr": "부산광역시 중구 광복로 72-1 (광복동2가)"
-      },
-      {
-        "name": "부산영화체험박물관",
-        "dist": 213,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/19/3539019_image2_1.jpg",
-        "addr": "부산광역시 중구 대청로126번길 12"
-      },
-      {
-        "name": "국제시장 먹자골목",
-        "dist": 387,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/30/3476830_image2_1.jpg",
-        "addr": "부산광역시 중구 중구로 36"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "이재모피자 본점",
-        "dist": 261,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/38/2836438_image2_1.jpg",
-        "addr": "부산광역시 중구 광복중앙로 31 (신창동1가, 중앙아파트)"
-      },
-      {
-        "name": "부산명물횟집",
-        "dist": 356,
-        "image": "",
-        "addr": "부산광역시 중구 자갈치해안로 55"
-      },
-      {
-        "name": "18번완당집",
-        "dist": 365,
-        "image": "",
-        "addr": "부산광역시 중구 비프광장로 31"
-      },
-      {
-        "name": "카페제노아",
-        "dist": 469,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/22/2952922_image2_1.jpg",
-        "addr": "부산광역시 중구 중구로29번길 17 (부평동1가)"
-      },
-      {
-        "name": "노티스",
-        "dist": 509,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/30/2836430_image2_1.jpg",
-        "addr": "부산광역시 중구 대교로 135 (중앙동5가)"
-      }
-    ],
-    "source": "std",
-    "transit": {
-      "station": {
-        "name": "남포",
-        "lines": [
-          "부산 도시철도 1호선"
-        ],
-        "dist": 350,
-        "walkMin": 5
-      },
-      "stops": [
-        {
-          "name": "비프광장",
-          "dist": 236,
-          "walkMin": 4
-        },
-        {
-          "name": "남포동",
-          "dist": 253,
-          "walkMin": 4
-        }
-      ],
-      "parking": [
-        {
-          "name": "용두산 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 292,
-          "fee": "기본 10분 500원 · 추가 10분 500원 · 1일 15,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-600-4556",
-          "dist": 238,
-          "walkMin": 4
-        },
-        {
-          "name": "신창 공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 44,
-          "fee": "기본 10분 500원 · 추가 10분 500원 · 1일 15,000원",
-          "hours": "08:00~21:00",
-          "days": "평일+토요일+공휴일",
-          "tel": "051-600-4556",
-          "dist": 421,
-          "walkMin": 6
-        },
-        {
-          "name": "신한은행부산금융센터 뒤 공영주차장",
-          "se": "공영",
-          "type": "노상",
-          "cap": 13,
-          "fee": "기본 10분 500원 · 추가 10분 500원",
-          "hours": "09:00~20:00",
-          "days": "평일",
-          "tel": "051-600-4556",
-          "dist": 316,
-          "walkMin": 5
-        }
-      ]
-    }
-  },
-  {
-    "contentid": "s7id9wl",
-    "name": "천을산 해맞이",
-    "startDate": "20270101",
     "endDate": "20270101",
-    "address": "대구광역시 수성구 가천동 산11-3",
-    "lat": "35.851692",
-    "lng": "128.695018",
-    "venuePhoto": null,
-    "image": "",
-    "overview": "신년메세지+해오름 퍼포먼스 등",
-    "tourOverview": "",
-    "tel": "053-666-2163",
-    "homepage": "https://www.suseong.kr",
-    "eventplace": "천을산 정상",
-    "playtime": "",
-    "usefee": "",
-    "sponsor": "대구광역시 수성구청",
-    "images": [],
-    "extraInfo": [],
-    "nearbySpots": [
-      {
-        "name": "고산서당",
-        "dist": 2107,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/82/3349582_image2_1.jpg",
-        "addr": "대구광역시 수성구 성동로37길 39-3"
-      },
-      {
-        "name": "나불지 생태공원",
-        "dist": 3839,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/81/3573281_image2_1.jpg",
-        "addr": "대구광역시 동구 각산동"
-      },
-      {
-        "name": "영영축성비",
-        "dist": 4179,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/61/3349361_image2_1.jpg",
-        "addr": "대구광역시 수성구 팔현길 248"
-      },
-      {
-        "name": "영남제일관",
-        "dist": 4200,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/22/3531622_image2_1.jpg",
-        "addr": "대구광역시 수성구 팔현길 248"
-      },
-      {
-        "name": "대구부수성비",
-        "dist": 4210,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/32/3349232_image2_1.jpg",
-        "addr": "대구광역시 수성구 팔현길 248"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "룰리커피",
-        "dist": 1476,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/54/2850654_image2_1.jpg",
-        "addr": "대구광역시 수성구 고모로 188 (고모동)"
-      },
-      {
-        "name": "고모역쭈꾸미",
-        "dist": 1476,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/26/2866226_image2_1.jpg",
-        "addr": "대구광역시 수성구 고모로 188 (고모동)"
-      },
-      {
-        "name": "시지본카페",
-        "dist": 1488,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/48/3454848_image2_1.jpg",
-        "addr": "대구광역시 수성구 노변로 79 (노변동)"
-      },
-      {
-        "name": "서민수산회",
-        "dist": 1619,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/20/2850520_image2_1.jpg",
-        "addr": "대구광역시 수성구 달구벌대로641길 7 (매호동)"
-      },
-      {
-        "name": "부부식당",
-        "dist": 2212,
-        "image": "",
-        "addr": "대구광역시 동구 율하동로24길 31"
-      }
-    ],
-    "source": "std",
-    "transit": {
-      "station": {
-        "name": "고산",
-        "lines": [
-          "대구 도시철도 2호선"
-        ],
-        "dist": 983,
-        "walkMin": 15
-      },
-      "parking": [
-        {
-          "name": "매호동임시공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 46,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "053-666-3043",
-          "dist": 1223,
-          "walkMin": 18
-        },
-        {
-          "name": "노변공영주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 64,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "053-666-3043",
-          "dist": 1362,
-          "walkMin": 20
-        },
-        {
-          "name": "율하3 공영주차장",
-          "se": "공영",
-          "type": "노상",
-          "cap": 38,
-          "fee": "기본 30분 400원 · 추가 10분 200원 · 1일 4,000원",
-          "hours": "09:00~19:30",
-          "days": "평일+토요일+공휴일",
-          "tel": "053-662-3596",
-          "dist": 1238,
-          "walkMin": 18
-        }
-      ]
-    }
-  },
-  {
-    "contentid": "szx2i2j",
-    "name": "2026년 변산해넘이축제",
-    "startDate": "20261231",
-    "endDate": "20261231",
-    "address": "전북특별자치도 부안군 변산면 변산로 2100",
-    "lat": "35.679491",
-    "lng": "126.530171",
+    "address": "경상북도 포항시 남구 호미곶면 해맞이로 136",
+    "lat": "36.07608308",
+    "lng": "129.5665319",
     "venuePhoto": {
-      "image": "https://tong.visitkorea.or.kr/cms2/website/76/3446676.jpg",
-      "name": "변산해수욕장",
+      "image": "https://tong.visitkorea.or.kr/cms2/website/39/2939539.jpg",
+      "name": "호미곶 해맞이광장",
       "dist": null,
-      "credit": "한국관광공사 포토코리아 · 촬영 강시몬"
+      "credit": "한국관광공사 포토코리아 · 촬영 한국관광공사 김지호"
     },
     "image": "",
-    "overview": "공연프로그램+먹거리부스+체험프로그램+불꽃놀이 등",
+    "overview": "호미곶등대 미디어파사드+호랑이탈춤 및 만들기 체험 등",
     "tourOverview": "",
-    "tel": "063-580-4738",
-    "homepage": "",
-    "eventplace": "변산해수욕장 일원",
+    "tel": "054-289-7852",
+    "homepage": "http://www.phcf.or.kr",
+    "eventplace": "호미곶 해맞이광장",
     "playtime": "",
     "usefee": "",
-    "sponsor": "전북특별자치도 부안군",
+    "sponsor": "경상북도 포항시",
     "images": [],
     "extraInfo": [],
     "nearbySpots": [
       {
-        "name": "송포항",
-        "dist": 535,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3525739_image2_1.jpg",
-        "addr": "전북특별자치도 부안군 변산면 대항리"
+        "name": "호미곶 등대",
+        "dist": 292,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/98/3410998_image2_1.jpg",
+        "addr": "경상북도 포항시 남구 호미곶면 호미곶길 99"
       },
       {
-        "name": "변산해안도로 (부안변산해안도로)",
-        "dist": 2525,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/65/3370565_image2_1.jpg",
-        "addr": "전북특별자치도 부안군 변산면 변산해변로 765"
+        "name": "포항 독수리바위",
+        "dist": 1285,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/12/3409912_image2_1.jpg",
+        "addr": "경상북도 포항시 남구 호미곶면 구만길 226"
       },
       {
-        "name": "하섬전망대",
-        "dist": 4044,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/30/3359930_image2_1.JPG",
-        "addr": "전북특별자치도 부안군 변산면 마포리 385-19"
+        "name": "다무포하얀마을",
+        "dist": 4138,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/18/3409918_image2_1.jpg",
+        "addr": "경상북도 포항시 남구 호미곶면 일출로574번길 8"
       },
       {
-        "name": "하섬",
-        "dist": 4339,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/28/3523328_image2_1.jpg",
-        "addr": "전북특별자치도 부안군 변산면"
+        "name": "구룡소 돌개구멍 (경북 동해안 국가지질공원)",
+        "dist": 4256,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/77/2614477_image2_1.bmp",
+        "addr": "경상북도 포항시 남구 호미곶면 대동배리"
       },
       {
-        "name": "가력도항",
-        "dist": 5266,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/82/3359182_image2_1.JPG",
-        "addr": "전북특별자치도 부안군 변산면 새만금로 447-27"
+        "name": "포항 발산리 모감주나무와 병아리꽃나무 군락",
+        "dist": 5555,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3528339_image2_1.jpg",
+        "addr": "경상북도 포항시 남구 동해면 호미로2122번길 64"
       }
     ],
     "nearbyFood": [
       {
-        "name": "변산물회해물국밥",
-        "dist": 591,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/94/2871094_image2_1.jpg",
-        "addr": "전북특별자치도 부안군 송포길 57"
+        "name": "케이프라운지",
+        "dist": 1341,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/03/2842603_image2_1.jpg",
+        "addr": "경상북도 포항시 남구 호미곶면 구만길 214"
       },
       {
-        "name": "김인경원조바지락죽",
-        "dist": 3359,
-        "image": "",
-        "addr": "전북특별자치도 부안군 변산면 묵정길 18"
+        "name": "더자리카페",
+        "dist": 1440,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/33/2839233_image2_1.jpg",
+        "addr": "경상북도 포항시 남구 해맞이로46번길 74-16"
       },
       {
-        "name": "백합식당",
-        "dist": 7672,
-        "image": "",
-        "addr": "전북특별자치도 부안군 변산면 변산해변로 17"
+        "name": "Auspice coffee",
+        "dist": 2235,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/36/2837736_image2_1.jpg",
+        "addr": "경상북도 포항시 남구 호미로1132번길 5"
       },
       {
-        "name": "마식당",
-        "dist": 8068,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/40/2840140_image2_1.jpg",
-        "addr": "전북특별자치도 부안군 변산면 격포항길 13"
+        "name": "네스트 코퍼레이션",
+        "dist": 2384,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/39/2836139_image2_1.jpg",
+        "addr": "경상북도 포항시 남구 해맞이로46번길 164"
       },
       {
-        "name": "산촌식당",
-        "dist": 9186,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/15/2870315_image2_1.jpg",
-        "addr": "전북특별자치도 부안군 내소사로 182 산촌식당"
+        "name": "짬홍",
+        "dist": 9431,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/19/2834319_image2_1.jpg",
+        "addr": "경상북도 포항시 남구 구룡포읍 호미로 259-1"
       }
     ],
     "source": "std",
     "transit": {
       "stops": [
         {
-          "name": "변산해수욕장",
-          "dist": 56,
+          "name": "호미곶 해맞이광장",
+          "dist": 49,
           "walkMin": 1
         },
         {
-          "name": "자미.변산해수욕장",
-          "dist": 250,
-          "walkMin": 4
-        }
-      ],
-      "parking": [
-        {
-          "name": "변산해수욕장주차장",
-          "se": "공영",
-          "type": "노외",
-          "cap": 875,
-          "fee": "무료",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "063-580-4738",
-          "dist": 521,
-          "walkMin": 8
-        }
-      ]
-    }
-  },
-  {
-    "contentid": "s179q6bh",
-    "name": "마곡위시빌리지",
-    "startDate": "20261127",
-    "endDate": "20261227",
-    "address": "서울특별시 강서구 마곡동로4길23",
-    "lat": "37.55964311",
-    "lng": "126.836199",
-    "venuePhoto": null,
-    "image": "",
-    "overview": "경관조성+공연 등",
-    "tourOverview": "",
-    "tel": "02-2600-5890",
-    "homepage": "",
-    "eventplace": "마곡문화의거리",
-    "playtime": "",
-    "usefee": "",
-    "sponsor": "서울특별시 강서구",
-    "images": [],
-    "extraInfo": [],
-    "nearbySpots": [
-      {
-        "name": "마곡광장",
-        "dist": 1089,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/81/3458381_image2_1.JPG",
-        "addr": "서울특별시 강서구 마곡중앙5로 지하9 (마곡동)"
-      },
-      {
-        "name": "강서역사문화거리",
-        "dist": 1398,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/09/3045109_image2_1.jpg",
-        "addr": "서울특별시 강서구 양천로 291 (마곡동)"
-      },
-      {
-        "name": "서울 양천고성지",
-        "dist": 1650,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/62/3526762_image2_1.jpg",
-        "addr": "서울특별시 강서구 가양동"
-      },
-      {
-        "name": "허준근린공원",
-        "dist": 1795,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/22/3400722_image2_1.JPG",
-        "addr": "서울특별시 강서구 허준로5길 42 (가양동)"
-      },
-      {
-        "name": "방화대교",
-        "dist": 2246,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/95/3566295_image2_1.jpg",
-        "addr": "서울특별시 강서구 방화동로 61 (방화동)"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "오늘식탁",
-        "dist": 89,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/53/3444453_image2_1.JPG",
-        "addr": "서울특별시 강서구 공항대로 247 (마곡동)"
-      },
-      {
-        "name": "긴꼬리초밥",
-        "dist": 94,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/78/2849678_image2_1.jpg",
-        "addr": "서울특별시 강서구 공항대로 269-15 (마곡동)"
-      },
-      {
-        "name": "광주똑순이아구찜",
-        "dist": 151,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/53/2849653_image2_1.jpg",
-        "addr": "서울특별시 강서구 강서로 375-8 정호빌딩"
-      },
-      {
-        "name": "맹순이꽃게아구찜",
-        "dist": 216,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/37/2849237_image2_1.jpg",
-        "addr": "서울특별시 강서구 공항대로 272 (내발산동)"
-      },
-      {
-        "name": "속초그바람에 발산본점",
-        "dist": 275,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/30/2849330_image2_1.jpg",
-        "addr": "서울특별시 강서구 강서로54길 11"
-      }
-    ],
-    "source": "std",
-    "transit": {
-      "station": {
-        "name": "발산",
-        "lines": [
-          "5호선"
-        ],
-        "dist": 165,
-        "walkMin": 2
-      },
-      "stops": [
-        {
-          "name": "발산역9번출구",
-          "dist": 85,
-          "walkMin": 1
-        },
-        {
-          "name": "이대서울병원",
-          "dist": 157,
+          "name": "대보중학교",
+          "dist": 149,
           "walkMin": 2
         }
       ],
       "parking": [
         {
-          "name": "등촌3동 구암길",
-          "se": "공영",
-          "type": "노상",
-          "cap": 49,
-          "fee": "기본 5분 250원 · 추가 5분 250원",
-          "hours": "09:00~19:00",
-          "days": "평일+토요일",
-          "tel": "02-2607-9113",
-          "dist": 764,
-          "walkMin": 11
-        },
-        {
-          "name": "마곡안전체험관",
-          "se": "공영",
-          "type": "부설",
-          "cap": 36,
-          "fee": "기본 5분 100원 · 추가 5분 100원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "02-2065-1575",
-          "dist": 1075,
-          "walkMin": 16
-        },
-        {
-          "name": "등촌3동 꿈나무길",
-          "se": "공영",
-          "type": "노상",
-          "cap": 60,
-          "fee": "기본 5분 250원 · 추가 5분 250원",
-          "hours": "09:00~19:00",
-          "days": "평일+토요일",
-          "tel": "02-2607-9113",
-          "dist": 1012,
-          "walkMin": 15
-        }
-      ]
-    }
-  },
-  {
-    "contentid": "s180vyzb",
-    "name": "산타축제",
-    "startDate": "20261225",
-    "endDate": "20261227",
-    "address": "전북특별자치도 임실군 성수면 도인2길 50",
-    "lat": "35.63310329",
-    "lng": "127.3012599",
-    "venuePhoto": null,
-    "image": "",
-    "overview": "산타 및 겨울 관련 공연 이벤트 체험행사 등",
-    "tourOverview": "",
-    "tel": "063-643-8850",
-    "homepage": "",
-    "eventplace": "임실치즈테마파크",
-    "playtime": "",
-    "usefee": "",
-    "sponsor": "(재)임실치즈테마파크",
-    "images": [],
-    "extraInfo": [],
-    "nearbySpots": [
-      {
-        "name": "운수사(임실)",
-        "dist": 2089,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/74/3536874_image2_1.jpg",
-        "addr": "전북특별자치도 임실군 임실읍 봉황10길 109"
-      },
-      {
-        "name": "3.1동산",
-        "dist": 2502,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/25/3361625_image2_1.JPG",
-        "addr": "전북특별자치도 임실군 임실읍"
-      },
-      {
-        "name": "임실향교",
-        "dist": 2638,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/48/3363848_image2_1.JPG",
-        "addr": "전북특별자치도 임실군 임실읍 봉황7길 23"
-      },
-      {
-        "name": "왜가리서식지",
-        "dist": 3551,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/89/3536889_image2_1.jpg",
-        "addr": "전북특별자치도 임실군 임실읍 성가리"
-      },
-      {
-        "name": "효충서원",
-        "dist": 5447,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/12/3576312_image2_1.jpg",
-        "addr": "전북특별자치도 임실군 임실읍 임삼로 1590-20"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "치즈밸리참나무집",
-        "dist": 229,
-        "image": "",
-        "addr": "전북특별자치도 임실군 성수면 도인2길 36"
-      },
-      {
-        "name": "청정임실 성미당",
-        "dist": 2993,
-        "image": "",
-        "addr": "전북특별자치도 임실군 임실읍 중동로 16"
-      },
-      {
-        "name": "포레드노드",
-        "dist": 4753,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/70/2839270_image2_1.jpg",
-        "addr": "전북특별자치도 임실군 사선2길 46-25"
-      },
-      {
-        "name": "호수정",
-        "dist": 4796,
-        "image": "",
-        "addr": "전북특별자치도 임실군 관촌면 사선2길 46-12"
-      },
-      {
-        "name": "초원장",
-        "dist": 4805,
-        "image": "",
-        "addr": "전북특별자치도 임실군 관촌면 사선2길 46-14"
-      }
-    ],
-    "source": "std",
-    "transit": {
-      "stops": [
-        {
-          "name": "담당마을",
-          "dist": 413,
-          "walkMin": 6
-        },
-        {
-          "name": "비슬마을",
-          "dist": 426,
-          "walkMin": 6
-        }
-      ],
-      "parking": [
-        {
-          "name": "임실치즈테마파크 주차장",
+          "name": "대보호미곶광장 주차장",
           "se": "공영",
           "type": "노외",
-          "cap": 350,
+          "cap": 122,
           "fee": "무료",
           "hours": "00:00~23:59",
           "days": "평일+토요일+공휴일",
-          "tel": "063-640-2523",
-          "dist": 0,
-          "walkMin": 1
+          "tel": "",
+          "dist": 136,
+          "walkMin": 2
+        },
+        {
+          "name": "대보2리 마을회관 노외주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 10,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 442,
+          "walkMin": 7
+        },
+        {
+          "name": "대보방파제 노외주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 51,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 803,
+          "walkMin": 12
         }
       ]
     }
@@ -10051,6 +9822,30 @@
     }
   },
   {
+    "contentid": "s1p0m9i5",
+    "name": "2027 신년 해맞이 축제",
+    "startDate": "20270101",
+    "endDate": "20270101",
+    "address": "서울특별시 마포구 하늘공원로 95",
+    "lat": "",
+    "lng": "",
+    "venuePhoto": null,
+    "image": "",
+    "overview": "축하공연+대북타고+일출감상+신년덕담+소원지 작성 등",
+    "tourOverview": "",
+    "tel": "02-3153-8353",
+    "homepage": "",
+    "eventplace": "하늘공원 동측 정상",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "서울특별시 마포구",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [],
+    "nearbyFood": [],
+    "source": "std"
+  },
+  {
     "contentid": "s129i8jn",
     "name": "양림 크리스마스 문화축제",
     "startDate": "20261201",
@@ -10201,341 +9996,147 @@
     }
   },
   {
-    "contentid": "swhbd2v",
-    "name": "해넘이해맞이축제",
-    "startDate": "20261231",
-    "endDate": "20270101",
-    "address": "전남광주통합특별시 해남군 송지면 땅끝마을길 82",
-    "lat": "34.29977814",
-    "lng": "126.5285887",
-    "venuePhoto": {
-      "image": "https://tong.visitkorea.or.kr/cms2/website/02/2728802.jpg",
-      "name": "땅끝마을",
-      "dist": null,
-      "credit": "한국관광공사 포토코리아 · 촬영 한국관광공사 송재근"
-    },
-    "image": "",
-    "overview": "땅끝음악회+체험행사+먹거리 등",
-    "tourOverview": "",
-    "tel": "061-530-5158",
-    "homepage": "",
-    "eventplace": "땅끝마을일원",
-    "playtime": "",
-    "usefee": "",
-    "sponsor": "전남광주통합특별시 해남군청",
-    "images": [],
-    "extraInfo": [],
-    "nearbySpots": [
-      {
-        "name": "땅끝항",
-        "dist": 178,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/80/3587580_image2_1.jpg",
-        "addr": "전남광주통합특별시 해남군 송지면 땅끝마을길 111"
-      },
-      {
-        "name": "땅끝관광지",
-        "dist": 642,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/52/3564352_image2_1.jpg",
-        "addr": "전남광주통합특별시 해남군 송지면 땅끝마을길 100"
-      },
-      {
-        "name": "해남 송호리 해송림",
-        "dist": 1802,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/74/3562874_image2_1.jpg",
-        "addr": "전남광주통합특별시 해남군 송지면 땅끝해안로 1827"
-      },
-      {
-        "name": "땅끝송호마을",
-        "dist": 2048,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/53/3562753_image2_1.jpg",
-        "addr": "전남광주통합특별시 해남군 송지면 송호길 35"
-      },
-      {
-        "name": "사구미해수욕장",
-        "dist": 5070,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/69/3587569_image2_1.jpg",
-        "addr": "전남광주통합특별시 해남군 송지면 사구미길 20 "
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "해남땅끝전망대카페",
-        "dist": 642,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3452239_image2_1.jpg",
-        "addr": "전남광주통합특별시 해남군 송지면 땅끝마을길 100"
-      }
-    ],
-    "source": "std",
-    "transit": {
-      "stops": [
-        {
-          "name": "땅끝마을",
-          "dist": 134,
-          "walkMin": 2
-        },
-        {
-          "name": "광명사",
-          "dist": 572,
-          "walkMin": 9
-        }
-      ]
-    }
-  },
-  {
-    "contentid": "sh961vb",
-    "name": "크리스마스 문화축제",
+    "contentid": "s179q6bh",
+    "name": "마곡위시빌리지",
     "startDate": "20261127",
-    "endDate": "20270120",
-    "address": "인천광역시 연수구 원인재로 115",
-    "lat": "37.40949381",
-    "lng": "126.6783379",
+    "endDate": "20261227",
+    "address": "서울특별시 강서구 마곡동로4길23",
+    "lat": "37.55964311",
+    "lng": "126.836199",
     "venuePhoto": null,
     "image": "",
-    "overview": "크리스마스트리 경관조성+문화공연",
+    "overview": "경관조성+공연 등",
     "tourOverview": "",
-    "tel": "032-749-7330",
-    "homepage": "https://www.yeonsu.go.kr/tour/festival/christmas/info.asp",
-    "eventplace": "연수구청 한마음광장",
+    "tel": "02-2600-5890",
+    "homepage": "",
+    "eventplace": "마곡문화의거리",
     "playtime": "",
     "usefee": "",
-    "sponsor": "인천광역시 연수구청",
+    "sponsor": "서울특별시 강서구",
     "images": [],
     "extraInfo": [],
     "nearbySpots": [
       {
-        "name": "흥륜사(인천)",
-        "dist": 1872,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/38/3043938_image2_1.jpg",
-        "addr": "인천광역시 연수구 청량로70번길 40-18 (동춘동)"
+        "name": "마곡광장",
+        "dist": 1089,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/81/3458381_image2_1.JPG",
+        "addr": "서울특별시 강서구 마곡중앙5로 지하9 (마곡동)"
       },
       {
-        "name": "장미공원",
-        "dist": 1934,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/87/3524787_image2_1.jpg",
-        "addr": "인천광역시 연수구 연수동"
+        "name": "강서역사문화거리",
+        "dist": 1398,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/09/3045109_image2_1.jpg",
+        "addr": "서울특별시 강서구 양천로 291 (마곡동)"
       },
       {
-        "name": "마리앤쥬",
-        "dist": 2924,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/40/3437040_image2_1.jpg",
-        "addr": "인천광역시 연수구 신송로125번길 13 (송도동)"
+        "name": "서울 양천고성지",
+        "dist": 1650,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/62/3526762_image2_1.jpg",
+        "addr": "서울특별시 강서구 가양동"
       },
       {
-        "name": "인천도호부관아",
-        "dist": 3347,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/85/3079385_image2_1.jpg",
-        "addr": "인천광역시 미추홀구 매소홀로 553"
+        "name": "허준근린공원",
+        "dist": 1795,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/22/3400722_image2_1.JPG",
+        "addr": "서울특별시 강서구 허준로5길 42 (가양동)"
       },
       {
-        "name": "아암도해안공원",
-        "dist": 3498,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/50/3037250_image2_1.jpg",
-        "addr": "인천광역시 연수구 아암대로 612"
+        "name": "방화대교",
+        "dist": 2246,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/95/3566295_image2_1.jpg",
+        "addr": "서울특별시 강서구 방화동로 61 (방화동)"
       }
     ],
     "nearbyFood": [
       {
-        "name": "진시황감자탕",
-        "dist": 502,
-        "image": "",
-        "addr": "인천광역시 연수구 청능대로113번길 37"
+        "name": "오늘식탁",
+        "dist": 89,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/53/3444453_image2_1.JPG",
+        "addr": "서울특별시 강서구 공항대로 247 (마곡동)"
       },
       {
-        "name": "남동공단떡볶이",
-        "dist": 1365,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/31/2837031_image2_1.jpg",
-        "addr": "인천광역시 남동구 남동서로 226 (논현동)"
+        "name": "긴꼬리초밥",
+        "dist": 94,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/78/2849678_image2_1.jpg",
+        "addr": "서울특별시 강서구 공항대로 269-15 (마곡동)"
       },
       {
-        "name": "장독집",
-        "dist": 1746,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/78/2906978_image2_1.jpg",
-        "addr": "인천광역시 연수구 청량로46번길 30 (동춘동)"
+        "name": "광주똑순이아구찜",
+        "dist": 151,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/53/2849653_image2_1.jpg",
+        "addr": "서울특별시 강서구 강서로 375-8 정호빌딩"
       },
       {
-        "name": "우판등심",
-        "dist": 1831,
-        "image": "",
-        "addr": "인천광역시 연수구 청량로 61"
+        "name": "맹순이꽃게아구찜",
+        "dist": 216,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/37/2849237_image2_1.jpg",
+        "addr": "서울특별시 강서구 공항대로 272 (내발산동)"
       },
       {
-        "name": "세인트커피",
-        "dist": 1883,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/41/2852141_image2_1.jpg",
-        "addr": "인천광역시 연수구 청량로 67"
+        "name": "속초그바람에 발산본점",
+        "dist": 275,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/2849330_image2_1.jpg",
+        "addr": "서울특별시 강서구 강서로54길 11"
       }
     ],
     "source": "std",
     "transit": {
       "station": {
-        "name": "동춘",
+        "name": "발산",
         "lines": [
-          "인천지하철 1호선"
+          "5호선"
         ],
-        "dist": 579,
-        "walkMin": 9
+        "dist": 165,
+        "walkMin": 2
       },
       "stops": [
         {
-          "name": "연수구청",
-          "dist": 64,
+          "name": "발산역9번출구",
+          "dist": 85,
           "walkMin": 1
         },
         {
-          "name": "연수구청입구",
-          "dist": 162,
+          "name": "이대서울병원",
+          "dist": 157,
           "walkMin": 2
         }
       ],
       "parking": [
         {
-          "name": "맛고을길 임시주차장",
+          "name": "등촌3동 구암길",
           "se": "공영",
-          "type": "노외",
-          "cap": 43,
-          "fee": "기본 30분 400원 · 추가 15분 200원 · 1일 4,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "032-830-8073",
-          "dist": 398,
-          "walkMin": 6
+          "type": "노상",
+          "cap": 49,
+          "fee": "기본 5분 250원 · 추가 5분 250원",
+          "hours": "09:00~19:00",
+          "days": "평일+토요일",
+          "tel": "02-2607-9113",
+          "dist": 764,
+          "walkMin": 11
         },
         {
-          "name": "늘봄공원지하주차장",
+          "name": "마곡안전체험관",
           "se": "공영",
-          "type": "노외",
-          "cap": 65,
-          "fee": "기본 30분 600원 · 추가 15분 300원 · 1일 6,000원",
+          "type": "부설",
+          "cap": 36,
+          "fee": "기본 5분 100원 · 추가 5분 100원",
           "hours": "00:00~23:59",
           "days": "평일+토요일+공휴일",
-          "tel": "032-579-2701",
-          "dist": 412,
-          "walkMin": 6
+          "tel": "02-2065-1575",
+          "dist": 1075,
+          "walkMin": 16
         },
         {
-          "name": "늘봄공원",
+          "name": "등촌3동 꿈나무길",
           "se": "공영",
-          "type": "노외",
-          "cap": 63,
-          "fee": "기본 30분 600원 · 추가 15분 300원 · 1일 6,000원",
-          "hours": "00:00~23:59",
-          "days": "평일+토요일+공휴일",
-          "tel": "032-579-2701",
-          "dist": 412,
-          "walkMin": 6
-        }
-      ]
-    }
-  },
-  {
-    "contentid": "s1apw0ka",
-    "name": "정서진 해넘이 행사",
-    "startDate": "20261231",
-    "endDate": "20261231",
-    "address": "인천광역시 서해구 정서진1로 41",
-    "lat": "37.55843603",
-    "lng": "126.6074644",
-    "venuePhoto": {
-      "image": "https://tong.visitkorea.or.kr/cms2/website/76/3457876.jpg",
-      "name": "정서진",
-      "dist": null,
-      "credit": "한국관광공사 포토코리아 · 촬영 안영관"
-    },
-    "image": "",
-    "overview": "경관조명행사 + 체험프로그램",
-    "tourOverview": "",
-    "tel": "032-582-4341",
-    "homepage": "https://www.inscc.kr/user/index.php",
-    "eventplace": "정서진",
-    "playtime": "",
-    "usefee": "",
-    "sponsor": "인천광역시 서해구문화원",
-    "images": [],
-    "extraInfo": [],
-    "nearbySpots": [
-      {
-        "name": "경인아라뱃길 아라타워 전망대",
-        "dist": 6,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/42/3395842_image2_1.JPG",
-        "addr": "인천광역시 검단구 정서진1로 41"
-      },
-      {
-        "name": "늘푸른공원",
-        "dist": 2292,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/83/3524483_image2_1.jpg",
-        "addr": "인천광역시 서해구 국제대로 29"
-      },
-      {
-        "name": "아라빛섬",
-        "dist": 3855,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/96/3395796_image2_1.JPG",
-        "addr": "인천광역시 검단구 오류동"
-      },
-      {
-        "name": "드림파크 주민체육공원",
-        "dist": 4119,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/51/3524551_image2_1.jpg",
-        "addr": "인천광역시 검단구 왕길동 581-15"
-      },
-      {
-        "name": "인천 경서동 녹청자 요지",
-        "dist": 4349,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/18/3524618_image2_1.jpg",
-        "addr": "인천광역시 서해구 도요지로 54 (경서동)"
-      }
-    ],
-    "nearbyFood": [
-      {
-        "name": "타니스 레스토랑",
-        "dist": 1004,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/88/2843888_image2_1.jpg",
-        "addr": "인천광역시 검단구 정서진5로 29 (오류동)"
-      },
-      {
-        "name": "청라풍천장어마을",
-        "dist": 3346,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/97/2877297_image2_1.jpg",
-        "addr": "인천광역시 서해구 로봇랜드로249번길 84 (청라동)"
-      },
-      {
-        "name": "비스트로페르레이",
-        "dist": 3777,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/27/2781727_image2_1.jpg",
-        "addr": "인천광역시 서해구 크리스탈로 100"
-      },
-      {
-        "name": "소풀이양평해장국 청라본점",
-        "dist": 3851,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/25/2843825_image2_1.jpg",
-        "addr": "인천광역시 서해구 중봉대로 783 (경서동)"
-      },
-      {
-        "name": "호가화",
-        "dist": 4012,
-        "image": "http://tong.visitkorea.or.kr/cms/resource/42/2843942_image2_1.jpg",
-        "addr": "인천광역시 서해구 청라커낼로319번길 3-14 (청라동)"
-      }
-    ],
-    "source": "std",
-    "transit": {
-      "station": {
-        "name": "청라국제도시",
-        "lines": [
-          "인천국제공항선"
-        ],
-        "dist": 1537,
-        "walkMin": 23
-      },
-      "stops": [
-        {
-          "name": "경인아라뱃길여객터미널",
-          "dist": 79,
-          "walkMin": 1
-        },
-        {
-          "name": "인천여객터미널",
-          "dist": 145,
-          "walkMin": 2
+          "type": "노상",
+          "cap": 60,
+          "fee": "기본 5분 250원 · 추가 5분 250원",
+          "hours": "09:00~19:00",
+          "days": "평일+토요일",
+          "tel": "02-2607-9113",
+          "dist": 1012,
+          "walkMin": 15
         }
       ]
     }
@@ -10797,6 +10398,275 @@
     }
   },
   {
+    "contentid": "srdvrbp",
+    "name": "부산시민의종 타종식",
+    "startDate": "20261231",
+    "endDate": "20261231",
+    "address": "부산광역시 중구 용두산길 37-55(광복동2가)",
+    "lat": "35.100209",
+    "lng": "129.032278",
+    "venuePhoto": {
+      "image": "http://tong.visitkorea.or.kr/cms/resource/24/3049224_image2_1.JPG",
+      "name": "관수옥과 초량왜관 터",
+      "dist": 56
+    },
+    "image": "",
+    "overview": "시민의종 타종+문화공연",
+    "tourOverview": "",
+    "tel": "051-888-5221",
+    "homepage": "https://festivalbusan.com/",
+    "eventplace": "용두산공원",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "부산광역시청",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "관수옥과 초량왜관 터",
+        "dist": 56,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/24/3049224_image2_1.JPG",
+        "addr": "부산광역시 중구 용두산길 37-55"
+      },
+      {
+        "name": "대각사(부산)",
+        "dist": 170,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3049439_image2_1.JPG",
+        "addr": "부산광역시 중구 광복중앙로 19 (신창동1가)"
+      },
+      {
+        "name": "광복로패션거리",
+        "dist": 179,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/11/3049611_image2_1.JPG",
+        "addr": "부산광역시 중구 광복로 72-1 (광복동2가)"
+      },
+      {
+        "name": "부산영화체험박물관",
+        "dist": 213,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/19/3539019_image2_1.jpg",
+        "addr": "부산광역시 중구 대청로126번길 12"
+      },
+      {
+        "name": "국제시장 먹자골목",
+        "dist": 387,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/3476830_image2_1.jpg",
+        "addr": "부산광역시 중구 중구로 36"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "이재모피자 본점",
+        "dist": 261,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/38/2836438_image2_1.jpg",
+        "addr": "부산광역시 중구 광복중앙로 31 (신창동1가, 중앙아파트)"
+      },
+      {
+        "name": "부산명물횟집",
+        "dist": 356,
+        "image": "",
+        "addr": "부산광역시 중구 자갈치해안로 55"
+      },
+      {
+        "name": "18번완당집",
+        "dist": 365,
+        "image": "",
+        "addr": "부산광역시 중구 비프광장로 31"
+      },
+      {
+        "name": "카페제노아",
+        "dist": 469,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/22/2952922_image2_1.jpg",
+        "addr": "부산광역시 중구 중구로29번길 17 (부평동1가)"
+      },
+      {
+        "name": "노티스",
+        "dist": 509,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/2836430_image2_1.jpg",
+        "addr": "부산광역시 중구 대교로 135 (중앙동5가)"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "station": {
+        "name": "남포",
+        "lines": [
+          "부산 도시철도 1호선"
+        ],
+        "dist": 350,
+        "walkMin": 5
+      },
+      "stops": [
+        {
+          "name": "비프광장",
+          "dist": 236,
+          "walkMin": 4
+        },
+        {
+          "name": "남포동",
+          "dist": 253,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "용두산 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 292,
+          "fee": "기본 10분 500원 · 추가 10분 500원 · 1일 15,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-600-4556",
+          "dist": 238,
+          "walkMin": 4
+        },
+        {
+          "name": "신창 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 44,
+          "fee": "기본 10분 500원 · 추가 10분 500원 · 1일 15,000원",
+          "hours": "08:00~21:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-600-4556",
+          "dist": 421,
+          "walkMin": 6
+        },
+        {
+          "name": "신한은행부산금융센터 뒤 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 13,
+          "fee": "기본 10분 500원 · 추가 10분 500원",
+          "hours": "09:00~20:00",
+          "days": "평일",
+          "tel": "051-600-4556",
+          "dist": 316,
+          "walkMin": 5
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "szx2i2j",
+    "name": "2026년 변산해넘이축제",
+    "startDate": "20261231",
+    "endDate": "20261231",
+    "address": "전북특별자치도 부안군 변산면 변산로 2100",
+    "lat": "35.679491",
+    "lng": "126.530171",
+    "venuePhoto": {
+      "image": "https://tong.visitkorea.or.kr/cms2/website/76/3446676.jpg",
+      "name": "변산해수욕장",
+      "dist": null,
+      "credit": "한국관광공사 포토코리아 · 촬영 강시몬"
+    },
+    "image": "",
+    "overview": "공연프로그램+먹거리부스+체험프로그램+불꽃놀이 등",
+    "tourOverview": "",
+    "tel": "063-580-4738",
+    "homepage": "",
+    "eventplace": "변산해수욕장 일원",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "전북특별자치도 부안군",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "송포항",
+        "dist": 535,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3525739_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 변산면 대항리"
+      },
+      {
+        "name": "변산해안도로 (부안변산해안도로)",
+        "dist": 2525,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/65/3370565_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 변산면 변산해변로 765"
+      },
+      {
+        "name": "하섬전망대",
+        "dist": 4044,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/3359930_image2_1.JPG",
+        "addr": "전북특별자치도 부안군 변산면 마포리 385-19"
+      },
+      {
+        "name": "하섬",
+        "dist": 4339,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/28/3523328_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 변산면"
+      },
+      {
+        "name": "가력도항",
+        "dist": 5266,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/82/3359182_image2_1.JPG",
+        "addr": "전북특별자치도 부안군 변산면 새만금로 447-27"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "변산물회해물국밥",
+        "dist": 591,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/94/2871094_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 송포길 57"
+      },
+      {
+        "name": "김인경원조바지락죽",
+        "dist": 3359,
+        "image": "",
+        "addr": "전북특별자치도 부안군 변산면 묵정길 18"
+      },
+      {
+        "name": "백합식당",
+        "dist": 7672,
+        "image": "",
+        "addr": "전북특별자치도 부안군 변산면 변산해변로 17"
+      },
+      {
+        "name": "마식당",
+        "dist": 8068,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/40/2840140_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 변산면 격포항길 13"
+      },
+      {
+        "name": "산촌식당",
+        "dist": 9186,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/15/2870315_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 내소사로 182 산촌식당"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "stops": [
+        {
+          "name": "변산해수욕장",
+          "dist": 56,
+          "walkMin": 1
+        },
+        {
+          "name": "자미.변산해수욕장",
+          "dist": 250,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "변산해수욕장주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 875,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "063-580-4738",
+          "dist": 521,
+          "walkMin": 8
+        }
+      ]
+    }
+  },
+  {
     "contentid": "s1oibcpm",
     "name": "왜목마을 해넘이·해돋이 소원제",
     "startDate": "20261231",
@@ -10867,30 +10737,6 @@
     "playtime": "",
     "usefee": "",
     "sponsor": "충청남도 당진시",
-    "images": [],
-    "extraInfo": [],
-    "nearbySpots": [],
-    "nearbyFood": [],
-    "source": "std"
-  },
-  {
-    "contentid": "s1p0m9i5",
-    "name": "2027 신년 해맞이 축제",
-    "startDate": "20270101",
-    "endDate": "20270101",
-    "address": "서울특별시 마포구 하늘공원로 95",
-    "lat": "",
-    "lng": "",
-    "venuePhoto": null,
-    "image": "",
-    "overview": "축하공연+대북타고+일출감상+신년덕담+소원지 작성 등",
-    "tourOverview": "",
-    "tel": "02-3153-8353",
-    "homepage": "",
-    "eventplace": "하늘공원 동측 정상",
-    "playtime": "",
-    "usefee": "",
-    "sponsor": "서울특별시 마포구",
     "images": [],
     "extraInfo": [],
     "nearbySpots": [],
