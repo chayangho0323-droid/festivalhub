@@ -10886,5 +10886,37 @@
     "lng": 126.92717870000001,
     "tel": "02-810-5075",
     "homepage": ""
+  },
+  "FC005269": {
+    "name": "옥토교회",
+    "address": "경기도 광주시 초월읍 경충대로 1305-14",
+    "lat": 37.390289,
+    "lng": 127.283987,
+    "tel": "",
+    "homepage": ""
+  },
+  "FC003448": {
+    "name": "남산예술센터 드라마센터",
+    "address": "서울특별시 중구 소파로 138 (예장동)",
+    "lat": 37.5591301,
+    "lng": 126.9883894,
+    "tel": "",
+    "homepage": ""
+  },
+  "FC005033": {
+    "name": "왕림이팝아트홀",
+    "address": "경기도 의왕시 왕곡로 74 (왕곡동)",
+    "lat": 37.345423,
+    "lng": 126.982825,
+    "tel": "",
+    "homepage": "https://www.uiwang.go.kr/reserve/EHN/N01/eduList.do?currentMenuNo=472"
+  },
+  "FC002646": {
+    "name": "드림팩토리",
+    "address": "전북특별자치도 전주시 덕진구 오공로 47 (중동)",
+    "lat": 35.83628,
+    "lng": 127.060908,
+    "tel": "010-2076-0349",
+    "homepage": "https://blog.naver.com/magicianhoon"
   }
 }
