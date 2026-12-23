@@ -10974,5 +10974,21 @@
     "lng": 128.985716,
     "tel": "",
     "homepage": "https://jkhall.com/"
+  },
+  "FC003163": {
+    "name": "커먼즈필드 춘천",
+    "address": "강원도 춘천시 공지로 255(효자동)",
+    "lat": 37.8646254,
+    "lng": 127.735421,
+    "tel": "033-912-5003",
+    "homepage": "https://www.commonzfield.kr/chuncheon"
+  },
+  "FC000639": {
+    "name": "구리행정복지센터",
+    "address": "경기도 구리시 체육관로 74 (수택동)",
+    "lat": 37.5914887,
+    "lng": 127.13860649999992,
+    "tel": "031-550-3751",
+    "homepage": "http://www.gwdcguri.or.kr/frm_centers.asp?c_code=100608"
   }
 }
