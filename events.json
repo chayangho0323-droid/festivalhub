@@ -286,19 +286,6 @@
     "homepage": "https://www.osan.go.kr/main.do"
   },
   {
-    "name": "탐미회 한국화 전시전",
-    "startDate": "20261212",
-    "endDate": "20261222",
-    "time": "10:00~17:00",
-    "place": "광양문화예술회관",
-    "address": "전남광주통합특별시 광양시 광양읍 향교길 9-30",
-    "charge": "무료",
-    "desc": "전시",
-    "tel": "",
-    "host": "탐미회(공항규)",
-    "homepage": ""
-  },
-  {
     "name": "겸재 예술학교 강사진전",
     "startDate": "20261216",
     "endDate": "20261227",
@@ -322,32 +309,6 @@
     "desc": "전시",
     "tel": "",
     "host": "해비치아트",
-    "homepage": ""
-  },
-  {
-    "name": "2026년 12월 문화가 있는 날 영화상영",
-    "startDate": "20261222",
-    "endDate": "20261222",
-    "time": "19:00~21:00",
-    "place": "장성문화예술회관 대공연장",
-    "address": "전남광주통합특별시 장성군 장성읍 문화로 110",
-    "charge": "무료",
-    "desc": "영화상영",
-    "tel": "061-390-8578",
-    "host": "전남광주통합특별시 장성군 문화교육과",
-    "homepage": "https://www.jangseong.go.kr/home/www/openinfo/openinfo_15/openinfo_15_01"
-  },
-  {
-    "name": "시립예술단 송년음악회",
-    "startDate": "20261222",
-    "endDate": "20261222",
-    "time": "19:30~21:00",
-    "place": "김천시문화예술회관",
-    "address": "경상북도 김천시 운동장길3",
-    "charge": "무료",
-    "desc": "음악회",
-    "tel": "054-420-7827",
-    "host": "경상북도 김천시",
     "homepage": ""
   },
   {
