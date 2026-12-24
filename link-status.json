@@ -1265,7 +1265,7 @@
  "https://www.creatorfesta.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-17T23:18:15.731Z"
+  "checkedAt": "2026-12-24T23:53:22.264Z"
  },
  "https://www.hsg.go.kr/tour/contents.do?key=1375&": {
   "state": "ok",
@@ -2360,7 +2360,7 @@
  "https://cccc.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-17T23:18:15.731Z"
+  "checkedAt": "2026-12-24T23:53:22.264Z"
  },
  "https://flowerfesta.co.kr/": {
   "state": "ok",
@@ -3489,7 +3489,7 @@
  "https://gwurc.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-17T23:18:15.731Z"
+  "checkedAt": "2026-12-24T23:53:22.264Z"
  },
  "http://www.seoulcl.kr/main/index.html": {
   "state": "ok",
@@ -3523,7 +3523,7 @@
  "https://www.jcia.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-17T23:18:15.731Z",
+  "checkedAt": "2026-12-24T23:53:22.264Z",
   "final": "https://www.jcia.or.kr/cf/index.do"
  },
  "https://soomyland.com/main/main.php": {
@@ -3566,12 +3566,12 @@
  "https://sslaf.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-17T23:18:15.731Z"
+  "checkedAt": "2026-12-24T23:53:22.264Z"
  },
  "https://겨울엔양평.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-17T23:18:15.731Z",
+  "checkedAt": "2026-12-24T23:53:22.264Z",
   "final": "https://xn--h89ak68bzfap6a619b.kr/"
  },
  "https://dongjangkun.com/index.php": {
@@ -3608,7 +3608,7 @@
  "https://litt.ly/gwangbok_treefestival": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-17T23:18:15.731Z"
+  "checkedAt": "2026-12-24T23:53:22.264Z"
  },
  "https://seoullightgwanghwamun.com/": {
   "state": "ok",
@@ -3661,9 +3661,10 @@
   "checkedAt": "2026-12-23T23:58:03.477Z"
  },
  "http://www.k-maskon.kr": {
-  "state": "unknown",
-  "status": 403,
-  "checkedAt": "2026-12-17T01:14:13.407Z"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-24T23:53:22.264Z",
+  "final": "https://www.k-maskon.kr/"
  },
  "https://ydstay.kr/": {
   "state": "ok",
@@ -3707,5 +3708,11 @@
   "status": 200,
   "checkedAt": "2026-12-23T23:58:03.477Z",
   "final": "https://www.snowfestival.net/"
+ },
+ "https://tour.geoje.go.kr": {
+  "state": "dead",
+  "status": 0,
+  "checkedAt": "2026-12-24T23:53:22.264Z",
+  "error": "20"
  }
 }

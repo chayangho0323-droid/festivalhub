@@ -10990,5 +10990,37 @@
     "lng": 127.13860649999992,
     "tel": "031-550-3751",
     "homepage": "http://www.gwdcguri.or.kr/frm_centers.asp?c_code=100608"
+  },
+  "FC005273": {
+    "name": "TOYOTA ARENA [일본 도쿄]",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "tel": "",
+    "homepage": ""
+  },
+  "FC000443": {
+    "name": "태안군문화예술회관",
+    "address": "충청남도 태안군 태안읍 백화로 200",
+    "lat": 36.7540635,
+    "lng": 126.31224930000008,
+    "tel": "041-670-2258",
+    "homepage": "https://www.taean.go.kr/tour/sub04_03_01.do"
+  },
+  "FC002005": {
+    "name": "슈피겐홀",
+    "address": "서울특별시 강남구 봉은사로 446 (삼성동)",
+    "lat": 37.5113308,
+    "lng": 127.0484368,
+    "tel": "02-6713-6410",
+    "homepage": "https://hall.modoo.at/"
+  },
+  "FC005274": {
+    "name": "MORINO HALL21 (모리노홀21) [일본 치바현]",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "tel": "",
+    "homepage": ""
   }
 }

@@ -312,19 +312,6 @@
     "homepage": ""
   },
   {
-    "name": "피노키오 유아스쿨 전시회",
-    "startDate": "20261223",
-    "endDate": "20261224",
-    "time": "10:00~17:00",
-    "place": "광양문화예술회관",
-    "address": "전남광주통합특별시 광양시 광양읍 향교길 9-30",
-    "charge": "무료",
-    "desc": "전시",
-    "tel": "",
-    "host": "피노키오 유아스쿨",
-    "homepage": ""
-  },
-  {
     "name": "산타와 빈양말",
     "startDate": "20261223",
     "endDate": "20261227",
@@ -351,19 +338,6 @@
     "homepage": "http://www.ssartpia.kr"
   },
   {
-    "name": "로멘스 크리스마스 콘서트",
-    "startDate": "20261224",
-    "endDate": "20261224",
-    "time": "19:30~21:00",
-    "place": "연지홀",
-    "address": "전북특별자치도 전주시 덕진구 소리로 31",
-    "charge": "유료",
-    "desc": "클래식",
-    "tel": "063-270-8056",
-    "host": "스테이지 바른",
-    "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
     "name": "이은결 <TRACK>-청주 특별 공연",
     "startDate": "20261224",
     "endDate": "20261227",
@@ -375,71 +349,6 @@
     "tel": "",
     "host": "콘서트하우스",
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
-  },
-  {
-    "name": "크리스마스 이브 콘서트 <Winter Serenade>",
-    "startDate": "20261224",
-    "endDate": "20261224",
-    "time": "19:30~21:20",
-    "place": "화성예술의전당 동탄아트홀",
-    "address": "경기도 화성시 동탄구 노작로 11-1",
-    "charge": "유료",
-    "desc": "콘서트",
-    "tel": "1551-2313",
-    "host": "(재)화성시문화관광재단",
-    "homepage": "https://hac.hcf.or.kr/index.do"
-  },
-  {
-    "name": "기획공연 EVE Night CONCERT",
-    "startDate": "20261224",
-    "endDate": "20261224",
-    "time": "19:00~20:40",
-    "place": "김천시문화예술회관",
-    "address": "경상북도 김천시 운동장길3",
-    "charge": "유료",
-    "desc": "음악회",
-    "tel": "054-420-7824",
-    "host": "경상북도 김천시",
-    "homepage": ""
-  },
-  {
-    "name": "2026 카즈미 타테이시 트리오 내한공연 - 크리스마스, 재즈를 만나다-",
-    "startDate": "20261224",
-    "endDate": "20261224",
-    "time": "19:30~21:10",
-    "place": "강동아트센터 대극장 한강",
-    "address": "서울특별시 강동구 동남로 870",
-    "charge": "유료",
-    "desc": "크리스마스 명곡 캐롤을 중심으로, 재즈 편곡 및 즉흥연주 공연",
-    "tel": "070-8680-8477",
-    "host": "지누락엔터테인먼트",
-    "homepage": "https://www.gdfac.or.kr/product/performance/258456"
-  },
-  {
-    "name": "해피메리수성 <정은주의 선물>",
-    "startDate": "20261224",
-    "endDate": "20261224",
-    "time": "19:30~21:00",
-    "place": "수성아트피아 소극장",
-    "address": "대구광역시 수성구 무학로 180",
-    "charge": "유료",
-    "desc": "음악회",
-    "tel": "053-668-1800",
-    "host": "수성아트피아",
-    "homepage": "http://www.ssartpia.kr"
-  },
-  {
-    "name": "나윤선 크리스마스 콘서트",
-    "startDate": "20261224",
-    "endDate": "20261224",
-    "time": "19:30~21:30",
-    "place": "평택아트센터대공연장",
-    "address": "경기도 평택시 고덕로310",
-    "charge": "유료",
-    "desc": "세계가 사랑하는 재즈 보컬 나윤선이 전하는 따뜻한 크리스마스 무대",
-    "tel": "031-669-0813",
-    "host": "평택시문화재단",
-    "homepage": ""
   },
   {
     "name": "에버그린앙상블 사랑나눔 콘서트",
