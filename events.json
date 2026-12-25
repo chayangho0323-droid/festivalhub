@@ -130,19 +130,6 @@
     "homepage": ""
   },
   {
-    "name": "달빛걸음 무료극장",
-    "startDate": "20260109",
-    "endDate": "20261225",
-    "time": "19:00~21:00",
-    "place": "동구문화센터(5층 아트홀)",
-    "address": "전남광주통합특별시 동구 남문로 646",
-    "charge": "무료",
-    "desc": "영화상영",
-    "tel": "062-225-8703",
-    "host": "전남광주통합특별시동구청+동구영상미디어센터",
-    "homepage": "http://www.donggumc.kr/"
-  },
-  {
     "name": "중랑아티스트 열린문화공감",
     "startDate": "20260201",
     "endDate": "20261231",
@@ -299,19 +286,6 @@
     "homepage": "https://culture.gangseo.seoul.kr"
   },
   {
-    "name": "해비치아트 전시",
-    "startDate": "20261218",
-    "endDate": "20261225",
-    "time": "10:00~17:00",
-    "place": "광양문화예술회관",
-    "address": "전남광주통합특별시 광양시 광양읍 향교길 9-30",
-    "charge": "무료",
-    "desc": "전시",
-    "tel": "",
-    "host": "해비치아트",
-    "homepage": ""
-  },
-  {
     "name": "산타와 빈양말",
     "startDate": "20261223",
     "endDate": "20261227",
@@ -349,58 +323,6 @@
     "tel": "",
     "host": "콘서트하우스",
     "homepage": "https://www.cheongju.go.kr/ac/index.do"
-  },
-  {
-    "name": "에버그린앙상블 사랑나눔 콘서트",
-    "startDate": "20261225",
-    "endDate": "20261225",
-    "time": "18:00~19:00",
-    "place": "명인홀",
-    "address": "전북특별자치도 전주시 덕진구 소리로 31",
-    "charge": "무료",
-    "desc": "클래식",
-    "tel": "063-270-8057",
-    "host": "JB아트컴퍼니",
-    "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
-    "name": "해피메리수성 <아르스노바의 크리스마스 선물>",
-    "startDate": "20261225",
-    "endDate": "20261225",
-    "time": "14:00~15:30",
-    "place": "수성아트피아 소극장",
-    "address": "대구광역시 수성구 무학로 180",
-    "charge": "유료",
-    "desc": "음악회",
-    "tel": "053-668-1800",
-    "host": "수성아트피아",
-    "homepage": "http://www.ssartpia.kr"
-  },
-  {
-    "name": "스테이지엠 크리스마스 영화음악  캐롤 콘서트 2026 - 인천",
-    "startDate": "20261225",
-    "endDate": "20261225",
-    "time": "15:30~17:00",
-    "place": "아트센터인천",
-    "address": "인천광역시 연수구 아트센터대로 222",
-    "charge": "유료",
-    "desc": "클래식",
-    "tel": "",
-    "host": "스테이지 M(스테이지엠)",
-    "homepage": ""
-  },
-  {
-    "name": "광주시립발레단<호두까기 인형> 인 크리스마스",
-    "startDate": "20261225",
-    "endDate": "20261225",
-    "time": "15:00~16:30",
-    "place": "거제문화예술회관 대극장",
-    "address": "경상남도 거제시 장승로 145",
-    "charge": "유료",
-    "desc": "광주시립발레단의 호두까기 인형 공연",
-    "tel": "055-680-1051",
-    "host": "거제시문화예술재단, 광주시립발레단",
-    "homepage": "https://www.geojeart.or.kr/"
   },
   {
     "name": "라이브 시트콤 뮤지컬 <인싸가족>-전주",
