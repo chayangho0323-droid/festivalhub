@@ -104,32 +104,6 @@
     "homepage": "https://culture.gangseo.seoul.kr"
   },
   {
-    "name": "2026 토요명품",
-    "startDate": "20260103",
-    "endDate": "20261226",
-    "time": "15:00~16:20",
-    "place": "우면당",
-    "address": "서울특별시 서초구 남부순환로 2364",
-    "charge": "유료",
-    "desc": "토요상설",
-    "tel": "02-580-3300",
-    "host": "국립국악원",
-    "homepage": ""
-  },
-  {
-    "name": "[Gugak Museum] English Tours",
-    "startDate": "20260103",
-    "endDate": "20261226",
-    "time": "14:00~14:40",
-    "place": "국악박물관",
-    "address": "서울특별시 서초구 남부순환로 2364",
-    "charge": "무료",
-    "desc": "기타",
-    "tel": "02-580-3130",
-    "host": "국립국악원",
-    "homepage": ""
-  },
-  {
     "name": "중랑아티스트 열린문화공감",
     "startDate": "20260201",
     "endDate": "20261231",
@@ -221,32 +195,6 @@
     "homepage": "https://www.osan.go.kr/main.do"
   },
   {
-    "name": "제38회 춘천인형극제",
-    "startDate": "20260731",
-    "endDate": "20261226",
-    "time": "10:30~21:00",
-    "place": "춘천인형극장 등 춘천시 일원",
-    "address": "강원특별자치도 춘천시 영서로 3017",
-    "charge": "유료",
-    "desc": "퍼펫카니발 퍼레이드, 국내외 인형극 공연, 아트마켓, 포럼, 부대행사 등",
-    "tel": "033-242-8452",
-    "host": "(재)춘천인형극제",
-    "homepage": ""
-  },
-  {
-    "name": "2026 국립민속국악원 국악스테이지",
-    "startDate": "20260912",
-    "endDate": "20261226",
-    "time": "15:00~16:00",
-    "place": "예음헌",
-    "address": "서울특별시 서초구 남부순환로 2364",
-    "charge": "무료",
-    "desc": "정기.기획",
-    "tel": "063-620-2329",
-    "host": "국립국악원",
-    "homepage": ""
-  },
-  {
     "name": "허준축제 기념 특별전<k-beauty, 처방에서 일상으로>",
     "startDate": "20261008",
     "endDate": "20270214",
@@ -336,45 +284,6 @@
     "tel": "063-270-8058",
     "host": "주식회사 씬앤뮤지스",
     "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
-    "name": "송년음악회",
-    "startDate": "20261226",
-    "endDate": "20261226",
-    "time": "15:00~17:00",
-    "place": "연지홀",
-    "address": "전북특별자치도 전주시 덕진구 소리로 31",
-    "charge": "유료",
-    "desc": "클래식",
-    "tel": "063-270-8059",
-    "host": "호남오페라단",
-    "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
-    "name": "제3회 정기연주회",
-    "startDate": "20261226",
-    "endDate": "20261226",
-    "time": "15:00~17:00",
-    "place": "명인홀",
-    "address": "전북특별자치도 전주시 덕진구 소리로 31",
-    "charge": "무료",
-    "desc": "클래식",
-    "tel": "063-270-8060",
-    "host": "인사운드비올리스트 앙상블",
-    "homepage": "https://www.sori21.co.kr/site/1/main"
-  },
-  {
-    "name": "2026 송년음악회",
-    "startDate": "20261226",
-    "endDate": "20261226",
-    "time": "19:00~21:00",
-    "place": "서빛마루문화예술회관",
-    "address": "전남광주통합특별시 서구 풍암공원로 30",
-    "charge": "유료",
-    "desc": "클래식",
-    "tel": "062-350-4564",
-    "host": "전남광주통합특별시 서구",
-    "homepage": ""
   },
   {
     "name": "제12회 정기연주회",
