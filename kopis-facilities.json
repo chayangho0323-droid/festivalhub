@@ -11030,5 +11030,21 @@
     "lng": 127.112017,
     "tel": "",
     "homepage": ""
+  },
+  "FC002093": {
+    "name": "(재)정효문화재단",
+    "address": "서울특별시 서초구 사임당로18길 52-2 (서초동)",
+    "lat": 37.4875417,
+    "lng": 127.0196201,
+    "tel": "02-523-6268",
+    "homepage": "http://www.jeonghyo.or.kr/index.asp"
+  },
+  "FC005278": {
+    "name": "성수율 뮤직",
+    "address": "서울특별시 성동구 성수이로16길 31 (성수동2가)",
+    "lat": 37.540284,
+    "lng": 127.060009,
+    "tel": "",
+    "homepage": "https://www.instagram.com/seongsuyulmusic/?hl=en"
   }
 }

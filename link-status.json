@@ -155,10 +155,10 @@
   "checkedAt": "2026-12-27T23:24:33.784Z"
  },
  "https://www.bsbukgu.go.kr/": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-27T23:24:33.784Z",
-  "error": "20"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-31T00:46:21.313Z",
+  "final": "https://www.bsbukgu.go.kr/index.bsbukgu"
  },
  "https://lib.ddc.go.kr/": {
   "state": "dead",
@@ -206,10 +206,9 @@
   "final": "https://cultureseoul.co.kr/"
  },
  "https://www.mokpo.go.kr/tour/festival/harbor": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-27T23:24:33.784Z",
-  "error": "20"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://www.mgapple.or.kr/": {
   "state": "ok",
@@ -376,7 +375,7 @@
  "https://www.michuhol.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-27T23:24:33.784Z",
+  "checkedAt": "2026-12-31T00:46:21.313Z",
   "error": "20"
  },
  "https://www.ulsanwhale.com/": {
@@ -438,7 +437,7 @@
  "https://www.yeosu.go.kr/ysff": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://www.adf.kr/": {
   "state": "ok",
@@ -910,13 +909,13 @@
  "https://www.hc.go.kr/06573/08250.web(개시전-작년자료)": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-27T23:24:33.784Z",
-  "error": "20"
+  "checkedAt": "2026-12-31T00:46:21.313Z",
+  "error": "fetch failed"
  },
  "http://군위걷기대회.com//": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z",
+  "checkedAt": "2026-12-31T00:46:21.313Z",
   "final": "http://xn--269als7r67m652ayvu.com//"
  },
  "https://k-dronewf.com/": {
@@ -950,8 +949,8 @@
  "https://www.hc.go.kr/06573/06623/10013.web": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-27T23:24:33.784Z",
-  "error": "20"
+  "checkedAt": "2026-12-31T00:46:21.313Z",
+  "error": "fetch failed"
  },
  "https://www.apap.or.kr": {
   "state": "dead",
@@ -1008,8 +1007,8 @@
  "https://www.mapo.go.kr/site/maponarusf/content/mss240101": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-27T23:24:33.784Z",
-  "error": "20"
+  "checkedAt": "2026-12-31T00:46:21.313Z",
+  "error": "fetch failed"
  },
  "http://www.dgs.go.kr/tour/": {
   "state": "dead",
@@ -1020,8 +1019,10 @@
  "http://www.yeongdo.go.kr/ydfestival.web": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z",
-  "final": "https://www.yeongdo.go.kr/ydfestival.web"
+  "checkedAt": "2026-12-31T00:46:21.313Z",
+  "final": "https://www.yeongdo.go.kr/ydfestival.web",
+  "suspect": true,
+  "lastError": "20"
  },
  "http://www.dscf.or.kr": {
   "state": "ok",
@@ -1173,10 +1174,8 @@
  "https://www.daegu.go.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z",
-  "final": "https://www.daegu.go.kr/",
-  "suspect": true,
-  "lastError": "20"
+  "checkedAt": "2026-12-31T00:46:21.313Z",
+  "final": "https://www.daegu.go.kr/"
  },
  "https://www.geoje.go.kr/marinesports/index.geoje": {
   "state": "dead",
@@ -1617,7 +1616,7 @@
  "https://www.jangheung.go.kr/tour/festival/autumn/hoeryeongpo": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "http://www.ssfestival.net/": {
   "state": "ok",
@@ -1984,7 +1983,7 @@
  "https://www.jung.daegu.kr": {
   "state": "unknown",
   "status": 400,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "http://mokpowshow.co.kr/": {
   "state": "ok",
@@ -2487,7 +2486,7 @@
  "https://www.kh.or.kr/short/h0Tn": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z",
+  "checkedAt": "2026-12-31T00:46:21.313Z",
   "final": "https://www.kh.or.kr/cont/view/fest/month/menu/210?thisPage=1&idx=110458&searchCategory1=600&searchCategory2=&searchCategory3=&searchCategory6=&searchField=all&searchDate=202605&weekSel=undefined&searchType=&searchText="
  },
  "http://www.festivalgm.or.kr/2026/": {
@@ -2770,13 +2769,13 @@
  "https://www.gokseong.go.kr/tour/festivity/simcheong": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "http://tour.muan.go.kr/": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-27T23:24:33.784Z",
-  "error": "20"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-31T00:46:21.313Z",
+  "final": "https://tour.muan.go.kr/"
  },
  "https://dgdr.kr/": {
   "state": "ok",
@@ -3035,10 +3034,9 @@
   "lastError": "20"
  },
  "https://wj.nonghyup.com/": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-27T23:24:33.784Z",
-  "error": "20"
+  "state": "unknown",
+  "status": 400,
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://www.mamf.co.kr/": {
   "state": "ok",
@@ -3097,7 +3095,7 @@
  "https://www.yeongdo.go.kr/ydfestival.web": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-27T23:24:33.784Z",
+  "checkedAt": "2026-12-31T00:46:21.313Z",
   "error": "20"
  },
  "https://mandufestival.co.kr/": {
@@ -3142,7 +3140,7 @@
  "https://jeonjumakgeolli.com/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-27T23:24:33.784Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://www.seocheonctf.or.kr/board/performance/view/5025.do?searchword=&searchkey=&page=1": {
   "state": "ok",
@@ -3184,34 +3182,33 @@
  "http://xn--2o2b29duva75i.com/index.php": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "http://www.bunker.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://taste-world.imweb.me/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://mobing.kr/yn_festival2026": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://www.startupfesta.or.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z",
+  "checkedAt": "2026-12-31T00:46:21.313Z",
   "final": "https://www.startupfesta.or.kr/"
  },
  "https://www.instagram.com/seoulupcycling/": {
-  "state": "ok",
-  "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z",
-  "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fseoulupcycling%2F&is_from_rle"
+  "state": "unknown",
+  "status": 429,
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://www.gimpo.go.kr/u/53850": {
   "state": "ok",
@@ -3269,7 +3266,7 @@
  "http://www.i815.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z",
+  "checkedAt": "2026-12-31T00:46:21.313Z",
   "final": "https://i815.or.kr/"
  },
  "https://www.runbusanrun.com/": {
@@ -3322,22 +3319,22 @@
  "https://ohslowmarket.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://kgcf.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://kto.visitkorea.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://jeec.or.kr/index.php": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "http://www.namhaerun.com/": {
   "state": "ok",
@@ -3386,22 +3383,22 @@
  "https://sumbifairs.wixsite.com/jejupetfair": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://p-petstar.imweb.me/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://gcwcf.or.kr/w1_c_6_1/5": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "http://www.koreama.org/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://www.instagram.com/busanmagicfestival": {
   "state": "unknown",
@@ -3466,7 +3463,7 @@
  "https://www.hpftf.or.kr/contentsView.do?pageId=www257": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://www.jcia.or.kr/": {
   "state": "ok",
@@ -3544,12 +3541,12 @@
  "https://www.gongjugunbam.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://comicw.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z",
+  "checkedAt": "2026-12-31T00:46:21.313Z",
   "final": "https://comicw.net/"
  },
  "https://litt.ly/gwangbok_treefestival": {
@@ -3605,7 +3602,7 @@
  "https://www.acc.go.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "http://www.k-maskon.kr": {
   "state": "ok",
@@ -3642,17 +3639,17 @@
  "https://www.wando.go.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "https://xn--9y5b95fmvab9w.kr/Home/H60000/festival": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z"
+  "checkedAt": "2026-12-31T00:46:21.313Z"
  },
  "http://www.snowfestival.net": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-23T23:58:03.477Z",
+  "checkedAt": "2026-12-31T00:46:21.313Z",
   "final": "https://www.snowfestival.net/"
  },
  "https://tour.geoje.go.kr": {
@@ -3665,5 +3662,11 @@
   "state": "unknown",
   "status": 400,
   "checkedAt": "2026-12-30T01:03:06.623Z"
+ },
+ "https://ictf.or.kr": {
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2026-12-31T00:46:21.313Z",
+  "final": "https://ictf.or.kr/2022/inner.php?sMenu=main"
  }
 }
