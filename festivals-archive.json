@@ -114348,5 +114348,3100 @@
         }
       ]
     }
+  },
+  {
+    "contentid": "2786391",
+    "name": "광안리 M(Marvelous) 드론 × 레이저쇼",
+    "startDate": "20260101",
+    "endDate": "20261231",
+    "address": "부산광역시 수영구 광안해변로 219 (광안동)",
+    "lat": "35.1537727886",
+    "lng": "129.1185199367",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/97/4163097_image2_1.jpg",
+    "overview": "2022년부터 개최된 광안리 M(Marvelous) 드론 라이트쇼는 \"M\"은 '놀라운, 경이로운'이라는 뜻의 'Marvelous'를 의미하는 것으로 드론이 뿜어내는 불빛이 부산의 랜드마크인 광안대교의 야경과 어우러져 광안리를 찾는 방문객들에게 경이로움과 신비로움을 선사함을 나타낸다. 매주 토요일 저녁 2회 (동절기 10월~2월, 19시·21시 / 하절기 3월~9월 20시·22시) 12분 내외로 상연되며 광안리 해변 어디서나 관람이 가능하다. 매주 1,100대의 드론으로 펼쳐지는 상설공연부터 카운트다운·설·추석 등에는 최대 3,000대 규모까지 다양한 규모의 드론쇼가 개최되고 있다.\n* 기상상황 등에 따라 공연 일정 변경 가능",
+    "tel": "051-610-6518",
+    "homepage": "https://www.gwangallimdrone.co.kr/",
+    "eventplace": "광안리 해변 일원",
+    "playtime": "- 하절기(3월~9월) 20:00, 22:00- 동절기(10월~2월) 19:00, 21:00",
+    "usefee": "무료",
+    "sponsor": "부산광역시 수영구",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/07/3518607_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/08/3518608_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/09/3518609_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/10/3518610_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/11/3518611_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "2022년부터 개최된 광안리 M(Marvelous) 드론 라이트쇼는 \"M\"은 '놀라운, 경이로운'이라는 뜻의 'Marvelous'를 의미하는 것으로 드론이 뿜어내는 불빛이 부산의 랜드마크인 광안대교의 야경과 어우러져 광안리를 찾는 방문객들에게 경이로움과 신비로움을 선사함을 나타낸다. 매주 토요일 저녁 2회 (동절기 10월~2월, 19시·21시 / 하절기 3월~9월 20시·22시) 12분 내외로 상연되며 광안리 해변 어디서나 관람이 가능하다. 매주 1,100대의 드론으로 펼쳐지는 상설공연부터 카운트다운·설·추석 등에는 최대 3,000대 규모까지 다양한 규모의 드론쇼가 개최되고 있다.\n* 기상상황 등에 따라 공연 일정 변경 가능"
+      },
+      {
+        "name": "행사내용",
+        "text": "주요프로그램 : 드론 비행 상설 공연 / 특별 공연\n부대행사 : 다시 보고 싶은 베스트컷 투표 이벤트 등"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "광안리해변 테마거리",
+        "dist": 357,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/42/3071042_image2_1.JPG",
+        "addr": "부산광역시 수영구 민락동"
+      },
+      {
+        "name": "주식회사뷰티홀릭",
+        "dist": 622,
+        "image": "",
+        "addr": "부산광역시 수영구 광안로7번길 17 (광안동, 세종 엠스테이3차)"
+      },
+      {
+        "name": "삼익비치수변공원",
+        "dist": 848,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/38/3575838_image2_1.jpg",
+        "addr": "부산광역시 수영구 남천동"
+      },
+      {
+        "name": "옥련선원",
+        "dist": 1109,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/58/3589758_image2_1.jpg",
+        "addr": "부산광역시 수영구 광남로257번길 58"
+      },
+      {
+        "name": "부산광안대교",
+        "dist": 1232,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/77/3368477_image2_1.jpg",
+        "addr": "부산광역시 해운대구 수영강변대로 203"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "러브얼스",
+        "dist": 299,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/15/2795715_image2_1.jpg",
+        "addr": "부산광역시 수영구 광안로49번길 32-1 (광안동)"
+      },
+      {
+        "name": "바로해장",
+        "dist": 528,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/2868630_image2_1.jpg",
+        "addr": "부산광역시 수영구 광남로94번길 2 (광안동, 광일)"
+      },
+      {
+        "name": "부센동",
+        "dist": 669,
+        "image": "",
+        "addr": "부산광역시 수영구 수영로588번길 7 (광안동, 광안 협성엠파이어Ⅱ)"
+      },
+      {
+        "name": "자매국밥",
+        "dist": 816,
+        "image": "",
+        "addr": "부산광역시 수영구 민락본동로27번길 56"
+      },
+      {
+        "name": "요이쿠마 본점",
+        "dist": 860,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/37/2868937_image2_1.jpg",
+        "addr": "부산광역시 수영구 광안해변로307번길 20"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "광안",
+        "lines": [
+          "부산 도시철도 2호선"
+        ],
+        "dist": 668,
+        "walkMin": 10
+      },
+      "stops": [
+        {
+          "name": "어방축제",
+          "dist": 53,
+          "walkMin": 1
+        },
+        {
+          "name": "광안리해수욕장",
+          "dist": 66,
+          "walkMin": 1
+        }
+      ],
+      "parking": [
+        {
+          "name": "광안리해수욕장 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 54,
+          "fee": "기본 10분 500원 · 추가 10분 500원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-610-4552",
+          "dist": 341,
+          "walkMin": 5
+        },
+        {
+          "name": "민락해변공원 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 26,
+          "fee": "기본 10분 300원 · 추가 10분 300원",
+          "hours": "09:00~01:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-610-4552",
+          "dist": 545,
+          "walkMin": 8
+        },
+        {
+          "name": "민락 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 314,
+          "fee": "기본 10분 300원 · 추가 10분 300원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-610-4552",
+          "dist": 796,
+          "walkMin": 12
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "4060434",
+    "name": "국악공연 진연",
+    "startDate": "20260101",
+    "endDate": "20261231",
+    "address": "서울특별시 종로구 인사동5길 10 (인사동)",
+    "lat": "37.5728652641047",
+    "lng": "126.985653181823",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/35/4060435_image2_1.jpg",
+    "overview": "국악공연 진연은 대한민국 전통예술의 다채로움을 한 무대에서 경험할 수 있는 공연이다. 한옥 컨셉의 아늑한 공연장에서 연주를 감상하고 예술가와 같이 대화할 수 있다는 특징이 있다. 한국음악, K-pop, 클래식, 세계민요까지 전통악기로 연주되는 다양한 장르의 음악들을 감상하게 된다. 한국의 문화를 비롯해 연주, 소리, 악기 체험까지 결합된 올인원 전통예술 공연이다.",
+    "tel": "02-953-0515",
+    "homepage": "https://jijidaeak.com/",
+    "eventplace": "진연",
+    "playtime": "- 매일 11:00 / 14:00 / 16:00※ 법정공휴일 공연 없음",
+    "usefee": "- 일반 65,000원- 장애인 50% 할인※ 무료 : 24개월 미만",
+    "sponsor": "더 크리에이터스 주식회사",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/36/4060436_image2_1.png",
+      "https://tong.visitkorea.or.kr/cms/resource/37/4060437_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/38/4060438_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/39/4060439_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/40/4060440_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/41/4060441_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/71/4060471_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/72/4060472_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "국악공연 진연은 대한민국 전통예술의 다채로움을 한 무대에서 경험할 수 있는 공연이다. 한옥 컨셉의 아늑한 공연장에서 연주를 감상하고 예술가와 같이 대화할 수 있다는 특징이 있다. 한국음악, K-pop, 클래식, 세계민요까지 전통악기로 연주되는 다양한 장르의 음악들을 감상하게 된다. 한국의 문화를 비롯해 연주, 소리, 악기 체험까지 결합된 올인원 전통예술 공연이다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 1부 길제 : 공연에 와주신 분들께 정화수를 올리고 이들의 평안한 행복을 정성스레 기원한다.\n- 2부 진연 : 궁중에서 귀한 손님들에게 선보였던 전통공연과 임금에게 올렸던 정악과 악기의 테크닉이 돋보이는 산조를 감상한다.\n- 3부 화합 : 대한민국의 전통악기로 다양한 나라의 음악을 연주하며 예술로 관객과 연주자가 하나되는 시간이다."
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "민영환 자결터",
+        "dist": 168,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/62/3050162_image2_1.JPG",
+        "addr": "서울특별시 종로구 인사동5길 41 (공평동)"
+      },
+      {
+        "name": "쌈지길",
+        "dist": 175,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/72/3348672_image2_1.JPG",
+        "addr": "서울특별시 종로구 인사동길 44 (관훈동)"
+      },
+      {
+        "name": "다이나믹 메이즈 인사동",
+        "dist": 174,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/94/3540794_image2_1.jpg",
+        "addr": "서울특별시 종로구 인사동길 12 (인사동)"
+      },
+      {
+        "name": "낙원동 아구찜 거리",
+        "dist": 239,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/02/2526402_image2_1.jpg",
+        "addr": "서울특별시 종로구 삼일대로 428"
+      },
+      {
+        "name": "안녕인사동",
+        "dist": 259,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/36/2666736_image2_1.jpg",
+        "addr": "서울특별시 종로구 인사동길 49"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "양반댁",
+        "dist": 71,
+        "image": "",
+        "addr": "서울특별시 종로구 인사동길 19-18"
+      },
+      {
+        "name": "옛찻집",
+        "dist": 76,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/85/3474885_image2_1.jpg",
+        "addr": "서울특별시 종로구 인사동길 33-1"
+      },
+      {
+        "name": "인사동찻집",
+        "dist": 85,
+        "image": "",
+        "addr": "서울특별시 종로구 인사동길 33-1 (관훈동)"
+      },
+      {
+        "name": "산촌",
+        "dist": 124,
+        "image": "",
+        "addr": "서울특별시 종로구 인사동길 30-13"
+      },
+      {
+        "name": "이문설농탕",
+        "dist": 155,
+        "image": "",
+        "addr": "서울특별시 종로구 우정국로 38-13 (견지동)"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "종각",
+        "lines": [
+          "1호선"
+        ],
+        "dist": 371,
+        "walkMin": 6
+      },
+      "stops": [
+        {
+          "name": "낙원상가",
+          "dist": 185,
+          "walkMin": 3
+        },
+        {
+          "name": "종로사우나",
+          "dist": 212,
+          "walkMin": 3
+        }
+      ],
+      "parking": [
+        {
+          "name": "탑골공원",
+          "se": "공영",
+          "type": "노상",
+          "cap": 2,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 328,
+          "walkMin": 5
+        },
+        {
+          "name": "서울글로벌센터",
+          "se": "공영",
+          "type": "노외",
+          "cap": 44,
+          "fee": "기본 5분 700원 · 추가 5분 700원",
+          "hours": "09:00~18:00",
+          "days": "평일",
+          "tel": "02-720-9862",
+          "dist": 499,
+          "walkMin": 7
+        },
+        {
+          "name": "청계1(북)",
+          "se": "공영",
+          "type": "노상",
+          "cap": 12,
+          "fee": "기본 5분 750원 · 추가 5분 750원",
+          "hours": "09:00~19:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 460,
+          "walkMin": 7
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "2809535",
+    "name": "남산봉수의식 등 전통문화행사",
+    "startDate": "20260101",
+    "endDate": "20261231",
+    "address": "서울특별시 종로구 종로 54 (관철동)",
+    "lat": "37.5697673859634",
+    "lng": "126.983677617361",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/57/4001657_image2_1.jpg",
+    "overview": "남산봉수의식 등 전통문화행사는 조선시대 통신수단을 재현하여 시민 및 국내외 관광객에게 우리 고유의 전통문화를 알리고 문화향유의 기회를 제공하는 서울시 주최 사업이다. 남산봉수대는 조선시대에 전국의 봉화대에서 올라오는 봉화를 최종적으로 집결해 상황을 도성에 알리는 중요한 통신수단이었다. 남산봉수대에서 남산봉수의식을 관람하며 역사 해설 안내를 들어볼 수 있다. 또한 매일 정오에 타종하는 보신각 시민상설 타종행사는 시민 및 관광객들과 함께하는 참여형 행사이다. 서울 남산타워 팔각정 광장에서 사물놀이 공연 및 전통무예시범을 관람할 수 있다. 이외에도 일일 경점관체험, 일일 봉수꾼 체험과 같은 체험 프로그램도 마련되어있다.",
+    "tel": "행사장 02-319-1220운영사 02-737-6444",
+    "homepage": "https://namsanbongsu.kr/",
+    "eventplace": "남산 봉수대 및 보신각",
+    "playtime": "11:00~15:40",
+    "usefee": "무료",
+    "sponsor": "서울특별시",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/59/4001659_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/72/4001672_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "남산봉수의식 등 전통문화행사는 조선시대 통신수단을 재현하여 시민 및 국내외 관광객에게 우리 고유의 전통문화를 알리고 문화향유의 기회를 제공하는 서울시 주최 사업이다. 남산봉수대는 조선시대에 전국의 봉화대에서 올라오는 봉화를 최종적으로 집결해 상황을 도성에 알리는 중요한 통신수단이었다. 남산봉수대에서 남산봉수의식을 관람하며 역사 해설 안내를 들어볼 수 있다. 또한 매일 정오에 타종하는 보신각 시민상설 타종행사는 시민 및 관광객들과 함께하는 참여형 행사이다. 서울 남산타워 팔각정 광장에서 사물놀이 공연 및 전통무예시범을 관람할 수 있다. 이외에도 일일 경점관체험, 일일 봉수꾼 체험과 같은 체험 프로그램도 마련되어있다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 주요 프로그램 : 남산 봉수대 봉화의식\n- 부대 행사 및 프로그램 : 보신각 시민상설 타종행사 / 전통문화 공연 / 일일봉수꾼 체험 등"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "보신각터",
+        "dist": 10,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/23/3568323_image2_1.jpg",
+        "addr": "서울특별시 종로구 종로 54"
+      },
+      {
+        "name": "민영환 자결터",
+        "dist": 242,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/62/3050162_image2_1.JPG",
+        "addr": "서울특별시 종로구 인사동5길 41 (공평동)"
+      },
+      {
+        "name": "서울 종로 낙지볶음 골목",
+        "dist": 355,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/46/3478546_image2_1.jpg",
+        "addr": "서울특별시 종로구 종로 19 (종로1가)"
+      },
+      {
+        "name": "위라이드 서울전차",
+        "dist": 355,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/11/2987811_image2_1.jpg",
+        "addr": "서울특별시 종로구 종로 19 (종로1가)"
+      },
+      {
+        "name": "다이나믹 메이즈 인사동",
+        "dist": 398,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/94/3540794_image2_1.jpg",
+        "addr": "서울특별시 종로구 인사동길 12 (인사동)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "마이클 바이 해비치",
+        "dist": 198,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/61/2848061_image2_1.jpg",
+        "addr": "서울특별시 종로구 우정국로 26"
+      },
+      {
+        "name": "호면정",
+        "dist": 207,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/54/3094454_image2_1.jpg",
+        "addr": "서울특별시 종로구 청계천로 35 (서린동)"
+      },
+      {
+        "name": "된장예술과술",
+        "dist": 258,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/21/2789821_image2_1.jpg",
+        "addr": "서울특별시 종로구 삼일대로15길 20"
+      },
+      {
+        "name": "샤오바오우육면 종로본점",
+        "dist": 272,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/36/3094136_image2_1.jpg",
+        "addr": "서울특별시 종로구 삼일대로17길 15 (관철동)"
+      },
+      {
+        "name": "인천집",
+        "dist": 300,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/75/2789575_image2_1.jpg",
+        "addr": "서울특별시 중구 다동길 36"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "종각",
+        "lines": [
+          "1호선"
+        ],
+        "dist": 69,
+        "walkMin": 1
+      },
+      "stops": [
+        {
+          "name": "종각역",
+          "dist": 82,
+          "walkMin": 1
+        },
+        {
+          "name": "종로2가",
+          "dist": 124,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "서울글로벌센터",
+          "se": "공영",
+          "type": "노외",
+          "cap": 44,
+          "fee": "기본 5분 700원 · 추가 5분 700원",
+          "hours": "09:00~18:00",
+          "days": "평일",
+          "tel": "02-720-9862",
+          "dist": 194,
+          "walkMin": 3
+        },
+        {
+          "name": "동국제강",
+          "se": "공영",
+          "type": "노상",
+          "cap": 13,
+          "fee": "기본 5분 700원 · 추가 5분 700원",
+          "hours": "09:00~19:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 280,
+          "walkMin": 4
+        },
+        {
+          "name": "관철동",
+          "se": "공영",
+          "type": "노상",
+          "cap": 7,
+          "fee": "기본 5분 430원 · 추가 5분 430원",
+          "hours": "09:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-738-0909",
+          "dist": 306,
+          "walkMin": 5
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "2598331",
+    "name": "문화가 흐르는 서울광장",
+    "startDate": "20260506",
+    "endDate": "20261231",
+    "address": "서울특별시 중구 을지로 지하12 (을지로1가)",
+    "lat": "37.56544835496842",
+    "lng": "126.97878183534239",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/68/4059668_image2_1.jpg",
+    "overview": "일상 속 문화 향유 기회를 제공하는 이 5월부터 12월까지 약 8개월 간 서울광장에서 진행된다. 2026년 5월 6일 개막공연을 시작으로 대중가요부터 힙합, 재즈, 밴드, 퍼포먼스까지 다양한 장르의 공연이 매월 진행 될 예정이다.",
+    "tel": "02-2133-2543",
+    "homepage": "https://cultureseoul.co.kr",
+    "eventplace": "서울광장 야외무대",
+    "playtime": "18:00~19:30",
+    "usefee": "무료",
+    "sponsor": "서울시 문화정책과",
+    "images": [],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "일상 속 문화 향유 기회를 제공하는 이 5월부터 12월까지 약 8개월 간 서울광장에서 진행된다. 2026년 5월 6일 개막공연을 시작으로 대중가요부터 힙합, 재즈, 밴드, 퍼포먼스까지 다양한 장르의 공연이 매월 진행 될 예정이다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 주요 프로그램 : 클래식 / 재즈 마술 등 다양한 장르의 공연 제공 \n※ 자세한 공연 일정 및 출연진은 홈페이지를 통해 확인 가능"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "덕수궁 대한문",
+        "dist": 198,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/91/3384991_image2_1.JPG",
+        "addr": "서울특별시 중구 세종대로 99 (정동)"
+      },
+      {
+        "name": "경성 부민관 폭탄 의거지",
+        "dist": 293,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/3077530_image2_1.JPG",
+        "addr": "서울특별시 중구 세종대로 125 (태평로1가)"
+      },
+      {
+        "name": "대한성공회 서울주교좌성당",
+        "dist": 328,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/54/3568354_image2_1.jpg",
+        "addr": "서울특별시 중구 세종대로21길 15 (정동)"
+      },
+      {
+        "name": "덕수궁 돌담길",
+        "dist": 353,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/50/2658350_image2_1.jpg",
+        "addr": "서울특별시 중구 세종대로 지하 101"
+      },
+      {
+        "name": "청계광장",
+        "dist": 426,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/55/3385055_image2_1.JPG",
+        "addr": "서울특별시 중구 태평로1가"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "라칸티나",
+        "dist": 146,
+        "image": "",
+        "addr": "서울특별시 중구 을지로 19 (을지로1가)"
+      },
+      {
+        "name": "이북만두",
+        "dist": 207,
+        "image": "",
+        "addr": "서울특별시 중구 무교로 17-13 (무교동)"
+      },
+      {
+        "name": "참숯골",
+        "dist": 227,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/01/3474901_image2_1.jpg",
+        "addr": "서울특별시 중구 무교로 16 (무교동)"
+      },
+      {
+        "name": "아리랑",
+        "dist": 236,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/90/3474890_image2_1.jpg",
+        "addr": "서울특별시 중구 남대문로7길 23"
+      },
+      {
+        "name": "낙동강",
+        "dist": 267,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/20/2789520_image2_1.jpg",
+        "addr": "서울특별시 중구 을지로1길 34 (다동)"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "시청",
+        "lines": [
+          "1호선"
+        ],
+        "dist": 141,
+        "walkMin": 2
+      },
+      "stops": [
+        {
+          "name": "서울광장",
+          "dist": 15,
+          "walkMin": 1
+        },
+        {
+          "name": "시청역더플라자호텔",
+          "dist": 92,
+          "walkMin": 1
+        }
+      ],
+      "parking": [
+        {
+          "name": "뉴국제호텔앞 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 19,
+          "fee": "기본 5분 600원 · 추가 5분 600원",
+          "hours": "08:00~22:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 287,
+          "walkMin": 4
+        },
+        {
+          "name": "조선호텔앞 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 4,
+          "fee": "추가 5분 600원",
+          "hours": "08:00~22:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 292,
+          "walkMin": 4
+        },
+        {
+          "name": "다동쉼터 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 7,
+          "fee": "기본 5분 500원 · 추가 5분 600원",
+          "hours": "09:00~20:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 304,
+          "walkMin": 5
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "292961",
+    "name": "서울 왕궁수문장 교대의식",
+    "startDate": "20260101",
+    "endDate": "20261231",
+    "address": "서울특별시 중구 세종대로 99 (정동)",
+    "lat": "37.565054919430565",
+    "lng": "126.97657463444833",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/79/4039379_image2_1.jpg",
+    "overview": "‘서울 왕궁수문장 교대의식’은 서울시가 주최하는 대표적인 전통문화재현 행사로, 조선시대 궁궐 문을 지키던 수문군의 교대 장면을 실감 나게 되살린 프로그램이다. 수문장은 종6품의 관직으로, 수문장청 소속 참하와 수문군과 함께 궁문을 지키고, 출입을 단속하며 순찰을 수행했다. 교대의식은 실제 역사자료에 근거해 구성되었으며, 조선 후기 덕수궁을 중심으로 전개된다. 행사는 매주 월요일을 제외한 주 6일, 오전 11시와 오후 2시에 덕수궁 대한문 앞에서 열린다. 일반 시민과 외국인 관광객의 흥미를 더하기 위해 다양한 체험 프로그램도 함께 운영되는데, ‘개식타고 체험’은 북을 직접 두드리며 의식 시작을 알리는 체험이고, ‘나도 수문장’은 수문장 복장을 입고 역할을 체험하는 프로그램이며, ‘전통복식 체험’은 조선시대 의상을 입고 사진을 남길 수 있는 인기 체험이다.",
+    "tel": "02-6242-7402",
+    "homepage": "http://www.royalguard.kr",
+    "eventplace": "덕수궁 대한문 앞",
+    "playtime": "11:00 / 14:00※ 매주 월요일 휴무",
+    "usefee": "무료",
+    "sponsor": "서울특별시",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/19/4003319_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/20/4003320_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/21/4003321_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/22/4003322_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/23/4003323_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/24/4003324_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/25/4003325_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/26/4003326_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "‘서울 왕궁수문장 교대의식’은 서울시가 주최하는 대표적인 전통문화재현 행사로, 조선시대 궁궐 문을 지키던 수문군의 교대 장면을 실감 나게 되살린 프로그램이다. 수문장은 종6품의 관직으로, 수문장청 소속 참하와 수문군과 함께 궁문을 지키고, 출입을 단속하며 순찰을 수행했다. 교대의식은 실제 역사자료에 근거해 구성되었으며, 조선 후기 덕수궁을 중심으로 전개된다. 행사는 매주 월요일을 제외한 주 6일, 오전 11시와 오후 2시에 덕수궁 대한문 앞에서 열린다. 일반 시민과 외국인 관광객의 흥미를 더하기 위해 다양한 체험 프로그램도 함께 운영되는데, ‘개식타고 체험’은 북을 직접 두드리며 의식 시작을 알리는 체험이고, ‘나도 수문장’은 수문장 복장을 입고 역할을 체험하는 프로그램이며, ‘전통복식 체험’은 조선시대 의상을 입고 사진을 남길 수 있는 인기 체험이다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 주요 프로그램 : 서울왕궁수문장 교대의식\n- 부대 행사 및 프로그램 : '나도 수문장이다' 체험 / '개식타고' 체험 / 전통복식 체험 / '내 생애 특별한 날’ 촬영 체험\n\n[부대 행사 및 프로그램 세부 정보]\n1. 나도 수문장이다\n- 운영 기간 : 매주 화요일~일요일 (교대의식 진행 시간)\n- 체험 인원 : 회당 1명\n- 주요 내용 : 수문군 역할 체험 / 복식 착용 / 역할 교육\n- 비고 : 사전 신청 필수 / 체험일 1시간 전 대기실 도착\n\n2. 개식타고\n- 운영 기간 : 매주 화요일~일요일 (교대의식 진행 시간)\n- 체험 인원 : 회당 1명\n- 주요 내용 : 엄고수 역할 체험 / 복식 착용 / 역할 교육\n- 비고 : 사전 신청 필수 / 체험일 30분 전 대기실 도착\n\n3. 전통복식 체험\n- 운영 기간 : 주말 및 공휴일 10:30~15:30\n- 체험 인원 : 제한 없음\n- 주요 내용 : 현장 복식 착용 체험\n- 비고 : 무료 운영\n\n4. 내 생애 특별한 날\n- 운영 기간 : 매주 화요일 / 수요일 / 금요일 (10:00, 13:00, 15:00)\n- 체험 인원 : 회당 1팀(5명 이내)\n- 주요 내용 : 수문장과 기념사진 촬영 / 즉석사진 1매 제공\n- 비고 : 동일 인 중복 신청 불가 / 사진 장비·의상·소품·메이크업 등 미제공 / 수문군 이동 촬영 불가"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "덕수궁 대한문",
+        "dist": 6,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/91/3384991_image2_1.JPG",
+        "addr": "서울특별시 중구 세종대로 99 (정동)"
+      },
+      {
+        "name": "덕수궁 돌담길",
+        "dist": 188,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/50/2658350_image2_1.jpg",
+        "addr": "서울특별시 중구 세종대로 지하 101"
+      },
+      {
+        "name": "대한성공회 서울주교좌성당",
+        "dist": 267,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/54/3568354_image2_1.jpg",
+        "addr": "서울특별시 중구 세종대로21길 15 (정동)"
+      },
+      {
+        "name": "경성 부민관 폭탄 의거지",
+        "dist": 279,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/3077530_image2_1.JPG",
+        "addr": "서울특별시 중구 세종대로 125 (태평로1가)"
+      },
+      {
+        "name": "중명전",
+        "dist": 406,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/97/3578397_image2_1.jpg",
+        "addr": "서울특별시 중구 정동길 41-11 (정동)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "삼성 빨간양념 숯불구이",
+        "dist": 251,
+        "image": "",
+        "addr": "서울특별시 중구 남대문로1길 39"
+      },
+      {
+        "name": "이북만두",
+        "dist": 306,
+        "image": "",
+        "addr": "서울특별시 중구 무교로 17-13 (무교동)"
+      },
+      {
+        "name": "전주회관",
+        "dist": 313,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/08/3474908_image2_1.jpg",
+        "addr": "서울특별시 중구 세종대로14길 32-1 (북창동)"
+      },
+      {
+        "name": "라칸티나",
+        "dist": 335,
+        "image": "",
+        "addr": "서울특별시 중구 을지로 19 (을지로1가)"
+      },
+      {
+        "name": "청송옥",
+        "dist": 350,
+        "image": "",
+        "addr": "서울특별시 중구 서소문로11길 14"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "시청",
+        "lines": [
+          "1호선",
+          "2호선"
+        ],
+        "dist": 58,
+        "walkMin": 1
+      },
+      "stops": [
+        {
+          "name": "시청교차로(미정차)",
+          "dist": 59,
+          "walkMin": 1
+        },
+        {
+          "name": "시청역",
+          "dist": 115,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "뉴국제호텔앞 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 19,
+          "fee": "기본 5분 600원 · 추가 5분 600원",
+          "hours": "08:00~22:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 346,
+          "walkMin": 5
+        },
+        {
+          "name": "해운센터앞 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 9,
+          "fee": "기본 5분 600원 · 추가 5분 600원",
+          "hours": "08:00~22:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 395,
+          "walkMin": 6
+        },
+        {
+          "name": "조선호텔앞 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 4,
+          "fee": "추가 5분 600원",
+          "hours": "08:00~22:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 439,
+          "walkMin": 7
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "2640874",
+    "name": "서울라이트 DDP 겨울",
+    "startDate": "20261217",
+    "endDate": "20261231",
+    "address": "서울특별시 중구 을지로 281 (을지로7가)",
+    "lat": "37.5680445877",
+    "lng": "127.0108903555",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image2_1.png",
+    "overview": "올 겨울, 222m의 DDP 외벽을 감싼 거대한 리본이 풀리며 흔한 연말의 풍경을 넘어선 새로운 빛이 쏟아진다. 대한민국을 대표하는 ‘K-아이콘’들이 가장 낯설고 압도적인 빛으로 다시 태어나는 순간, 지금 서울을 움직이는 다섯 가지 빛이 거대한 캔버스 위에서 만나 서울의 겨울 밤을 찬란하게 물들인다. 서울의 마스코트 ‘해치&소울프렌즈’와 대표 캐릭터 ‘카카오프렌즈’가 함께 만든 유쾌한 미디어 파사드에, 감각적인 국내 아티스트 모스그래픽, 오요우, 성립의 독창적인 작품이 더해져 DDP 222m 외벽을 다섯 가지 빛깔로 채운다. 더불어 크리스마스 분위기로 가득 꾸며진 DDP 곳곳에서 잊지 못할 겨울의 추억을 만들 수 있으며, 한 해의 마지막 밤에는 열기를 더하는 아티스트 공연과 밤하늘을 수놓는 화려한 불꽃쇼가 어우러지는 카운트다운을 통해 가장 특별한 새해를 맞이할 수 있다.",
+    "tel": "02-2153-0000",
+    "homepage": "https://ddp.or.kr/",
+    "eventplace": "동대문디자인플라자",
+    "playtime": "18:00~22:00",
+    "usefee": "무료",
+    "sponsor": "서울특별시",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/17/4185717_image2_1.png",
+      "https://tong.visitkorea.or.kr/cms/resource/20/4185720_image2_1.png",
+      "https://tong.visitkorea.or.kr/cms/resource/18/4185718_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/19/4185719_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "올 겨울, 222m의 DDP 외벽을 감싼 거대한 리본이 풀리며 흔한 연말의 풍경을 넘어선 새로운 빛이 쏟아진다. 대한민국을 대표하는 ‘K-아이콘’들이 가장 낯설고 압도적인 빛으로 다시 태어나는 순간, 지금 서울을 움직이는 다섯 가지 빛이 거대한 캔버스 위에서 만나 서울의 겨울 밤을 찬란하게 물들인다. 서울의 마스코트 ‘해치&소울프렌즈’와 대표 캐릭터 ‘카카오프렌즈’가 함께 만든 유쾌한 미디어 파사드에, 감각적인 국내 아티스트 모스그래픽, 오요우, 성립의 독창적인 작품이 더해져 DDP 222m 외벽을 다섯 가지 빛깔로 채운다. 더불어 크리스마스 분위기로 가득 꾸며진 DDP 곳곳에서 잊지 못할 겨울의 추억을 만들 수 있으며, 한 해의 마지막 밤에는 열기를 더하는 아티스트 공연과 밤하늘을 수놓는 화려한 불꽃쇼가 어우러지는 카운트다운을 통해 가장 특별한 새해를 맞이할 수 있다."
+      },
+      {
+        "name": "행사내용",
+        "text": "1. 미디어파사드\n- Open the Box | 모스그래픽\n- FRIENDS UNIVERSE: Finding Stars | 카카오프렌즈\n- 빛나는 모든 계절 | 오요우\n- Between the Lines | 성립\n- Seoulful Winter | 해치&소울프렌즈\n\n2. DDP 카운트다운\n- 미디어파사드 / 카운트다운ㆍ불꽃쇼\n- 라이브 공연 | 장기하, 힙노시스테라피"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "디키디키",
+        "dist": 54,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/23/3542723_image2_1.jpg",
+        "addr": "서울특별시 중구 을지로 281"
+      },
+      {
+        "name": "동대문역사문화공원",
+        "dist": 251,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/37/3566337_image2_1.jpg",
+        "addr": "서울특별시 중구 을지로 281 (을지로7가)"
+      },
+      {
+        "name": "동대문디자인플라자(DDP)",
+        "dist": 251,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/06/3539606_image2_1.jpg",
+        "addr": "서울특별시 중구 을지로 281 (을지로7가)"
+      },
+      {
+        "name": "흥인지문",
+        "dist": 362,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/81/4126481_image2_1.jpg",
+        "addr": "서울특별시 종로구 종로 288 (종로6가)"
+      },
+      {
+        "name": "광희문",
+        "dist": 412,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/43/4002343_image2_1.jpg",
+        "addr": "서울 중구 광희동2가"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "느티나무설렁탕",
+        "dist": 248,
+        "image": "",
+        "addr": "서울특별시 중구 퇴계로71길 38 (신당동)"
+      },
+      {
+        "name": "해남낙지",
+        "dist": 394,
+        "image": "",
+        "addr": "서울특별시 중구 을지로41길 28 (을지로6가)"
+      },
+      {
+        "name": "동대문본가가마솥설렁탕",
+        "dist": 439,
+        "image": "",
+        "addr": "서울특별시 종로구 종로 299-1"
+      },
+      {
+        "name": "에베레스트커리월드",
+        "dist": 456,
+        "image": "https://tong.visitkorea.or.kr/cms/resource/26/2987926_image2_1.jpg",
+        "addr": "서울특별시 종로구 종로 305"
+      },
+      {
+        "name": "호남집",
+        "dist": 470,
+        "image": "",
+        "addr": "서울특별시 종로구 종로40가길 5"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "동대문역사문화공원(DDP)",
+        "lines": [
+          "2호선",
+          "4호선"
+        ],
+        "dist": 314,
+        "walkMin": 5
+      },
+      "stops": [
+        {
+          "name": "동대문역사문화공원동문",
+          "dist": 105,
+          "walkMin": 2
+        },
+        {
+          "name": "동대문디자인플라자DDP",
+          "dist": 150,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "동대문",
+          "se": "공영",
+          "type": "노외",
+          "cap": 1092,
+          "fee": "기본 5분 360원 · 추가 5분 360원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-2254-4901",
+          "dist": 152,
+          "walkMin": 2
+        },
+        {
+          "name": "DDP동측(양쪽)",
+          "se": "공영",
+          "type": "노상",
+          "cap": 20,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-2290-6437",
+          "dist": 138,
+          "walkMin": 2
+        },
+        {
+          "name": "청계6(신평화)",
+          "se": "공영",
+          "type": "노상",
+          "cap": 7,
+          "fee": "기본 5분 450원 · 추가 5분 450원",
+          "hours": "09:00~01:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 173,
+          "walkMin": 3
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "2433596",
+    "name": "왕가의 산책",
+    "startDate": "20260105",
+    "endDate": "20261231",
+    "address": "인천광역시 영종구 공항로 272 (운서동)",
+    "lat": "37.458350712273",
+    "lng": "126.427699293474",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/76/4029576_image2_1.jpg",
+    "overview": "인천국제공항에서 출국 전 만날 수 있는 전통문화행사인 왕가의 산책은 조선시대 궁중생활을 재현하는 행사이다. 제1여객터미널에서는 왕과 왕비가 궁궐을 산책하는 모습이 재현된다. 제2여객터미널에서는 조선 후기 무과 전시장에 거둥 왕과 무관의 행렬이 재현된다. 행사 종료 후 궁중 복식 및 의장물을 착용한 출연자들과 함께 기념사진을 찍을 수 있어 색다른 경험을 할 수 있다. \n조선시대의 생활을 눈앞에서 직접 관람할 수 있어 특별한 재미를 선사하며 공항에서 진행되는 행사로 공항 방문객들에게 볼거리를 제공한다. 가족들과 함께 관람하기에도 좋은 행사이다.",
+    "tel": "032-743-0468",
+    "homepage": "https://www.kh.or.kr/",
+    "eventplace": "인천국제공항",
+    "playtime": "- 제1여객터미널 11:00~11:30 / 14:00~14:30- 제2여객터미널 일요일~화요일 11:00~11:30 / 14:00~14:30- 제2여객터미널 수요일~목요일 13:00~13:30 / 14:00~14:30",
+    "usefee": "무료",
+    "sponsor": "국가유산청",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/54/4025154_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/72/4029572_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/73/4029573_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/74/4029574_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/75/4029575_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "인천국제공항에서 출국 전 만날 수 있는 전통문화행사인 왕가의 산책은 조선시대 궁중생활을 재현하는 행사이다. 제1여객터미널에서는 왕과 왕비가 궁궐을 산책하는 모습이 재현된다. 제2여객터미널에서는 조선 후기 무과 전시장에 거둥 왕과 무관의 행렬이 재현된다. 행사 종료 후 궁중 복식 및 의장물을 착용한 출연자들과 함께 기념사진을 찍을 수 있어 색다른 경험을 할 수 있다. \n조선시대의 생활을 눈앞에서 직접 관람할 수 있어 특별한 재미를 선사하며 공항에서 진행되는 행사로 공항 방문객들에게 볼거리를 제공한다. 가족들과 함께 관람하기에도 좋은 행사이다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 기간 : 2026/1/5~2026/12/31\n- 장소 : 인천국제공항 제1여객터미널 출국장 면세구역\n- 주요 프로그램 : 왕과 왕비가 궁궐을 산책하는 모습 재현\n(11:00 16번게이트 → 한국전통문화센터 동관 / 14:00 14번 게이트 → 한국전통문화센터 서관)\n\n- 기간 : 2026/1/5~2026/12/31\n- 장소 : 인천국제공항 제2여객터미널 출국장 면세구역 한국 전통문화센터 동관 일대\n- 주요 프로그램 : 조선시대 후기 무과 전시장에 거둥한 무관의 행렬 재현"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "인천국제공항 제2여객터미널",
+        "dist": 2244,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/46/3396046_image2_1.JPG",
+        "addr": "인천광역시 영종구 제2터미널대로 446"
+      },
+      {
+        "name": "국가유산 방문 캠페인 인천공항 홍보관",
+        "dist": 2476,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/07/3432207_image2_1.jpg",
+        "addr": "인천광역시 영종구 공항로 271 (운서동)"
+      },
+      {
+        "name": "파라다이스시티",
+        "dist": 3217,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/18/3545818_image2_1.jpg",
+        "addr": "인천광역시 영종구 영종해안남로321번길 186 (운서동)"
+      },
+      {
+        "name": "파라다이스시티 원더박스",
+        "dist": 3414,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/64/3096364_image2_1.jpg",
+        "addr": "인천광역시 영종구 영종해안남로321번길 186"
+      },
+      {
+        "name": "거잠포해변",
+        "dist": 4025,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/29/2661929_image2_1.JPG",
+        "addr": "인천광역시 영종구 잠진도길 11"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "어부의집",
+        "dist": 1377,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/83/2786483_image2_1.jpg",
+        "addr": "인천광역시 영종구 남북로142번길 2"
+      },
+      {
+        "name": "스타파이브 카페",
+        "dist": 2115,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/73/2839573_image2_1.jpg",
+        "addr": "인천광역시 영종구 공항서로 133-1 (덕교동)"
+      },
+      {
+        "name": "카페 림",
+        "dist": 2359,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/03/2875703_image2_1.jpg",
+        "addr": "인천광역시 영종구 마시란로170번길 45-1 (덕교동)"
+      },
+      {
+        "name": "여인천하조개구이",
+        "dist": 2755,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/26/2845126_image2_1.jpg",
+        "addr": "인천광역시 영종구 마시란로 227 (덕교동)"
+      },
+      {
+        "name": "마시랑카페",
+        "dist": 2778,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/24/2834124_image2_1.jpg",
+        "addr": "인천광역시 영종구 마시란로 163 (덕교동)"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "인천공항2터미널",
+        "lines": [
+          "인천국제공항선"
+        ],
+        "dist": 1252,
+        "walkMin": 19
+      }
+    }
+  },
+  {
+    "contentid": "2789700",
+    "name": "운정호수공원 불꽃축제",
+    "startDate": "20261031",
+    "endDate": "20261231",
+    "address": "경기도 파주시 소리천로 67 (와동동)",
+    "lat": "37.7187295030",
+    "lng": "126.7632829018",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/81/3566581_image2_1.jpg",
+    "overview": "운정호수공원 불꽃축제는 2017년 주민들의 손으로 시작된 축제로, 코로나19 팬데믹 기간을 제외하고 매년 가을 파주의 밤을 밝혀온 지역 대표 축제이다. 2026년 제8회를 맞이한 올해 축제의 주제는 ‘다시, 빛’이며, 10월 31일 운정호수공원 일대에서 개최된다. 축제 당일 오후 2시부터 오후 6시 30분까지 거리예술 공연과 체험부스가 운영되며, 오후 7시 30분에는 점등식과 불꽃쇼가 진행된다. 불꽃쇼와 함께 소리천을 중심으로 특별한 불새 연출을 선보일 예정이다. 또한 축제 당일부터 12월 31일까지 불빛정원을 운영하여 가을부터 연말까지 빛을 활용한 경관을 선보인다. 운정호수공원 불꽃축제는 파주시가 주최하고 파주문화재단이 주관하는 행사이다.",
+    "tel": "031-950-8433",
+    "homepage": "https://www.pajucf.or.kr/business/02_3_view.php?no=182&page=1",
+    "eventplace": "운정호수공원 일대",
+    "playtime": "14:00~22:00",
+    "usefee": "무료",
+    "sponsor": "파주시",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/74/3566574_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/75/3566575_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/76/3566576_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/77/3566577_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/78/3566578_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/79/3566579_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/82/3566582_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/83/3566583_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "운정호수공원 불꽃축제는 2017년 주민들의 손으로 시작된 축제로, 코로나19 팬데믹 기간을 제외하고 매년 가을 파주의 밤을 밝혀온 지역 대표 축제이다. 2026년 제8회를 맞이한 올해 축제의 주제는 ‘다시, 빛’이며, 10월 31일 운정호수공원 일대에서 개최된다. 축제 당일 오후 2시부터 오후 6시 30분까지 거리예술 공연과 체험부스가 운영되며, 오후 7시 30분에는 점등식과 불꽃쇼가 진행된다. 불꽃쇼와 함께 소리천을 중심으로 특별한 불새 연출을 선보일 예정이다. 또한 축제 당일부터 12월 31일까지 불빛정원을 운영하여 가을부터 연말까지 빛을 활용한 경관을 선보인다. 운정호수공원 불꽃축제는 파주시가 주최하고 파주문화재단이 주관하는 행사이다."
+      },
+      {
+        "name": "행사내용",
+        "text": "1. 개막식 및 점등 세레모니: 18:50~19:30\n2. 불꽃쇼: 19:30~19:50\n3. 거리예술 공연: 14:00~18:30\n4. 체험부스 운영: 14:00~17:50\n5. 불빛정원 운영기간:  2026. 10. 31.(토) ~ 12. 31.(목) 매일 가로등 점등"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "운정호수공원",
+        "dist": 322,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/99/2764499_image2_1.JPG",
+        "addr": "경기도 파주시 경의로 1151 (와동동)"
+      },
+      {
+        "name": "새암공원",
+        "dist": 1761,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/29/3536729_image2_1.jpg",
+        "addr": "경기도 파주시 야당동"
+      },
+      {
+        "name": "운정체육공원",
+        "dist": 2209,
+        "image": "",
+        "addr": "경기도 파주시 가람로150번길 41-33 (와동동)"
+      },
+      {
+        "name": "일산 어린이천문대",
+        "dist": 3202,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/15/3527715_image2_1.jpg",
+        "addr": "경기도 고양시 일산동구 중산로 306-176 (성석동)"
+      },
+      {
+        "name": "교하향교",
+        "dist": 3638,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/07/3536707_image2_1.jpg",
+        "addr": "경기도 파주시 쇠재로 91"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "회싸나이 운정역점",
+        "dist": 547,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/20/2859720_image2_1.JPG",
+        "addr": "경기도 파주시 운정1길 84 (야당동)"
+      },
+      {
+        "name": "초담추어탕",
+        "dist": 655,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/53/2859753_image2_1.JPG",
+        "addr": "경기도 파주시 와석순환로 511 (와동동)"
+      },
+      {
+        "name": "샹배베이커리",
+        "dist": 904,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/47/2786847_image2_1.png",
+        "addr": "경기도 파주시 가온로 284"
+      },
+      {
+        "name": "심슨더스파이스",
+        "dist": 1143,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/96/2862196_image2_1.JPG",
+        "addr": "경기도 파주시 운정벌판길 24-22 (상지석동)"
+      },
+      {
+        "name": "내사랑동까스",
+        "dist": 1302,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/83/2746683_image2_1.jpg",
+        "addr": "경기도 파주시 송학말길 65 (야당동)"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "야당역",
+        "lines": [
+          "경의중앙선"
+        ],
+        "dist": 683,
+        "walkMin": 10
+      },
+      "stops": [
+        {
+          "name": "태종더클래스",
+          "dist": 210,
+          "walkMin": 3
+        },
+        {
+          "name": "운정호수교차로",
+          "dist": 242,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "운정호수공원",
+          "se": "공영",
+          "type": "노외",
+          "cap": 253,
+          "fee": "기본 30분 500원 · 추가 10분 200원 · 1일 8,000원",
+          "hours": "09:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-909-6305",
+          "dist": 318,
+          "walkMin": 5
+        },
+        {
+          "name": "야당역 환승",
+          "se": "공영",
+          "type": "노외",
+          "cap": 302,
+          "fee": "기본 30분 600원 · 추가 10분 250원 · 1일 9,000원",
+          "hours": "09:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-909-6305",
+          "dist": 546,
+          "walkMin": 8
+        },
+        {
+          "name": "운정역 환승",
+          "se": "공영",
+          "type": "노외",
+          "cap": 384,
+          "fee": "기본 30분 600원 · 추가 10분 250원 · 1일 9,000원",
+          "hours": "09:00~22:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "031-909-6305",
+          "dist": 870,
+          "walkMin": 13
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "2785797",
+    "name": "청계천의 빛",
+    "startDate": "20261211",
+    "endDate": "20261231",
+    "address": "서울특별시 중구 태평로 1가 1",
+    "lat": "37.5690771533",
+    "lng": "126.9775992390",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image2_1.jpg",
+    "overview": "2015년 서울의 겨울밤을 처음 밝힌 '청계천의 빛'이 열두 번째 겨울을 맞아 12월 11일부터 31일까지 21일간 서울 청계광장에서 펼쳐진다. 올해는 '내일을 밝히는 꿈(Light Up Tomorrow)'을 주제로, 시민들의 꿈과 희망을 빛으로 이야기하는 스토리텔링형 축제로 새롭게 선보인다. 매년 많은 사랑을 받아온 이색 트리와 포토존, 꿈빛기차(꼬마기차) 탑승 체험에 더해, 올해는 발달장애 어린이 작가들이 그린 꿈 그림과 시민들이 보내온 꿈 메시지를 담은 영상을 대형 전광판으로 상영한다. 축제는 매일 오후 6시부터 10시까지 청계광장을 밝히며, 누구나 무료로 관람할 수 있다.",
+    "tel": "02-904-1159",
+    "homepage": "http://www.seoulcl.kr/main/index.html",
+    "eventplace": "서울특별시 중구 청계천 청계광장 일대",
+    "playtime": "18:00~22:00",
+    "usefee": "무료",
+    "sponsor": "경향신문사",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/74/4152174_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/75/4152175_image2_1.png",
+      "https://tong.visitkorea.or.kr/cms/resource/73/4152173_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/71/4152171_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/72/4152172_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/69/4152169_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/68/4152168_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "2015년 서울의 겨울밤을 처음 밝힌 '청계천의 빛'이 열두 번째 겨울을 맞아 12월 11일부터 31일까지 21일간 서울 청계광장에서 펼쳐진다. 올해는 '내일을 밝히는 꿈(Light Up Tomorrow)'을 주제로, 시민들의 꿈과 희망을 빛으로 이야기하는 스토리텔링형 축제로 새롭게 선보인다. 매년 많은 사랑을 받아온 이색 트리와 포토존, 꿈빛기차(꼬마기차) 탑승 체험에 더해, 올해는 발달장애 어린이 작가들이 그린 꿈 그림과 시민들이 보내온 꿈 메시지를 담은 영상을 대형 전광판으로 상영한다. 축제는 매일 오후 6시부터 10시까지 청계광장을 밝히며, 누구나 무료로 관람할 수 있다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 첫번째 빛  The First Glow : 점등식 26. 12. 12 \n- 꿈빛 광장 Dreamlight Square : 대형 트리 및 LED 조형물, 포토존 전시 \n- 꿈빛 기차 Dreamlight Train : 꼬마기차 탑승체험 프로그램 \n- 빛나는 나의 꿈 Shining Dreams : 시민들의 꿈과 소망이 담긴 메시지 상영 \n- 꿈을 그리는 캔버스 Dream Canvas : 발달장애 어린이 작가들의 '꿈' 과 '빛'을 주제로 한 미술작품 상영"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "경성 부민관 폭탄 의거지",
+        "dist": 183,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/3077530_image2_1.JPG",
+        "addr": "서울특별시 중구 세종대로 125 (태평로1가)"
+      },
+      {
+        "name": "보성사터",
+        "dist": 711,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/61/3518361_image2_1.jpg",
+        "addr": "서울특별시 종로구 우정국로 55 (견지동)"
+      },
+      {
+        "name": "북촌한옥마을 감고당길",
+        "dist": 1074,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/06/2945806_image2_1.jpg",
+        "addr": "서울특별시 종로구 송현동"
+      },
+      {
+        "name": "익선동 한옥거리",
+        "dist": 1231,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/22/2947522_image2_1.jpg",
+        "addr": ""
+      },
+      {
+        "name": "백인제가옥",
+        "dist": 1392,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/92/3096392_image2_1.jpg",
+        "addr": "서울특별시 종로구 북촌로7길 16 (가회동)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "디라이프스타일키친 광화문점",
+        "dist": 89,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/04/2853904_image2_1.jpg",
+        "addr": "서울특별시 중구 세종대로 136 파이낸스빌딩"
+      },
+      {
+        "name": "붓처스컷 광화문점",
+        "dist": 89,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/80/2853980_image2_1.jpg",
+        "addr": "서울특별시 중구 세종대로 136 (태평로1가)"
+      },
+      {
+        "name": "오양회참치",
+        "dist": 179,
+        "image": "",
+        "addr": "서울특별시 중구 세종대로21길 49 (태평로1가)"
+      },
+      {
+        "name": "동해도 광화문",
+        "dist": 188,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/32/2789532_image2_1.jpg",
+        "addr": "서울특별시 중구 무교로 28 (무교동)"
+      },
+      {
+        "name": "낙동강",
+        "dist": 255,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/20/2789520_image2_1.jpg",
+        "addr": "서울특별시 중구 을지로1길 34 (다동)"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "광화문(세종문화회관)",
+        "lines": [
+          "5호선"
+        ],
+        "dist": 300,
+        "walkMin": 4
+      },
+      "stops": [
+        {
+          "name": "청계광장",
+          "dist": 54,
+          "walkMin": 1
+        },
+        {
+          "name": "광화문",
+          "dist": 64,
+          "walkMin": 1
+        }
+      ],
+      "parking": [
+        {
+          "name": "뉴국제호텔앞 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 19,
+          "fee": "기본 5분 600원 · 추가 5분 600원",
+          "hours": "08:00~22:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 130,
+          "walkMin": 2
+        },
+        {
+          "name": "서울글로벌센터",
+          "se": "공영",
+          "type": "노외",
+          "cap": 44,
+          "fee": "기본 5분 700원 · 추가 5분 700원",
+          "hours": "09:00~18:00",
+          "days": "평일",
+          "tel": "02-720-9862",
+          "dist": 352,
+          "walkMin": 5
+        },
+        {
+          "name": "다동쉼터 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 7,
+          "fee": "기본 5분 500원 · 추가 5분 600원",
+          "hours": "09:00~20:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 242,
+          "walkMin": 4
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "4082595",
+    "name": "팔색찬란",
+    "startDate": "20260604",
+    "endDate": "20261231",
+    "address": "서울특별시 종로구 효자로13길 45 (효자동)",
+    "lat": "37.5825448754",
+    "lng": "126.9730592833",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/70/4082670_image2_1.png",
+    "overview": "문화체육관광부는 이달부터 12월까지 청와대 사랑채 1층에서 특별전 '팔색찬란 : K로 가득한 지역'을 개최한다. 이번 전시는 '우리가 이야기하는 케이(K)의 뿌리는 무엇인가?'라는 질문에서 출발한다. 한국의 역사와 문화예술, 지역 고유의 문화자산이 K-콘텐츠로 이어지고 확장되는 과정을 지역 콘텐츠 전시와 미디어아트를 통해 입체적으로 선보인다. 특히 대한민국의 다양한 지역에 축적된 문화적 자산이 오늘날 K-컬처의 기반이 됐음을 조명하는 데 초점을 맞췄다.",
+    "tel": "02-723-0300",
+    "homepage": "https://cwdsarangchae.kr",
+    "eventplace": "청와대 사랑채 1층",
+    "playtime": "- 09:00~18:00※ 매주 화요일 휴관",
+    "usefee": "무료",
+    "sponsor": "문화체육관광부",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/66/4082666_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/67/4082667_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/68/4082668_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/69/4082669_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "문화체육관광부는 이달부터 12월까지 청와대 사랑채 1층에서 특별전 '팔색찬란 : K로 가득한 지역'을 개최한다. 이번 전시는 '우리가 이야기하는 케이(K)의 뿌리는 무엇인가?'라는 질문에서 출발한다. 한국의 역사와 문화예술, 지역 고유의 문화자산이 K-콘텐츠로 이어지고 확장되는 과정을 지역 콘텐츠 전시와 미디어아트를 통해 입체적으로 선보인다. 특히 대한민국의 다양한 지역에 축적된 문화적 자산이 오늘날 K-컬처의 기반이 됐음을 조명하는 데 초점을 맞췄다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 주요 프로그램 : 상설전시 / 기획전시 / 공연\n\n1. 상설전시 2026.06.04.~2026.12.31\n2. 기획전시 2026.07.15.~2026.12.31.\n3. 공연 매주 수요일 12:10"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "무궁화동산",
+        "dist": 211,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/24/3399924_image2_1.JPG",
+        "addr": "서울특별시 종로구 궁정동 55-5"
+      },
+      {
+        "name": "상촌재",
+        "dist": 302,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/04/3056504_image2_1.jpg",
+        "addr": "서울특별시 종로구 자하문로17길 12-11 (옥인동)"
+      },
+      {
+        "name": "필운동 홍건익 가옥",
+        "dist": 628,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/50/3535950_image2_1.jpg",
+        "addr": "서울특별시 종로구 필운대로1길 14-4"
+      },
+      {
+        "name": "윤동주 하숙집 터",
+        "dist": 665,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/61/3536361_image2_1.jpg",
+        "addr": "서울특별시 종로구 옥인길 57"
+      },
+      {
+        "name": "세종마을 음식문화거리",
+        "dist": 686,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/62/3535062_image2_1.jpg",
+        "addr": "서울특별시 종로구 자하문로1길 24 (체부동)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "아키비스트 서촌",
+        "dist": 44,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/47/2848047_image2_1.jpg",
+        "addr": "서울특별시 종로구 효자로13길 52 (효자동)"
+      },
+      {
+        "name": "까델루뽀",
+        "dist": 173,
+        "image": "",
+        "addr": "서울특별시 종로구 자하문로16길 5-5"
+      },
+      {
+        "name": "마지",
+        "dist": 584,
+        "image": "",
+        "addr": "서울특별시 종로구 자하문로5길 19"
+      },
+      {
+        "name": "스태픽스",
+        "dist": 741,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/84/2790084_image2_1.jpg",
+        "addr": "서울특별시 종로구 사직로9길 22 (필운동)"
+      },
+      {
+        "name": "내자상회",
+        "dist": 777,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/97/2716897_image2_1.jpg",
+        "addr": "서울특별시 종로구 사직로10길 3"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "경복궁(정부서울청사)",
+        "lines": [
+          "3호선"
+        ],
+        "dist": 746,
+        "walkMin": 11
+      },
+      "stops": [
+        {
+          "name": "청와대",
+          "dist": 64,
+          "walkMin": 1
+        },
+        {
+          "name": "효자동",
+          "dist": 223,
+          "walkMin": 3
+        }
+      ],
+      "parking": [
+        {
+          "name": "세종로",
+          "se": "공영",
+          "type": "노외",
+          "cap": 1260,
+          "fee": "기본 5분 430원 · 추가 5분 430원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-2290-6567",
+          "dist": 1049,
+          "walkMin": 16
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "3481597",
+    "name": "페인터즈",
+    "startDate": "20221101",
+    "endDate": "20261231",
+    "address": "서울특별시 중구 정동길 3 (정동)",
+    "lat": "37.5681732680976",
+    "lng": "126.969976113229",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/01/4060301_image2_1.png",
+    "overview": "페인터즈는 관객과 소통하는 주요 매개가 춤과 연기, 미술이라는 점에서 독창성을 가지고 있다. 여기에 새로운 영상 기법인 프로젝션 맵핑까지 더해져 관객에게 다채로운 시각 경험을 선사한다. 무대에서 선보이는 주요 장면으로는 빛으로 조각하는 라이트 카빙, 4개의 화판에 담아내는 액션페인팅, 반전의 묘미가 돋보이는 더스트 드로잉, 놀라운 속도로 그려나가는 스피드 드로잉,물 위에 그려지는 마블링, 빛으로 담아내는 야광드로잉 등이 있다.",
+    "tel": "02-766-7848",
+    "homepage": "https://www.thepainters.co.kr/",
+    "eventplace": "페인터즈 광화문 전용관",
+    "playtime": "14:00 / 17:00 / 20:00※ 공연 스케줄은 기획사 사정에 의해 변경 가능성 있음",
+    "usefee": "- VIP석 70,000원- R석 60,000원- S석 50,000원",
+    "sponsor": "㈜펜타토닉",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/02/4060302_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/03/4060303_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/04/4060304_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/05/4060305_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/06/4060306_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/07/4060307_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "페인터즈는 관객과 소통하는 주요 매개가 춤과 연기, 미술이라는 점에서 독창성을 가지고 있다. 여기에 새로운 영상 기법인 프로젝션 맵핑까지 더해져 관객에게 다채로운 시각 경험을 선사한다. 무대에서 선보이는 주요 장면으로는 빛으로 조각하는 라이트 카빙, 4개의 화판에 담아내는 액션페인팅, 반전의 묘미가 돋보이는 더스트 드로잉, 놀라운 속도로 그려나가는 스피드 드로잉,물 위에 그려지는 마블링, 빛으로 담아내는 야광드로잉 등이 있다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 주요 프로그램 : 라이브 드로잉 / K-POP 퍼포먼스 / 미디어 아트 융합 작품 공연 등"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "서울 경교장",
+        "dist": 122,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/70/3081470_image2_1.jpeg",
+        "addr": "서울특별시 종로구 새문안로 29 (평동)"
+      },
+      {
+        "name": "경희궁 흥화문",
+        "dist": 204,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/55/3384855_image2_1.JPG",
+        "addr": "서울특별시 종로구 새문안로 55 (신문로2가)"
+      },
+      {
+        "name": "경희궁공원",
+        "dist": 204,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/98/3531398_image2_1.jpg",
+        "addr": "서울특별시 종로구 새문안로 55 (신문로2가)"
+      },
+      {
+        "name": "중명전",
+        "dist": 276,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/97/3578397_image2_1.jpg",
+        "addr": "서울특별시 중구 정동길 41-11 (정동)"
+      },
+      {
+        "name": "덕수궁 돌담길",
+        "dist": 495,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/50/2658350_image2_1.jpg",
+        "addr": "서울특별시 중구 세종대로 지하 101"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "라운드앤드",
+        "dist": 314,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/64/3427964_image2_1.jpg",
+        "addr": "서울특별시 중구 정동길 35 (정동)"
+      },
+      {
+        "name": "오양회참치",
+        "dist": 506,
+        "image": "",
+        "addr": "서울특별시 중구 세종대로21길 49 (태평로1가)"
+      },
+      {
+        "name": "청송옥",
+        "dist": 579,
+        "image": "",
+        "addr": "서울특별시 중구 서소문로11길 14"
+      },
+      {
+        "name": "뽐모도로",
+        "dist": 601,
+        "image": "",
+        "addr": "서울특별시 종로구 새문안로9길 19-1"
+      },
+      {
+        "name": "일품당프리미엄",
+        "dist": 624,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/57/2544557_image2_1.bmp",
+        "addr": "서울특별시 종로구 새문안로5가길 7"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "서대문",
+        "lines": [
+          "5호선"
+        ],
+        "dist": 394,
+        "walkMin": 6
+      },
+      "stops": [
+        {
+          "name": "서울역사박물관.경희궁앞(중)",
+          "dist": 104,
+          "walkMin": 2
+        },
+        {
+          "name": "서울역사박물관.경희궁앞",
+          "dist": 113,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "이화여고앞 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 13,
+          "fee": "기본 5분 250원 · 추가 5분 250원",
+          "hours": "09:00~20:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 290,
+          "walkMin": 4
+        },
+        {
+          "name": "충현동 제1공영",
+          "se": "공영",
+          "type": "노외",
+          "cap": 63,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "10:00~19:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-360-8542",
+          "dist": 596,
+          "walkMin": 9
+        },
+        {
+          "name": "미근동 공영",
+          "se": "공영",
+          "type": "노외",
+          "cap": 27,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-360-8542",
+          "dist": 681,
+          "walkMin": 10
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "3432658",
+    "name": "함평 겨울빛축제",
+    "startDate": "20261218",
+    "endDate": "20261231",
+    "address": "전남광주통합특별시 함평군 함평읍 곤재로 27",
+    "lat": "35.0561887483",
+    "lng": "126.5199494216",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg",
+    "overview": "2026 함평 겨울빛축제는 ‘함평의 밤, 빛의 향연!’을 주제로 2026년 12월 18일부터 31일까지 14일간 함평군 함평엑스포공원과 함평읍 시가지 일원에서 개최되는 겨울 야간축제이다.  \n\n올해로 3회째를 맞는 겨울빛축제는 기존 함평엑스포공원 중심의 축제 공간을 함평읍 시가지까지 확대하고, 야간경관과 공연, 체험 등 다양한 프로그램으로 구성된다.  \n\n함평엑스포공원 중앙광장에는 ‘빛의 신화동산’을 조성하고, 잔디광장에는 대형 크리스마스트리와 빛 조형물이 어우러진 ‘빛의 정원’을 선보인다. 또한 대형 큐브형 LED를 활용한 입체형 미디어아트 전시로 새로운 야간 볼거리를 마련한다.  \n\n함평읍 시가지에는 빛의 관문과 포토존으로 꾸며진 ‘빛의 거리’를 조성하고, 거리 퍼레이드와 특설무대 공연을 운영한다. 이와 함께 소원배 띄우기, 클래식카 전시, 겨울 감성 체험 등 가족과 연인이 함께 즐길 수 있는 참여형 프로그램을 마련한다.  \n\n축제 운영시간은 오후 4시부터 9시까지이며, 야간경관은 2027년 1월 17일까지 유지된다.",
+    "tel": "061-320-2247",
+    "homepage": "https://www.hpftf.or.kr/contentsView.do?pageId=www257",
+    "eventplace": "함평엑스포공원 및 읍 시가지 일원",
+    "playtime": "16:00 ~ 21:00",
+    "usefee": "무료",
+    "sponsor": "함평군",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/54/4159154_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/55/4159155_image2_1.png",
+      "https://tong.visitkorea.or.kr/cms/resource/53/4159153_image2_1.JPG",
+      "https://tong.visitkorea.or.kr/cms/resource/52/4159152_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/10/4010710_image2_1.JPG",
+      "https://tong.visitkorea.or.kr/cms/resource/09/4010709_image2_1.JPG",
+      "https://tong.visitkorea.or.kr/cms/resource/08/4010708_image2_1.JPG",
+      "https://tong.visitkorea.or.kr/cms/resource/07/4010707_image2_1.JPG"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "2026 함평 겨울빛축제는 ‘함평의 밤, 빛의 향연!’을 주제로 2026년 12월 18일부터 31일까지 14일간 함평군 함평엑스포공원과 함평읍 시가지 일원에서 개최되는 겨울 야간축제이다.  \n\n올해로 3회째를 맞는 겨울빛축제는 기존 함평엑스포공원 중심의 축제 공간을 함평읍 시가지까지 확대하고, 야간경관과 공연, 체험 등 다양한 프로그램으로 구성된다.  \n\n함평엑스포공원 중앙광장에는 ‘빛의 신화동산’을 조성하고, 잔디광장에는 대형 크리스마스트리와 빛 조형물이 어우러진 ‘빛의 정원’을 선보인다. 또한 대형 큐브형 LED를 활용한 입체형 미디어아트 전시로 새로운 야간 볼거리를 마련한다.  \n\n함평읍 시가지에는 빛의 관문과 포토존으로 꾸며진 ‘빛의 거리’를 조성하고, 거리 퍼레이드와 특설무대 공연을 운영한다. 이와 함께 소원배 띄우기, 클래식카 전시, 겨울 감성 체험 등 가족과 연인이 함께 즐길 수 있는 참여형 프로그램을 마련한다.  \n\n축제 운영시간은 오후 4시부터 9시까지이며, 야간경관은 2027년 1월 17일까지 유지된다."
+      },
+      {
+        "name": "행사내용",
+        "text": "1. 메인프로그램 \n- 빛의 신화동산 : 중앙광장 대형 빛 조형물 및 테마형 야간경관 전시 \n- 빛의 정원 : 대형 크리스마스트리와 다양한 빛 조형물 전시 \n- 미디어아트 전시 : 대형 큐브형 LED를 활용한 이이남 작가 작품 전시 \n- 빛의 거리 : 함평읍 시가지 빛의 관문, 포토존 및 야간경관 조성 \n- 거리 퍼레이드 : 캐릭터와 퍼포머가 함께하는 거리 행진 및 공연 \n- 특별공연 : 개막 축하공연, 크리스마스 특별공연, 송년페스타 등  \n\n2. 부대프로그램 \n- 황박이 소원배 띄우기 체험 \n- 클래식카 전시 및 포토존 운영 \n- 불멍존 및 겨울 간식 체험 \n- 산타복 입기 체험 \n- EDM 공연 및 버스킹 \n- VR체험장 및 전시관 운영  \n\n3. 기타(먹거리 및 판매) \n- 겨울 간식 및 먹거리 판매부스 \n- 푸드트럭 및 편의시설 운영 \n- 함평군 농특산물 판매장 \n- 축제 캐릭터 기념품 및 팝업스토어 운영"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "함평 고막천 석교",
+        "dist": 7333,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/18/3080318_image2_1.jpg",
+        "addr": "전남광주통합특별시 함평군 학교면 고막리 629"
+      },
+      {
+        "name": "석관정 나루터",
+        "dist": 9653,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/49/3534149_image2_1.jpg",
+        "addr": "전남광주통합특별시 나주시 다시면 동당리 845"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "장안식당",
+        "dist": 668,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/96/2872996_image2_1.jpg",
+        "addr": "전남광주통합특별시 함평군 함평천우길 54  "
+      },
+      {
+        "name": "키친205",
+        "dist": 690,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/83/2798083_image2_1.JPG",
+        "addr": "전남광주통합특별시 함평군 함평읍 함평천우길 52"
+      },
+      {
+        "name": "목포식당",
+        "dist": 928,
+        "image": "",
+        "addr": "전남광주통합특별시 함평군 함평읍 시장길 32"
+      },
+      {
+        "name": "화랑식당",
+        "dist": 973,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/89/2798089_image2_1.JPG",
+        "addr": "전남광주통합특별시 함평군 함평읍 시장길 96"
+      },
+      {
+        "name": "전원일기",
+        "dist": 9291,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/18/2867218_image2_1.jpg",
+        "addr": "전남광주통합특별시 함평군 학동로 1398-14  "
+      }
+    ],
+    "transit": {
+      "stops": [
+        {
+          "name": "함평여고",
+          "dist": 156,
+          "walkMin": 2
+        },
+        {
+          "name": "함평중학교",
+          "dist": 465,
+          "walkMin": 7
+        }
+      ],
+      "parking": [
+        {
+          "name": "엑스포공원주제관",
+          "se": "공영",
+          "type": "부설",
+          "cap": 200,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "061-320-2204",
+          "dist": 325,
+          "walkMin": 5
+        },
+        {
+          "name": "엑스포공원황소주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 485,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "061-320-2204",
+          "dist": 371,
+          "walkMin": 6
+        },
+        {
+          "name": "화양근린공원주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 50,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "061-320-1754",
+          "dist": 539,
+          "walkMin": 8
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "2720203",
+    "name": "2026 서울거리공연 구석구석라이브",
+    "startDate": "20260501",
+    "endDate": "20261231",
+    "address": "서울특별시 종로구 세종대로 지하172 (세종로)",
+    "lat": "37.5716228232824",
+    "lng": "126.976787992565",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/74/4060474_image2_1.png",
+    "overview": "2026 서울거리공연 구석구석라이브는 서울 도심 주요 장소에서 진행되는 거리 공연으로 공개 모집으로 선발된 150팀의 아티스트들이 참여하여 오는 11월 말 까지 서울의 다양한 장소에서 운영 예정이다.\n시민들에게는 뜻 밖의 거리에서 마주친 공연으로 문화공연 향유 기회를 확대하고, 참여 공연가에게는 문화예술활동의 공간을 제공하는 뜻 깊은 공연의 장이 될 것이다.",
+    "tel": "02-2088-7218",
+    "homepage": "https://www.instagram.com/seoulbusking/",
+    "eventplace": "서울 전역",
+    "playtime": "공연 별 상이",
+    "usefee": "무료",
+    "sponsor": "서울특별시",
+    "images": [],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "2026 서울거리공연 구석구석라이브는 서울 도심 주요 장소에서 진행되는 거리 공연으로 공개 모집으로 선발된 150팀의 아티스트들이 참여하여 오는 11월 말 까지 서울의 다양한 장소에서 운영 예정이다.\n시민들에게는 뜻 밖의 거리에서 마주친 공연으로 문화공연 향유 기회를 확대하고, 참여 공연가에게는 문화예술활동의 공간을 제공하는 뜻 깊은 공연의 장이 될 것이다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 주요 프로그램 : 서울 주요 도심과 명소에서 진행되는 다양한 거리공연"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "충무공 이순신 동상",
+        "dist": 64,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/45/3590045_image2_1.jpg",
+        "addr": "서울특별시 종로구 세종로"
+      },
+      {
+        "name": "세종대왕 동상",
+        "dist": 148,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/38/3590038_image2_1.jpg",
+        "addr": "서울특별시 종로구 세종로"
+      },
+      {
+        "name": "세종로공원",
+        "dist": 219,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/51/3412051_image2_1.JPG",
+        "addr": "서울특별시 종로구 세종대로 지하189 (세종로)"
+      },
+      {
+        "name": "청계광장",
+        "dist": 282,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/55/3385055_image2_1.JPG",
+        "addr": "서울특별시 중구 태평로1가"
+      },
+      {
+        "name": "K-컬처 스크린(대한민국역사박물관)",
+        "dist": 287,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/06/2987806_image2_1.jpg",
+        "addr": "서울특별시 종로구 세종대로 198 (세종로)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "동경우동",
+        "dist": 99,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/14/2789814_image2_1.jpg",
+        "addr": "서울특별시 종로구 새문안로9길 28 (도렴동)"
+      },
+      {
+        "name": "뽐모도로",
+        "dist": 116,
+        "image": "",
+        "addr": "서울특별시 종로구 새문안로9길 19-1"
+      },
+      {
+        "name": "광화문 세종클럽",
+        "dist": 277,
+        "image": "",
+        "addr": "서울특별시 종로구 새문안로5가길 7 (내수동)"
+      },
+      {
+        "name": "금용문",
+        "dist": 277,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/54/2544554_image2_1.bmp",
+        "addr": "서울특별시 종로구 새문안로5가길 7 (내수동)"
+      },
+      {
+        "name": "일품당프리미엄",
+        "dist": 277,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/57/2544557_image2_1.bmp",
+        "addr": "서울특별시 종로구 새문안로5가길 7"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "광화문(세종문화회관)",
+        "lines": [
+          "5호선"
+        ],
+        "dist": 20,
+        "walkMin": 1
+      },
+      "stops": [
+        {
+          "name": "광화문역2번출구.KT광화문지사",
+          "dist": 95,
+          "walkMin": 1
+        },
+        {
+          "name": "세종문화회관",
+          "dist": 120,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "세종로",
+          "se": "공영",
+          "type": "노외",
+          "cap": 1260,
+          "fee": "기본 5분 430원 · 추가 5분 430원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-2290-6567",
+          "dist": 211,
+          "walkMin": 3
+        },
+        {
+          "name": "서울글로벌센터",
+          "se": "공영",
+          "type": "노외",
+          "cap": 44,
+          "fee": "기본 5분 700원 · 추가 5분 700원",
+          "hours": "09:00~18:00",
+          "days": "평일",
+          "tel": "02-720-9862",
+          "dist": 459,
+          "walkMin": 7
+        },
+        {
+          "name": "뉴국제호텔앞 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 19,
+          "fee": "기본 5분 600원 · 추가 5분 600원",
+          "hours": "08:00~22:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 422,
+          "walkMin": 6
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "4067214",
+    "name": "2026 섬 방문의 해",
+    "startDate": "20260301",
+    "endDate": "20261231",
+    "address": "전남광주통합특별시 여수시 선어시장길 6 (중앙동)",
+    "lat": "34.7395781561546",
+    "lng": "127.736371787128",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/13/4067313_image2_1.jpg",
+    "overview": "2026 섬 방문의 해는 대한민국 섬이 지닌 생태·문화적 자산을 새롭게 조명하고, 대한민국을 세계가 주목하는 섬 관광 강국으로의 도약을 본격화한다. 특히, 2026년은 세계 최초로 섬을 주제로 개최되는 '2026 여수세계섬박람회'와 연계하여 더욱 풍성한 볼거리와 즐길거리를 제공한다. 박람회의 열기를 전국 섬으로 확산시키고, 섬 여행비 지원 프로모션부터 문화 주간 행사 등 2026년 한 해 동안 펼쳐지는 다채로운 프로그램을 통해 섬이 선사하는 진정한 휴식과 새로운 활력을 직접 경험할 수 있다.",
+    "tel": "070-4337-5058",
+    "homepage": "https://www.visitisland.kr",
+    "eventplace": "온라인 행사",
+    "playtime": "행사 별로 상이함",
+    "usefee": "무료",
+    "sponsor": "행정안전부",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/14/4067314_image2_1.JPG",
+      "https://tong.visitkorea.or.kr/cms/resource/15/4067315_image2_1.JPG",
+      "https://tong.visitkorea.or.kr/cms/resource/16/4067316_image2_1.JPG"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "2026 섬 방문의 해는 대한민국 섬이 지닌 생태·문화적 자산을 새롭게 조명하고, 대한민국을 세계가 주목하는 섬 관광 강국으로의 도약을 본격화한다. 특히, 2026년은 세계 최초로 섬을 주제로 개최되는 '2026 여수세계섬박람회'와 연계하여 더욱 풍성한 볼거리와 즐길거리를 제공한다. 박람회의 열기를 전국 섬으로 확산시키고, 섬 여행비 지원 프로모션부터 문화 주간 행사 등 2026년 한 해 동안 펼쳐지는 다채로운 프로그램을 통해 섬이 선사하는 진정한 휴식과 새로운 활력을 직접 경험할 수 있다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 오프라인 프로그램 : 선포식\n- 온라인 프로그램 : 섬 여행비 지원 프로모션 / 찾아가고 싶은 섬 이벤트 / 1인 1섬 이벤트 등"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "이순신광장",
+        "dist": 67,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/07/3351107_image2_1.jpg",
+        "addr": "전남광주통합특별시 여수시 중앙로 74"
+      },
+      {
+        "name": "여수 타루비",
+        "dist": 230,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/71/3027571_image2_1.jpg",
+        "addr": "전남광주통합특별시 여수시 고소3길 13 (고소동)"
+      },
+      {
+        "name": "여수 연안여객선터미널",
+        "dist": 369,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/14/3587414_image2_1.jpg",
+        "addr": "전남광주통합특별시 여수시 여객선터미널길 17 (교동)"
+      },
+      {
+        "name": "여수향교",
+        "dist": 469,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/59/3580359_image2_1.jpg",
+        "addr": "전남광주통합특별시 여수시 군자길 46 (군자동)"
+      },
+      {
+        "name": "여수구항 해양공원",
+        "dist": 469,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/23/3372723_image2_1.JPG",
+        "addr": "전남광주통합특별시 여수시 중앙동"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "유정해장국",
+        "dist": 133,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/10/2871210_image2_1.jpg",
+        "addr": "전남광주통합특별시 여수시 통제영5길 8-1  "
+      },
+      {
+        "name": "아구할미 서대대감",
+        "dist": 144,
+        "image": "",
+        "addr": "전남광주통합특별시 여수시 교동남2길 5"
+      },
+      {
+        "name": "순심원",
+        "dist": 170,
+        "image": "",
+        "addr": "전남광주통합특별시 여수시 교동남1길 5-17"
+      },
+      {
+        "name": "대성식당",
+        "dist": 196,
+        "image": "",
+        "addr": "전남광주통합특별시 여수시 교동남1길 5-9"
+      },
+      {
+        "name": "통만두집",
+        "dist": 198,
+        "image": "",
+        "addr": "전남광주통합특별시 여수시 통제영4길 12 (중앙동)"
+      }
+    ],
+    "transit": {
+      "stops": [
+        {
+          "name": "중앙선어시장",
+          "dist": 65,
+          "walkMin": 1
+        },
+        {
+          "name": "진남관",
+          "dist": 101,
+          "walkMin": 2
+        }
+      ],
+      "parking": [
+        {
+          "name": "이순신광장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 102,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "08:00~20:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 67,
+          "walkMin": 1
+        },
+        {
+          "name": "진남관",
+          "se": "공영",
+          "type": "노외",
+          "cap": 95,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "08:00~20:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 215,
+          "walkMin": 3
+        },
+        {
+          "name": "진남상가",
+          "se": "공영",
+          "type": "노외",
+          "cap": 100,
+          "fee": "유료 (요금 현장 확인)",
+          "hours": "08:00~20:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "",
+          "dist": 241,
+          "walkMin": 4
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "3107059",
+    "name": "2026 숭례문 파수의식",
+    "startDate": "20260101",
+    "endDate": "20261231",
+    "address": "서울특별시 중구 세종대로 40 (남대문로4가)",
+    "lat": "37.55992837962214",
+    "lng": "126.97536090852309",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/99/4001599_image2_1.jpg",
+    "overview": "숭례문을 지키는 '숭례문 파수의식' 은 월요일은 공식 휴무일이며, 월요일 제외 매일 10:00~15:40 운영된다. 파수(把守)란 도성(都城)을 수비하는 것으로 조선시대 중요한 군례의식의 하나이다. 조선시대 도성수비는 가장 중요한 문제였으며, 특히 선조 때 임진왜란과 병자호란 등을 겪으면서 심각한 문제로 대두되었다. 파수의식은 인정과 파루에 도성문을 열고 닫는 도성문 개폐의식과 순라의식 등을 연결하는 조선시대 군례의식으로 중앙군제 중 그 위치와 역할 등을 고려해보면 궁성을 수위하는 것 못지않게 중요한 의식이다. '숭례문 파수의식' 행사 절차는 파수군들이 근무지인 숭례문 앞에 도열, 파루를 알리는 금루관이 등장하며 이후 나각과 나발의 신호가 울린다. 호군의 명령에 따라 파수군은 숭례문 개문의식을 진행한다. 이후 숭례문을 수위하는 파수의식이 시작되며 1대파수군과 2대파수군의 근무교대 후 파수의식을 진행한다. 이후 6회의 교대의식 및 파수의식을 진행하며 이후 호군의 명령에 따라 파수군은 숭례문 폐문의식을 진행한다.",
+    "tel": "02-3789-7402",
+    "homepage": "https://www.royalguard.kr",
+    "eventplace": "숭례문 광장",
+    "playtime": "10:00~15:40",
+    "usefee": "무료",
+    "sponsor": "",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/00/4001600_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/01/4001601_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "숭례문을 지키는 '숭례문 파수의식' 은 월요일은 공식 휴무일이며, 월요일 제외 매일 10:00~15:40 운영된다. 파수(把守)란 도성(都城)을 수비하는 것으로 조선시대 중요한 군례의식의 하나이다. 조선시대 도성수비는 가장 중요한 문제였으며, 특히 선조 때 임진왜란과 병자호란 등을 겪으면서 심각한 문제로 대두되었다. 파수의식은 인정과 파루에 도성문을 열고 닫는 도성문 개폐의식과 순라의식 등을 연결하는 조선시대 군례의식으로 중앙군제 중 그 위치와 역할 등을 고려해보면 궁성을 수위하는 것 못지않게 중요한 의식이다. '숭례문 파수의식' 행사 절차는 파수군들이 근무지인 숭례문 앞에 도열, 파루를 알리는 금루관이 등장하며 이후 나각과 나발의 신호가 울린다. 호군의 명령에 따라 파수군은 숭례문 개문의식을 진행한다. 이후 숭례문을 수위하는 파수의식이 시작되며 1대파수군과 2대파수군의 근무교대 후 파수의식을 진행한다. 이후 6회의 교대의식 및 파수의식을 진행하며 이후 호군의 명령에 따라 파수군은 숭례문 폐문의식을 진행한다."
+      },
+      {
+        "name": "행사내용",
+        "text": "- 주요 프로그램 : 숭례문 파수의식\n- 부대 행사 및 프로그램 : 숭례문 파수군들의 순라의식 / 숭례문 개폐의식 / 원데이!순라군 등"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "명동 남대문 북창동 다동무교동 관광특구",
+        "dist": 7,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/42/3077642_image2_1.JPG",
+        "addr": "서울특별시 중구 세종대로 40"
+      },
+      {
+        "name": "숭례문",
+        "dist": 8,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/39/2612539_image2_1.jpg",
+        "addr": "서울특별시 중구 세종대로 40"
+      },
+      {
+        "name": "남대문 갈치조림골목",
+        "dist": 142,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/35/3082835_image2_1.png",
+        "addr": "서울특별시 중구 남대문시장길 16-17 (남창동)"
+      },
+      {
+        "name": "이충순 자결 터",
+        "dist": 429,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/13/3385013_image2_1.JPG",
+        "addr": "서울특별시 중구 서소문로 88 (순화동)"
+      },
+      {
+        "name": "서소문역사공원",
+        "dist": 534,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/82/3384982_image2_1.JPG",
+        "addr": "서울특별시 중구 칠패로 5 (의주로2가)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "호남식당",
+        "dist": 144,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/59/687759_image2_1.jpg",
+        "addr": "서울특별시 중구 남대문시장길 18-6"
+      },
+      {
+        "name": "은호식당",
+        "dist": 182,
+        "image": "",
+        "addr": "서울특별시 중구 남대문시장4길 28-4 (남창동)"
+      },
+      {
+        "name": "진주회관",
+        "dist": 277,
+        "image": "",
+        "addr": "서울특별시 중구 세종대로11길 26 (서소문동)"
+      },
+      {
+        "name": "남문토방",
+        "dist": 279,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/28/3474928_image2_1.jpg",
+        "addr": "서울특별시 중구 남대문시장길 45-3"
+      },
+      {
+        "name": "금성관나주곰탕",
+        "dist": 355,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/48/2661548_image2_1.jpg",
+        "addr": "서울특별시 중구 남대문로 29"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "회현(남대문시장)",
+        "lines": [
+          "4호선"
+        ],
+        "dist": 297,
+        "walkMin": 4
+      },
+      "stops": [
+        {
+          "name": "숭례문교차로(미정차)",
+          "dist": 49,
+          "walkMin": 1
+        },
+        {
+          "name": "숭례문(미정차)",
+          "dist": 57,
+          "walkMin": 1
+        }
+      ],
+      "parking": [
+        {
+          "name": "서소문삼성생명뒤 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 23,
+          "fee": "기본 5분 450원 · 추가 5분 400원 · 1일 20,000원",
+          "hours": "08:00~22:00",
+          "days": "평일+토요일",
+          "tel": "02-310-9588",
+          "dist": 163,
+          "walkMin": 2
+        },
+        {
+          "name": "진양상가 인공도로 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 14,
+          "fee": "기본 5분 500원 · 추가 5분 500원",
+          "hours": "09:00~19:00",
+          "days": "평일+토요일",
+          "tel": "02-2280-8360",
+          "dist": 163,
+          "walkMin": 2
+        },
+        {
+          "name": "남평화시장앞 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 32,
+          "fee": "기본 5분 500원 · 추가 5분 500원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-2280-8360",
+          "dist": 163,
+          "walkMin": 2
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "3473295",
+    "name": "DDP 건축투어",
+    "startDate": "20260101",
+    "endDate": "20261231",
+    "address": "서울특별시 중구 을지로 281 (을지로7가)",
+    "lat": "37.5660539726",
+    "lng": "127.0095547691",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/09/4046009_image2_1.png",
+    "overview": "동대문디자인플라자(DDP)에서 꿈꾸고(Dream), 만들고(Design), 누리는(Play) 공간을 중심으로 ‘DDP 건축투어’를 진행한다. 자하 하디드가 설계한 건축물을 중심으로 DDP가 자리한 동대문 일대의 역사와 의미를 해설사와 함께 살펴보는 프로그램이다.\n\n운영 일정은 화요일부터 일요일까지 상시 운영되며, 매주 월요일과 신정, 설, 추석 당일에는 휴무이다. 운영 시간은 1회차 10:30(한국어), 2회차 13:30(영어), 3회차 15:30(한국어)이다. 투어 장소는 DDP 뮤지엄 1층 투어데스크이며, 소요 시간은 약 60분이다. 참여 대상은 만 13세(중학생) 이상으로, 13세 미만의 경우 보호자 동행이 필수이다.\n\n참여 방법은 온라인 예약과 현장 접수가 가능하다. 온라인 예약은 DDP 홈페이지(https://ddp.or.kr/?menuno=797)를 통해 진행하며, 현장 접수는 잔여석에 한해 투어 시작 10분 전부터 가능하다.",
+    "tel": "02-2153-0310, 0311 (12:00~13:00 점심시간)",
+    "homepage": "https://ddp.or.kr/",
+    "eventplace": "동대문디자인플라자(DDP)",
+    "playtime": "- 1회차: 10:30(한국어)- 2회차: 14:30(영어)- 3회차: 16:00(한국어)※ 루프탑투어 운영기간 중 2회 운영하므로 자세한 시간은 홈페이지 참조",
+    "usefee": "- 일반 10,000원- 국가유공자 / 군인 / 장애인 / 청소년 단체 8,000원- 어린이 5,000원",
+    "sponsor": "서울특별시",
+    "images": [
+      "https://tong.visitkorea.or.kr/cms/resource/46/4007346_image2_1.JPG",
+      "https://tong.visitkorea.or.kr/cms/resource/47/4007347_image2_1.jpg",
+      "https://tong.visitkorea.or.kr/cms/resource/48/4007348_image2_1.JPG",
+      "https://tong.visitkorea.or.kr/cms/resource/49/4007349_image2_1.jpg"
+    ],
+    "extraInfo": [
+      {
+        "name": "행사소개",
+        "text": "동대문디자인플라자(DDP)에서 꿈꾸고(Dream), 만들고(Design), 누리는(Play) 공간을 중심으로 ‘DDP 건축투어’를 진행한다. 자하 하디드가 설계한 건축물을 중심으로 DDP가 자리한 동대문 일대의 역사와 의미를 해설사와 함께 살펴보는 프로그램이다.\n\n운영 일정은 화요일부터 일요일까지 상시 운영되며, 매주 월요일과 신정, 설, 추석 당일에는 휴무이다. 운영 시간은 1회차 10:30(한국어), 2회차 13:30(영어), 3회차 15:30(한국어)이다. 투어 장소는 DDP 뮤지엄 1층 투어데스크이며, 소요 시간은 약 60분이다. 참여 대상은 만 13세(중학생) 이상으로, 13세 미만의 경우 보호자 동행이 필수이다.\n\n참여 방법은 온라인 예약과 현장 접수가 가능하다. 온라인 예약은 DDP 홈페이지(https://ddp.or.kr/?menuno=797)를 통해 진행하며, 현장 접수는 잔여석에 한해 투어 시작 10분 전부터 가능하다."
+      },
+      {
+        "name": "행사내용",
+        "text": "▼ DDP 건축투어 동선 구성(정규 코스 60분 기준)\n\n1.   투어데스크: ddp 부지의 역사와 건축가 자하 하디드에 대해 소개한다.\n2.   어울림광장: 유구전시장을 포함한 역사적 배경 설명, 공중에 떠 있는 독특한 건축 구조와 스페이스 프레임 구조에 대해 설명한다.\n3.   팔거리: 동대문과 주변 지역 연결 및 공간의 활용도를 설명한다.\n4.   이간수문: 조선시대 청계천의 수문 복원에 대해 설명한다.\n5.   한양도성/조명탑: 성벽의 역사와 역할 설명, 동대문운동장의 역사적 조명탑과 기념관을 설명한다.\n6.   외장패널: DDP 외관의 알루미늄 패널과 제작 과정을 설명한다.\n7.   잔디언덕: 다육식물과 친환경적 요소를 설명한다.\n8.   디자인랩: 어린이 공간 디자인 놀이터와 내부 구조를 설명한다.\n9.   조형계단: 나선형 조형 계단의 디자인과 기술을 설명한다.\n10. 디자인둘레길: 둘레길의 구조와 활용을 설명한다.\n11. 미래로: 과거와 현재를 연결하는 다리임을 설명한다.\n12. 투어데스크 : 투어 종료 및 안내한다.\n\n[참가 안내]\n- 투어는 지정된 회차에만 운영되며, 투어 중 합류는 불가능함 사전 취소 없이 불참 시 차후 예약에 제한이 있으며 투어 시작 시 리시버와 헤드폰을 지급 및  영어 투어는 외국인 또는 외국인을 동반하는 내국인에 한해 신청 가능함"
+      }
+    ],
+    "nearbySpots": [
+      {
+        "name": "동대문역사문화공원",
+        "dist": 6,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/37/3566337_image2_1.jpg",
+        "addr": "서울특별시 중구 을지로 281 (을지로7가)"
+      },
+      {
+        "name": "동대문디자인플라자(DDP)",
+        "dist": 6,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/06/3539606_image2_1.jpg",
+        "addr": "서울특별시 중구 을지로 281 (을지로7가)"
+      },
+      {
+        "name": "디키디키",
+        "dist": 247,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/23/3542723_image2_1.jpg",
+        "addr": "서울특별시 중구 을지로 281"
+      },
+      {
+        "name": "훈련원공원",
+        "dist": 556,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/83/3077783_image2_1.JPG",
+        "addr": "서울특별시 중구 을지로 227 (을지로5가)"
+      },
+      {
+        "name": "신당동 떡볶이타운",
+        "dist": 559,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/93/3589993_image2_1.jpg",
+        "addr": "서울특별시 중구 다산로33길 10-18 (신당동)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "평양면옥",
+        "dist": 434,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/86/3083086_image2_1.jpg",
+        "addr": "서울특별시 중구 장충단로 207"
+      },
+      {
+        "name": "삼대할먼네",
+        "dist": 560,
+        "image": "",
+        "addr": "서울특별시 중구 퇴계로76길 50 (신당동)"
+      },
+      {
+        "name": "아이러브신당동떡볶이",
+        "dist": 561,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/74/3083874_image2_1.JPG",
+        "addr": "서울특별시 중구 퇴계로76길 50"
+      },
+      {
+        "name": "진옥화할매원조닭한마리",
+        "dist": 594,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3082739_image2_1.png",
+        "addr": "서울특별시 종로구 종로40가길 18 (종로5가)"
+      },
+      {
+        "name": "마복림할머니 막내아들네",
+        "dist": 600,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/34/2853934_image2_1.jpg",
+        "addr": "서울특별시 중구 다산로 221 (신당동)"
+      }
+    ],
+    "transit": {
+      "station": {
+        "name": "동대문역사문화공원(DDP)",
+        "lines": [
+          "2호선",
+          "4호선"
+        ],
+        "dist": 65,
+        "walkMin": 1
+      },
+      "stops": [
+        {
+          "name": "광희동.동대문역사문화공원역",
+          "dist": 74,
+          "walkMin": 1
+        },
+        {
+          "name": "동대문역사문화공원",
+          "dist": 79,
+          "walkMin": 1
+        }
+      ],
+      "parking": [
+        {
+          "name": "동대문",
+          "se": "공영",
+          "type": "노외",
+          "cap": 1092,
+          "fee": "기본 5분 360원 · 추가 5분 360원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-2254-4901",
+          "dist": 256,
+          "walkMin": 4
+        },
+        {
+          "name": "DDP동측(양쪽)",
+          "se": "공영",
+          "type": "노상",
+          "cap": 20,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-2290-6437",
+          "dist": 263,
+          "walkMin": 4
+        },
+        {
+          "name": "중구구민회관 부설주차장",
+          "se": "공영",
+          "type": "부설",
+          "cap": 71,
+          "fee": "기본 5분 250원 · 추가 5분 250원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "02-2265-7765",
+          "dist": 465,
+          "walkMin": 7
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "srdvrbp",
+    "name": "부산시민의종 타종식",
+    "startDate": "20261231",
+    "endDate": "20261231",
+    "address": "부산광역시 중구 용두산길 37-55(광복동2가)",
+    "lat": "35.100209",
+    "lng": "129.032278",
+    "venuePhoto": {
+      "image": "http://tong.visitkorea.or.kr/cms/resource/24/3049224_image2_1.JPG",
+      "name": "관수옥과 초량왜관 터",
+      "dist": 56
+    },
+    "image": "",
+    "overview": "시민의종 타종+문화공연",
+    "tourOverview": "",
+    "tel": "051-888-5221",
+    "homepage": "https://festivalbusan.com/",
+    "eventplace": "용두산공원",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "부산광역시청",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "관수옥과 초량왜관 터",
+        "dist": 56,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/24/3049224_image2_1.JPG",
+        "addr": "부산광역시 중구 용두산길 37-55"
+      },
+      {
+        "name": "대각사(부산)",
+        "dist": 170,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3049439_image2_1.JPG",
+        "addr": "부산광역시 중구 광복중앙로 19 (신창동1가)"
+      },
+      {
+        "name": "광복로패션거리",
+        "dist": 179,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/11/3049611_image2_1.JPG",
+        "addr": "부산광역시 중구 광복로 72-1 (광복동2가)"
+      },
+      {
+        "name": "부산영화체험박물관",
+        "dist": 213,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/19/3539019_image2_1.jpg",
+        "addr": "부산광역시 중구 대청로126번길 12"
+      },
+      {
+        "name": "국제시장 먹자골목",
+        "dist": 387,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/3476830_image2_1.jpg",
+        "addr": "부산광역시 중구 중구로 36"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "이재모피자 본점",
+        "dist": 261,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/38/2836438_image2_1.jpg",
+        "addr": "부산광역시 중구 광복중앙로 31 (신창동1가, 중앙아파트)"
+      },
+      {
+        "name": "부산명물횟집",
+        "dist": 356,
+        "image": "",
+        "addr": "부산광역시 중구 자갈치해안로 55"
+      },
+      {
+        "name": "18번완당집",
+        "dist": 365,
+        "image": "",
+        "addr": "부산광역시 중구 비프광장로 31"
+      },
+      {
+        "name": "카페제노아",
+        "dist": 469,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/22/2952922_image2_1.jpg",
+        "addr": "부산광역시 중구 중구로29번길 17 (부평동1가)"
+      },
+      {
+        "name": "노티스",
+        "dist": 509,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/2836430_image2_1.jpg",
+        "addr": "부산광역시 중구 대교로 135 (중앙동5가)"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "station": {
+        "name": "남포",
+        "lines": [
+          "부산 도시철도 1호선"
+        ],
+        "dist": 350,
+        "walkMin": 5
+      },
+      "stops": [
+        {
+          "name": "비프광장",
+          "dist": 236,
+          "walkMin": 4
+        },
+        {
+          "name": "남포동",
+          "dist": 253,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "용두산 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 292,
+          "fee": "기본 10분 500원 · 추가 10분 500원 · 1일 15,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-600-4556",
+          "dist": 238,
+          "walkMin": 4
+        },
+        {
+          "name": "신창 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 44,
+          "fee": "기본 10분 500원 · 추가 10분 500원 · 1일 15,000원",
+          "hours": "08:00~21:00",
+          "days": "평일+토요일+공휴일",
+          "tel": "051-600-4556",
+          "dist": 421,
+          "walkMin": 6
+        },
+        {
+          "name": "신한은행부산금융센터 뒤 공영주차장",
+          "se": "공영",
+          "type": "노상",
+          "cap": 13,
+          "fee": "기본 10분 500원 · 추가 10분 500원",
+          "hours": "09:00~20:00",
+          "days": "평일",
+          "tel": "051-600-4556",
+          "dist": 316,
+          "walkMin": 5
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "szx2i2j",
+    "name": "2026년 변산해넘이축제",
+    "startDate": "20261231",
+    "endDate": "20261231",
+    "address": "전북특별자치도 부안군 변산면 변산로 2100",
+    "lat": "35.679491",
+    "lng": "126.530171",
+    "venuePhoto": {
+      "image": "https://tong.visitkorea.or.kr/cms2/website/76/3446676.jpg",
+      "name": "변산해수욕장",
+      "dist": null,
+      "credit": "한국관광공사 포토코리아 · 촬영 강시몬"
+    },
+    "image": "",
+    "overview": "공연프로그램+먹거리부스+체험프로그램+불꽃놀이 등",
+    "tourOverview": "",
+    "tel": "063-580-4738",
+    "homepage": "",
+    "eventplace": "변산해수욕장 일원",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "전북특별자치도 부안군",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "송포항",
+        "dist": 535,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/39/3525739_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 변산면 대항리"
+      },
+      {
+        "name": "변산해안도로 (부안변산해안도로)",
+        "dist": 2525,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/65/3370565_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 변산면 변산해변로 765"
+      },
+      {
+        "name": "하섬전망대",
+        "dist": 4044,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/30/3359930_image2_1.JPG",
+        "addr": "전북특별자치도 부안군 변산면 마포리 385-19"
+      },
+      {
+        "name": "하섬",
+        "dist": 4339,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/28/3523328_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 변산면"
+      },
+      {
+        "name": "가력도항",
+        "dist": 5266,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/82/3359182_image2_1.JPG",
+        "addr": "전북특별자치도 부안군 변산면 새만금로 447-27"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "변산물회해물국밥",
+        "dist": 591,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/94/2871094_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 송포길 57"
+      },
+      {
+        "name": "김인경원조바지락죽",
+        "dist": 3359,
+        "image": "",
+        "addr": "전북특별자치도 부안군 변산면 묵정길 18"
+      },
+      {
+        "name": "백합식당",
+        "dist": 7672,
+        "image": "",
+        "addr": "전북특별자치도 부안군 변산면 변산해변로 17"
+      },
+      {
+        "name": "마식당",
+        "dist": 8068,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/40/2840140_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 변산면 격포항길 13"
+      },
+      {
+        "name": "산촌식당",
+        "dist": 9186,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/15/2870315_image2_1.jpg",
+        "addr": "전북특별자치도 부안군 내소사로 182 산촌식당"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "stops": [
+        {
+          "name": "변산해수욕장",
+          "dist": 56,
+          "walkMin": 1
+        },
+        {
+          "name": "자미.변산해수욕장",
+          "dist": 250,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "변산해수욕장주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 875,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "063-580-4738",
+          "dist": 521,
+          "walkMin": 8
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "s129i8jn",
+    "name": "양림 크리스마스 문화축제",
+    "startDate": "20261201",
+    "endDate": "20261231",
+    "address": "전남광주통합특별시 남구 백서로 92-8",
+    "lat": "35.140191",
+    "lng": "126.916365",
+    "venuePhoto": {
+      "image": "http://tong.visitkorea.or.kr/cms/resource/60/3351460_image2_1.jpg",
+      "name": "양림동 펭귄마을공예거리",
+      "dist": 7
+    },
+    "image": "",
+    "overview": "트리점화식+거리퍼레이드+크리스마스 공연+먹거리존",
+    "tourOverview": "",
+    "tel": "062-607-2316",
+    "homepage": "",
+    "eventplace": "양림오거리+우일선선교사사택",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "전남광주통합특별시 남구청",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "양림동 펭귄마을공예거리",
+        "dist": 7,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/60/3351460_image2_1.jpg",
+        "addr": "전남광주통합특별시 남구 백서로 92-8 (양림동)"
+      },
+      {
+        "name": "컬러브릿지협동조합",
+        "dist": 116,
+        "image": "",
+        "addr": "전남광주통합특별시 남구 백서로 101-2 (양림동)"
+      },
+      {
+        "name": "정엄정려비",
+        "dist": 141,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/21/3367421_image2_1.jpg",
+        "addr": "전남광주통합특별시 남구 서서평길 24"
+      },
+      {
+        "name": "이장우가옥",
+        "dist": 204,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/60/3368360_image2_1.jpg",
+        "addr": "전남광주통합특별시 남구 양촌길 21"
+      },
+      {
+        "name": "선교기념비",
+        "dist": 255,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/49/3344449_image2_1.jpg",
+        "addr": "전남광주통합특별시 남구 제중로 56 (양림동)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "메타포",
+        "dist": 175,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/85/2664685_image2_1.png",
+        "addr": "전남광주통합특별시 남구 백서로 69"
+      },
+      {
+        "name": "마리오셰프",
+        "dist": 284,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/56/2665156_image2_1.jpg",
+        "addr": "전남광주통합특별시 남구 제중로 42 (양림동)"
+      },
+      {
+        "name": "퍼스트네팔",
+        "dist": 672,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/53/2668053_image2_1.jpg",
+        "addr": "전남광주통합특별시 동구 서석로7번길 6-44"
+      },
+      {
+        "name": "카페진정성",
+        "dist": 704,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/41/3454441_image2_1.jpg",
+        "addr": "전남광주통합특별시 동구 문화전당로 38 (광산동)"
+      },
+      {
+        "name": "장독대",
+        "dist": 712,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/94/2665094_image2_1.jpg",
+        "addr": "전남광주통합특별시 동구 문화전당로 43 3층"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "station": {
+        "name": "남광주",
+        "lines": [
+          "광주도시철도 1호선"
+        ],
+        "dist": 634,
+        "walkMin": 9
+      },
+      "stops": [
+        {
+          "name": "양림교",
+          "dist": 126,
+          "walkMin": 2
+        },
+        {
+          "name": "학강초교",
+          "dist": 246,
+          "walkMin": 4
+        }
+      ],
+      "parking": [
+        {
+          "name": "양림동 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 18,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-607-4231",
+          "dist": 166,
+          "walkMin": 2
+        },
+        {
+          "name": "(구)양림동 행정복지센터 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 7,
+          "fee": "무료",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-607-4231",
+          "dist": 357,
+          "walkMin": 5
+        },
+        {
+          "name": "사직동 공영주차장",
+          "se": "공영",
+          "type": "노외",
+          "cap": 40,
+          "fee": "기본 60분 300원 · 추가 10분 300원 · 1일 8,000원",
+          "hours": "00:00~23:59",
+          "days": "평일+토요일+공휴일",
+          "tel": "062-607-4231",
+          "dist": 466,
+          "walkMin": 7
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "s1apw0ka",
+    "name": "정서진 해넘이 행사",
+    "startDate": "20261231",
+    "endDate": "20261231",
+    "address": "인천광역시 서해구 정서진1로 41",
+    "lat": "37.55843603",
+    "lng": "126.6074644",
+    "venuePhoto": {
+      "image": "https://tong.visitkorea.or.kr/cms2/website/76/3457876.jpg",
+      "name": "정서진",
+      "dist": null,
+      "credit": "한국관광공사 포토코리아 · 촬영 안영관"
+    },
+    "image": "",
+    "overview": "경관조명행사 + 체험프로그램",
+    "tourOverview": "",
+    "tel": "032-582-4341",
+    "homepage": "https://www.inscc.kr/user/index.php",
+    "eventplace": "정서진",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "인천광역시 서해구문화원",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "경인아라뱃길 아라타워 전망대",
+        "dist": 6,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/42/3395842_image2_1.JPG",
+        "addr": "인천광역시 검단구 정서진1로 41"
+      },
+      {
+        "name": "늘푸른공원",
+        "dist": 2292,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/83/3524483_image2_1.jpg",
+        "addr": "인천광역시 서해구 국제대로 29"
+      },
+      {
+        "name": "아라빛섬",
+        "dist": 3855,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/96/3395796_image2_1.JPG",
+        "addr": "인천광역시 검단구 오류동"
+      },
+      {
+        "name": "드림파크 주민체육공원",
+        "dist": 4119,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/51/3524551_image2_1.jpg",
+        "addr": "인천광역시 검단구 왕길동 581-15"
+      },
+      {
+        "name": "인천 경서동 녹청자 요지",
+        "dist": 4349,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/18/3524618_image2_1.jpg",
+        "addr": "인천광역시 서해구 도요지로 54 (경서동)"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "타니스 레스토랑",
+        "dist": 1004,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/88/2843888_image2_1.jpg",
+        "addr": "인천광역시 검단구 정서진5로 29 (오류동)"
+      },
+      {
+        "name": "청라풍천장어마을",
+        "dist": 3346,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/97/2877297_image2_1.jpg",
+        "addr": "인천광역시 서해구 로봇랜드로249번길 84 (청라동)"
+      },
+      {
+        "name": "비스트로페르레이",
+        "dist": 3777,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/27/2781727_image2_1.jpg",
+        "addr": "인천광역시 서해구 크리스탈로 100"
+      },
+      {
+        "name": "소풀이양평해장국 청라본점",
+        "dist": 3851,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/25/2843825_image2_1.jpg",
+        "addr": "인천광역시 서해구 중봉대로 783 (경서동)"
+      },
+      {
+        "name": "호가화",
+        "dist": 4012,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/42/2843942_image2_1.jpg",
+        "addr": "인천광역시 서해구 청라커낼로319번길 3-14 (청라동)"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "station": {
+        "name": "청라국제도시",
+        "lines": [
+          "인천국제공항선"
+        ],
+        "dist": 1537,
+        "walkMin": 23
+      },
+      "stops": [
+        {
+          "name": "경인아라뱃길여객터미널",
+          "dist": 79,
+          "walkMin": 1
+        },
+        {
+          "name": "인천여객터미널",
+          "dist": 145,
+          "walkMin": 2
+        }
+      ]
+    }
+  },
+  {
+    "contentid": "s6lcjdo",
+    "name": "당진면천읍성축제",
+    "startDate": "20260101",
+    "endDate": "20261231",
+    "address": "충청남도 당진시 면천면 동문1길 3",
+    "lat": "",
+    "lng": "",
+    "venuePhoto": null,
+    "image": "",
+    "overview": "공연+체험",
+    "tourOverview": "",
+    "tel": "",
+    "homepage": "",
+    "eventplace": "면천읍성",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "면천축제위원회",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [],
+    "nearbyFood": [],
+    "source": "std"
+  },
+  {
+    "contentid": "s1cgbwn",
+    "name": "당진 댄스 페스티벌",
+    "startDate": "20260101",
+    "endDate": "20261231",
+    "address": "충청남도 당진시 석문면 장고항리 1443",
+    "lat": "",
+    "lng": "",
+    "venuePhoto": null,
+    "image": "",
+    "overview": "공연+체험",
+    "tourOverview": "",
+    "tel": "",
+    "homepage": "",
+    "eventplace": "당진시청(미정)",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "충청남도 당진시",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [],
+    "nearbyFood": [],
+    "source": "std"
+  },
+  {
+    "contentid": "s6f56y",
+    "name": "장승포항송년불꽃축제",
+    "startDate": "20261231",
+    "endDate": "20261231",
+    "address": "경상남도 거제시 장승로 146-12",
+    "lat": "34.866879",
+    "lng": "128.726047",
+    "venuePhoto": null,
+    "image": "",
+    "overview": "식전공연+개막식+불꽃연출+식후공연+부대행사 등",
+    "tourOverview": "",
+    "tel": "055-639-3534",
+    "homepage": "",
+    "eventplace": "장승포항 수변공원 일원",
+    "playtime": "",
+    "usefee": "",
+    "sponsor": "거제해양관광개발공사",
+    "images": [],
+    "extraInfo": [],
+    "nearbySpots": [
+      {
+        "name": "동백섬 지심도터미널",
+        "dist": 150,
+        "image": "",
+        "addr": "경상남도 거제시 장승포로 56-22 (장승포동)"
+      },
+      {
+        "name": "장승포 해안일주도로",
+        "dist": 689,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/98/3373698_image2_1.JPG",
+        "addr": "경상남도 거제시 장승포해안로 18 (장승포동)"
+      },
+      {
+        "name": "거제 옥화마을",
+        "dist": 1924,
+        "image": "",
+        "addr": "경상남도 거제시 일운면 옥림4길 11"
+      },
+      {
+        "name": "옥포수변공원",
+        "dist": 3707,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/55/3541855_image2_1.jpg",
+        "addr": "경상남도 거제시 옥포로2길 14 (옥포동)"
+      },
+      {
+        "name": "지세포 관광유람선",
+        "dist": 4406,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/24/2774924_image2_1.jpg",
+        "addr": "경상남도 거제시 일운면 지세포해안로 89-19"
+      }
+    ],
+    "nearbyFood": [
+      {
+        "name": "항구1465&피굽남피자",
+        "dist": 95,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/67/2893367_image2_1.jpg",
+        "addr": "경상남도 거제시 장승로 146-5"
+      },
+      {
+        "name": "박정현게장백반",
+        "dist": 114,
+        "image": "",
+        "addr": "경상남도 거제시 장승포로 2"
+      },
+      {
+        "name": "배말칼국수김밥 본점",
+        "dist": 115,
+        "image": "",
+        "addr": "경상남도 거제시 장승포로 2"
+      },
+      {
+        "name": "거제도신대구탕",
+        "dist": 161,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/57/2902557_image2_1.jpg",
+        "addr": "경상남도 거제시 장승포로 28"
+      },
+      {
+        "name": "폴리스낙지",
+        "dist": 319,
+        "image": "http://tong.visitkorea.or.kr/cms/resource/91/2900591_image2_1.jpg",
+        "addr": "경상남도 거제시 신부로1길 12"
+      }
+    ],
+    "source": "std",
+    "transit": {
+      "stops": [
+        {
+          "name": "한일비치",
+          "dist": 124,
+          "walkMin": 2
+        },
+        {
+          "name": "문화예술회관",
+          "dist": 138,
+          "walkMin": 2
+        }
+      ]
+    }
   }
 ]

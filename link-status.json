@@ -1255,7 +1255,7 @@
  "https://www.creatorfesta.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-24T23:53:22.264Z"
+  "checkedAt": "2027-01-01T01:04:00.544Z"
  },
  "https://www.hsg.go.kr/tour/contents.do?key=1375&": {
   "state": "ok",
@@ -2338,7 +2338,7 @@
  "https://cccc.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-24T23:53:22.264Z"
+  "checkedAt": "2027-01-01T01:04:00.544Z"
  },
  "https://flowerfesta.co.kr/": {
   "state": "ok",
@@ -3436,7 +3436,7 @@
  "https://gwurc.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-24T23:53:22.264Z"
+  "checkedAt": "2027-01-01T01:04:00.544Z"
  },
  "http://www.seoulcl.kr/main/index.html": {
   "state": "ok",
@@ -3468,7 +3468,7 @@
  "https://www.jcia.or.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-24T23:53:22.264Z",
+  "checkedAt": "2027-01-01T01:04:00.544Z",
   "final": "https://www.jcia.or.kr/cf/index.do"
  },
  "https://soomyland.com/main/main.php": {
@@ -3510,12 +3510,12 @@
  "https://sslaf.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-24T23:53:22.264Z"
+  "checkedAt": "2027-01-01T01:04:00.544Z"
  },
  "https://겨울엔양평.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-24T23:53:22.264Z",
+  "checkedAt": "2027-01-01T01:04:00.544Z",
   "final": "https://xn--h89ak68bzfap6a619b.kr/"
  },
  "https://dongjangkun.com/index.php": {
@@ -3552,7 +3552,7 @@
  "https://litt.ly/gwangbok_treefestival": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-24T23:53:22.264Z"
+  "checkedAt": "2027-01-01T01:04:00.544Z"
  },
  "https://seoullightgwanghwamun.com/": {
   "state": "ok",
@@ -3607,7 +3607,7 @@
  "http://www.k-maskon.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-24T23:53:22.264Z",
+  "checkedAt": "2027-01-01T01:04:00.544Z",
   "final": "https://www.k-maskon.kr/"
  },
  "https://ydstay.kr/": {
