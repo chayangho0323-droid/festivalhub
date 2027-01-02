@@ -78,7 +78,7 @@
  "https://gumifoodfestival.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://kimchi.gwangju.go.kr": {
@@ -117,7 +117,7 @@
  "https://www.nowonlib.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://www.kh.or.kr/short/M3K4": {
@@ -248,7 +248,7 @@
  "http://iksan-treasure.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://www.buanmasil.com/buansunset/main.php": {
@@ -302,7 +302,7 @@
  "https://www.suncheon.go.kr/food/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://lavender-alibi-20b.notion.site/": {
@@ -350,7 +350,7 @@
  "https://www.yjfestival.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://www.bsseogu.go.kr": {
@@ -415,7 +415,7 @@
  "https://www.busanjin.go.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://blog.naver.com/jg_sangtae": {
@@ -506,7 +506,7 @@
  "https://www.quad.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://www.quad.or.kr/product/performance/1278": {
@@ -704,7 +704,7 @@
  "https://kmse.co.kr/html/main/main.php": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://온시민에너지걷기한마당.com/": {
@@ -767,7 +767,7 @@
  "https://seoul-design.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://www.royalguard.kr": {
@@ -847,7 +847,7 @@
  "https://en.koreagrandsale.co.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/artchosun_space/": {
@@ -873,10 +873,9 @@
   "checkedAt": "2026-12-27T23:24:33.784Z"
  },
  "http://jirisantrail.kr/wp/?page_id=32592": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
-  "error": "fetch failed"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.shyouth.or.kr/": {
   "state": "ok",
@@ -897,7 +896,7 @@
  "http://pr.nsmall.com": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://www.sd.go.kr/tour/contents.do?key=3947&": {
@@ -921,7 +920,7 @@
  "https://k-dronewf.com/": {
   "state": "dead",
   "status": 502,
-  "checkedAt": "2026-12-29T02:45:40.264Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.sd.go.kr/tour/contents.do?key=3948&": {
   "state": "dead",
@@ -953,10 +952,10 @@
   "error": "fetch failed"
  },
  "https://www.apap.or.kr": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
-  "error": "fetch failed"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2027-01-02T00:59:37.094Z",
+  "final": "https://www.apap.or.kr/ko/"
  },
  "https://www.cultureexpo.or.kr/": {
   "state": "ok",
@@ -1076,7 +1075,7 @@
  "https://www.cng.go.kr/01659/02139/03797.web": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "http://blog.naver.com/lgb301": {
@@ -1112,7 +1111,7 @@
  "http://www.hsscf.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://www.buk.daegu.kr/": {
@@ -1151,7 +1150,7 @@
  "https://ygcf.or.kr/Festival/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T02:45:40.264Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://cafe.naver.com": {
   "state": "ok",
@@ -1168,7 +1167,7 @@
  "https://gtp.ghct.or.kr/home/main": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://www.daegu.go.kr": {
@@ -1180,7 +1179,7 @@
  "https://www.geoje.go.kr/marinesports/index.geoje": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://garts.kr/": {
@@ -1265,7 +1264,7 @@
  "http://yahaeng.ydstay.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "http://www.3004palpo.co.kr": {
@@ -1367,7 +1366,7 @@
  "https://www.jungnang.go.kr/portal/main.do": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://www.instagram.com/2026_gwlc/": {
@@ -1378,7 +1377,7 @@
  "https://www.hello-maker.org": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://www.ggac.or.kr/": {
@@ -1419,7 +1418,7 @@
  "https://www.cng.go.kr/01659/02141/03799.web": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://www.firefly.or.kr/": {
@@ -1430,7 +1429,7 @@
  "http://www.gangjin.go.kr/culture/festival/gangjinman_reed": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "http://www.jimff.org": {
@@ -1498,7 +1497,7 @@
  "http://www.gangjin.go.kr/culture/festival/hamelchon": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://wfac.or.kr/": {
@@ -1580,12 +1579,12 @@
  "https://www.siwf.or.kr": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T02:45:40.264Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.uwfest.com/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "http://www.araje.or.kr/": {
@@ -1698,12 +1697,12 @@
  "https://www.xn--299a618bujas2x.com/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T02:45:40.264Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://deodeok.info/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://urbansports.kr/": {
@@ -1857,7 +1856,7 @@
  "https://kncdc.kr/ko/performance/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T02:45:40.264Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.wcf.or.kr/": {
   "state": "ok",
@@ -1867,7 +1866,7 @@
  "https://www.gangjin.go.kr/culture/festival/hamelchon": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://www.sfac.or.kr/seoulautumnfesta/": {
@@ -1892,10 +1891,10 @@
   "checkedAt": "2026-12-26T23:16:00.545Z"
  },
  "https://www.haksanculture.or.kr": {
-  "state": "dead",
-  "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
-  "error": "20"
+  "state": "ok",
+  "status": 200,
+  "checkedAt": "2027-01-02T00:59:37.094Z",
+  "final": "https://www.haksanculture.or.kr/"
  },
  "https://www.hsg.go.kr/tour/contents.do?key=1372&": {
   "state": "ok",
@@ -1923,7 +1922,7 @@
  "https://www.yongsan.go.kr/portal/bbs/B0000270/view.do?nttId=746218&menuNo=201375": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://blog.naver.com/gwangjin_b/224391984691": {
@@ -2035,7 +2034,7 @@
  "https://dhfesta.or.kr/dmrf/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "http://www.xn--289aq8y96dmuf78bt4dz86akob.kr/": {
@@ -2119,7 +2118,7 @@
  "https://www.ydplib.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "http://tuntunpetfesta.com/": {
@@ -2229,8 +2228,8 @@
  "https://jangseonggala2026.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
-  "error": "fetch failed"
+  "checkedAt": "2027-01-02T00:59:37.094Z",
+  "error": "20"
  },
  "https://www.iksan.go.kr/gukhwa/": {
   "state": "ok",
@@ -2282,7 +2281,7 @@
  "https://www.sd.go.kr/tour/contents.do?key=3946&": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "http://www.울산공업축제.kr": {
@@ -2442,7 +2441,7 @@
  "https://youth.yongin.go.kr/web/main/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T02:45:40.264Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.yongin.go.kr/event/2026_festival/": {
   "state": "ok",
@@ -2558,7 +2557,7 @@
  "https://www.uiryeong.go.kr/festival/index.uiryeong": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://www.visitgangnam.net/festival": {
@@ -2630,13 +2629,13 @@
  "https://www.gangjin.go.kr/culture/festival/gangjinman_reed": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://www.dobong.or.kr/main/main.php?categoryid=02&menuid=02&groupid=01": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "http://www.jchf.or.kr/": {
@@ -2717,13 +2716,13 @@
  "https://jjhanji.or.kr/main/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://www.gimhae.go.kr/edu.web": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://ypcf.or.kr/2026-yanggangfestival": {
@@ -2739,7 +2738,7 @@
  "https://www.buskingworldcup.com/kor/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T02:45:40.264Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.kh.or.kr/fest": {
   "state": "ok",
@@ -2810,12 +2809,12 @@
  "http://www.haemifest.com/": {
   "state": "dead",
   "status": 404,
-  "checkedAt": "2026-12-29T02:45:40.264Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "http://pgginsengfestival.co.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://jjambbong.kr/": {
@@ -2856,7 +2855,7 @@
  "https://jaf.suhyup.co.kr/jaf/kor/contents.do?menuPos=45": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "http://www.cjart.or.kr/": {
@@ -2941,7 +2940,7 @@
  "https://www.jinju.go.kr/02793/02259/02323.web": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://litt.ly/hscoktober": {
@@ -3073,7 +3072,7 @@
  "https://www.suncheon.go.kr/nagan/page02/0002/0001/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://moonlightwalk.kr/": {
@@ -3408,7 +3407,7 @@
  "https://www.uce.or.kr/": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "fetch failed"
  },
  "https://sca.seoul.go.kr/": {
@@ -3474,17 +3473,17 @@
  "https://soomyland.com/main/main.php": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.ailearn4all.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://sgf.kosac.re.kr/sgf2026": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.visitbusan.net/v/7xYD": {
   "state": "ok",
@@ -3521,7 +3520,7 @@
  "https://dongjangkun.com/index.php": {
   "state": "unknown",
   "status": 403,
-  "checkedAt": "2026-12-25T23:39:40.296Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.moveseoul.kr/": {
   "state": "ok",
@@ -3557,40 +3556,38 @@
  "https://seoullightgwanghwamun.com/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://gangnameyes.com/event/festival": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.countdownbusan.co.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://www.gise.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z",
-  "suspect": true,
-  "lastError": "20"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "https://localfoodfesta.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "final": "https://localfoodfesta.kr/"
  },
  "https://sogonginfesta.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "http://mudfestival.or.kr": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "final": "https://mudfestival.or.kr/intro/view"
  },
  "http://www.jeonju.go.kr": {
@@ -3613,12 +3610,12 @@
  "https://ydstay.kr/": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z"
+  "checkedAt": "2027-01-02T00:59:37.094Z"
  },
  "http://www.yeosu.go.kr/tour": {
   "state": "ok",
   "status": 200,
-  "checkedAt": "2026-12-25T23:39:40.296Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "final": "https://www.yeosu.go.kr/tour"
  },
  "http://yywinter.kr/": {
@@ -3655,7 +3652,7 @@
  "https://tour.geoje.go.kr": {
   "state": "dead",
   "status": 0,
-  "checkedAt": "2026-12-29T02:45:40.264Z",
+  "checkedAt": "2027-01-02T00:59:37.094Z",
   "error": "20"
  },
  "https://visitgangneung.net/pub/gnfestival/": {
